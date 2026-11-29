@@ -48,6 +48,7 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldHaveDefaultValues()
 
     auto splitter = w.findChild<QSplitter *>(u"splitter"_s);
     QVERIFY(splitter);
+    QVERIFY(!splitter->childrenCollapsible());
     QCOMPARE(splitter->orientation(), Qt::Horizontal);
     QCOMPARE(splitter->widget(0), mToolsSizeTreeWidget);
 

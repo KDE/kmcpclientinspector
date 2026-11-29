@@ -36,6 +36,7 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     auto splitter = new QSplitter(this);
     splitter->setOrientation(Qt::Horizontal);
     splitter->setObjectName(u"splitter"_s);
+    splitter->setChildrenCollapsible(false);
 
     mToolsSizeTreeWidget->setObjectName(u"mToolsSizeTreeWidget"_s);
     mToolsSizeTreeWidget->setRootIsDecorated(false);
