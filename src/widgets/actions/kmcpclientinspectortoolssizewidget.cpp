@@ -11,6 +11,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLabel>
+#include <QSplitter>
 #include <QTreeWidget>
 #include <QVBoxLayout>
 using namespace Qt::Literals::StringLiterals;
@@ -28,6 +29,11 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     mSummaryLabel->setToolTip(i18nc("@info:tooltip",
                                     "Tool definitions are sent to the model with every request. "
                                     "Token count is estimated as one token per four bytes of compact JSON."));
+    mSummaryLabel->setVisible(false);
+
+    auto splitter = new QSplitter(this);
+    splitter->setOrientation(Qt::Horizontal);
+    splitter->setObjectName(u"splitter"_s);
 
     mToolsSizeTreeWidget->setObjectName(u"mToolsSizeTreeWidget"_s);
     mToolsSizeTreeWidget->setRootIsDecorated(false);
@@ -35,10 +41,10 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     mToolsSizeTreeWidget->setHeaderLabels({i18nc("@title:column", "Tool"), i18nc("@title:column", "Size (bytes)"), i18nc("@title:column", "Estimated Tokens")});
     mToolsSizeTreeWidget->header()->setSectionResizeMode(0, QHeaderView::Stretch);
     mToolsSizeTreeWidget->setVisible(false);
-    mSummaryLabel->setVisible(false);
+    splitter->addWidget(mToolsSizeTreeWidget);
 
     mainLayout->addWidget(mSummaryLabel);
-    mainLayout->addWidget(mToolsSizeTreeWidget);
+    mainLayout->addWidget(splitter);
 }
 
 KMcpClientInspectorToolsSizeWidget::~KMcpClientInspectorToolsSizeWidget() = default;
