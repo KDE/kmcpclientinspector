@@ -12,4 +12,10 @@ class KMcpClientInspectorListToolsWidgetTest : public QObject
 public:
     explicit KMcpClientInspectorListToolsWidgetTest(QObject *parent = nullptr);
     ~KMcpClientInspectorListToolsWidgetTest() override = default;
+
+private Q_SLOTS:
+    void shouldHaveDefaultValues();
+    void shouldEstimateTokens();
+    void shouldShowToolsSize();
+    void shouldHideToolsSizeWithoutTools();
 };
