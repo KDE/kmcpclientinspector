@@ -10,6 +10,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLabel>
+#include <QSplitter>
 #include <QTest>
 #include <QTreeWidget>
 #include <QVBoxLayout>
@@ -43,7 +44,11 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldHaveDefaultValues()
     QVERIFY(!mToolsSizeTreeWidget->rootIsDecorated());
     QVERIFY(mToolsSizeTreeWidget->isSortingEnabled());
     QVERIFY(mToolsSizeTreeWidget->isHidden());
-    // TODO QCOMPARE(mainLayout->indexOf(mToolsSizeTreeWidget), 1);
+
+    auto splitter = w.findChild<QSplitter *>(u"splitter"_s);
+    QVERIFY(splitter);
+    QCOMPARE(splitter->orientation(), Qt::Horizontal);
+    QCOMPARE(splitter->widget(0), mToolsSizeTreeWidget);
 }
 
 void KMcpClientInspectorToolsSizeWidgetTest::shouldEstimateTokens()
