@@ -25,6 +25,7 @@ public:
     [[nodiscard]] static qsizetype estimatedTokens(qsizetype bytes);
 
 private:
+    LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void setToolJson();
     QLabel *const mSummaryLabel;
     QTreeWidget *const mToolsSizeTreeWidget;
     JsonPlainTextEditWidget *const mJsonPlainTextEditWidget;

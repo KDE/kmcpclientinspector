@@ -45,6 +45,8 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     mToolsSizeTreeWidget->setVisible(false);
     splitter->addWidget(mToolsSizeTreeWidget);
 
+    connect(mToolsSizeTreeWidget, &QTreeWidget::itemClicked, this, &KMcpClientInspectorToolsSizeWidget::setToolJson);
+
     mJsonPlainTextEditWidget->setObjectName(u"mJsonPlainTextEditWidget"_s);
     splitter->addWidget(mJsonPlainTextEditWidget);
 
@@ -53,6 +55,11 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
 }
 
 KMcpClientInspectorToolsSizeWidget::~KMcpClientInspectorToolsSizeWidget() = default;
+
+void KMcpClientInspectorToolsSizeWidget::setToolJson()
+{
+    // TODO
+}
 
 qsizetype KMcpClientInspectorToolsSizeWidget::toolDefinitionSize(const QJsonObject &tool)
 {
