@@ -5,6 +5,7 @@
  */
 
 #include "kmcpclientinspectortoolssizewidget.h"
+#include "misc/jsonplaintexteditwidget.h"
 #include <KLocalizedString>
 #include <QHeaderView>
 #include <QJsonArray>
@@ -19,6 +20,7 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     : QWidget{parent}
     , mSummaryLabel(new QLabel(this))
     , mToolsSizeTreeWidget(new QTreeWidget(this))
+    , mJsonPlainTextEditWidget(new JsonPlainTextEditWidget(this))
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
@@ -42,6 +44,9 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     mToolsSizeTreeWidget->header()->setSectionResizeMode(0, QHeaderView::Stretch);
     mToolsSizeTreeWidget->setVisible(false);
     splitter->addWidget(mToolsSizeTreeWidget);
+
+    mJsonPlainTextEditWidget->setObjectName(u"mJsonPlainTextEditWidget"_s);
+    splitter->addWidget(mJsonPlainTextEditWidget);
 
     mainLayout->addWidget(mSummaryLabel);
     mainLayout->addWidget(splitter);

@@ -6,6 +6,7 @@
 
 #include "kmcpclientinspectortoolssizewidgettest.h"
 #include "actions/kmcpclientinspectortoolssizewidget.h"
+#include "misc/jsonplaintexteditwidget.h"
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
@@ -49,6 +50,9 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldHaveDefaultValues()
     QVERIFY(splitter);
     QCOMPARE(splitter->orientation(), Qt::Horizontal);
     QCOMPARE(splitter->widget(0), mToolsSizeTreeWidget);
+
+    auto mJsonPlainTextEditWidget = w.findChild<JsonPlainTextEditWidget *>(u"mJsonPlainTextEditWidget"_s);
+    QVERIFY(mJsonPlainTextEditWidget);
 }
 
 void KMcpClientInspectorToolsSizeWidgetTest::shouldEstimateTokens()

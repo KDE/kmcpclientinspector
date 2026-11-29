@@ -11,6 +11,7 @@
 class QJsonObject;
 class QLabel;
 class QTreeWidget;
+class JsonPlainTextEditWidget;
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorToolsSizeWidget : public QWidget
 {
     Q_OBJECT
@@ -26,4 +27,5 @@ public:
 private:
     QLabel *const mSummaryLabel;
     QTreeWidget *const mToolsSizeTreeWidget;
+    JsonPlainTextEditWidget *const mJsonPlainTextEditWidget;
 };
