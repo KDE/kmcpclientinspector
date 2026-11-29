@@ -41,6 +41,8 @@ target_sources(
         actions/kmcpclientinspectoractiontabwidget.cpp
         actions/kmcpclientinspectorlisttoolswidget.cpp
         actions/kmcpclientinspectorlisttoolswidget.h
+        actions/kmcpclientinspectortoolssizewidget.h
+        actions/kmcpclientinspectortoolssizewidget.cpp
         actions/kmcpclientinspectorcalltoolwidget.h
         actions/kmcpclientinspectorcalltoolwidget.cpp
         actions/kmcpclientinspectortoolargumentswidget.h

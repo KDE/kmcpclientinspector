@@ -15,7 +15,5 @@ public:
 
 private Q_SLOTS:
     void shouldHaveDefaultValues();
-    void shouldEstimateTokens();
-    void shouldShowToolsSize();
-    void shouldHideToolsSizeWithoutTools();
+    void shouldShowResult();
 };
