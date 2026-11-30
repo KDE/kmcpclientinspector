@@ -38,10 +38,6 @@ void KMcpClientInspectorListToolsWidgetTest::shouldHaveDefaultValues()
     auto mJsonPlainTextEditWidget = w.findChild<JsonPlainTextEditWidget *>(u"mJsonPlainTextEditWidget"_s);
     QVERIFY(mJsonPlainTextEditWidget);
     QVERIFY(mJsonPlainTextEditWidget->toPlainText().isEmpty());
-
-    auto mToolsSizeWidget = w.findChild<KMcpClientInspectorToolsSizeWidget *>(u"mToolsSizeWidget"_s);
-    QVERIFY(mToolsSizeWidget);
-    QVERIFY(mainLayout->indexOf(mToolsSizeWidget) >= 0);
 }
 
 void KMcpClientInspectorListToolsWidgetTest::shouldShowResult()

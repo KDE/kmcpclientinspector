@@ -52,7 +52,7 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldHaveDefaultValues()
     QCOMPARE(splitter->orientation(), Qt::Horizontal);
     QCOMPARE(splitter->widget(0), mToolsSizeTreeWidget);
 
-    auto mJsonPlainTextEditWidget = w.findChild<JsonPlainTextEditWidget *>(u"mJsonPlainTextEditWidget"_s);
+    auto mJsonPlainTextEditWidget = w.findChild<JsonPlainTextEditWidget *>(u"jsonPlainTextEditWidget"_s);
     QVERIFY(mJsonPlainTextEditWidget);
 }
 

@@ -48,7 +48,7 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
 
     connect(mToolsSizeTreeWidget, &QTreeWidget::itemClicked, this, &KMcpClientInspectorToolsSizeWidget::setToolJson);
 
-    mJsonPlainTextEditWidget->setObjectName(u"mJsonPlainTextEditWidget"_s);
+    mJsonPlainTextEditWidget->setObjectName(u"jsonPlainTextEditWidget"_s);
     splitter->addWidget(mJsonPlainTextEditWidget);
 
     mainLayout->addWidget(mSummaryLabel);
