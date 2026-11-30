@@ -57,9 +57,9 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
 
 KMcpClientInspectorToolsSizeWidget::~KMcpClientInspectorToolsSizeWidget() = default;
 
-void KMcpClientInspectorToolsSizeWidget::setToolJson()
+void KMcpClientInspectorToolsSizeWidget::setToolJson(QTreeWidgetItem *item, [[maybe_unused]] int column)
 {
-    // TODO
+    mJsonPlainTextEditWidget->setPlainText(item->data(0, JsonRole).toString());
 }
 
 qsizetype KMcpClientInspectorToolsSizeWidget::toolDefinitionSize(const QJsonObject &tool)
@@ -86,6 +86,7 @@ void KMcpClientInspectorToolsSizeWidget::setResult(const QJsonObject &obj)
         item->setText(0, tool["name"_L1].toString());
         item->setData(1, Qt::DisplayRole, bytes);
         item->setData(2, Qt::DisplayRole, estimatedTokens(bytes));
+        item->setData(0, JsonRole, QString::fromLatin1(QJsonDocument(tool).toJson(QJsonDocument::Indented)));
         item->setTextAlignment(1, Qt::AlignRight | Qt::AlignVCenter);
         item->setTextAlignment(2, Qt::AlignRight | Qt::AlignVCenter);
     }
