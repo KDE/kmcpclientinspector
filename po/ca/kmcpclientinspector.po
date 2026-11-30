@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 01:08+0000\n"
+"POT-Creation-Date: 2026-11-30 01:04+0000\n"
 "PO-Revision-Date: 2026-11-24 09:20+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -172,7 +172,7 @@ msgid "%1: not set (default: %2)"
 msgstr "%1: no establert (predeterminat: %2)"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:89
-#: widgets/actions/kmcpclientinspectorlisttoolswidget.cpp:12
+#: widgets/actions/kmcpclientinspectorlisttoolswidget.cpp:15
 #, kde-format
 msgctxt "@action:button"
 msgid "List Tools"
@@ -992,6 +992,45 @@ msgstr "Arguments JSON no vàlids: %1 (desplaçament %2)."
 #, kde-format
 msgid "Arguments must be a JSON object."
 msgstr "Els arguments han de ser un objecte JSON."
+
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:32
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Tool definitions are sent to the model with every request. Token count is "
+"estimated as one token per four bytes of compact JSON."
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#, fuzzy, kde-format
+#| msgctxt "@info server capability"
+#| msgid "Tools"
+msgctxt "@title:column"
+msgid "Tool"
+msgstr "Eines"
+
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#, kde-format
+msgctxt "@title:column"
+msgid "Size (bytes)"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#, kde-format
+msgctxt "@title:column"
+msgid "Estimated Tokens"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:99
+#, kde-format
+msgid ""
+"%1 tool, about %2 tokens (%3 bytes) added to the model context for each "
+"request."
+msgid_plural ""
+"%1 tools, about %2 tokens (%3 bytes) added to the model context for each "
+"request."
+msgstr[0] ""
+msgstr[1] ""
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
 #, kde-format
