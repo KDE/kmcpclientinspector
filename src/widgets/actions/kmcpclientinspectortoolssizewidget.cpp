@@ -52,7 +52,7 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     splitter->addWidget(mJsonPlainTextEditWidget);
 
     mainLayout->addWidget(mSummaryLabel);
-    mainLayout->addWidget(splitter);
+    mainLayout->addWidget(splitter, 1);
 }
 
 KMcpClientInspectorToolsSizeWidget::~KMcpClientInspectorToolsSizeWidget() = default;
