@@ -85,6 +85,7 @@
     <release version="0.4.0" type="snapshot">
       <description>
         <ul>
+          <li>Show token size for each tool.</li>
           <li>Add MCP server menu.</li>
           <li xml:lang="ca">Afegeix el menú de servidor MCP.</li>
           <li xml:lang="ca-valencia">Afig el menú de servidor MCP.</li>
