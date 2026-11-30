@@ -20,6 +20,8 @@ target_sources(
         kmcpclientinspectortabwidget.cpp
         kmcpclientinspectortabpage.h
         kmcpclientinspectortabpage.cpp
+        kmcpclientinspectorconfigurewidget.h
+        kmcpclientinspectorconfigurewidget.cpp
         libkmcpclientinspectorwidgets_private_export.h
         kmcpclientinspectorserversettingswidget.h
         kmcpclientinspectorserversettingswidget.cpp
