@@ -13,8 +13,10 @@
   <name>KMcpClientInspector</name>
   <name xml:lang="ar">KMcpClientInspector</name>
   <name xml:lang="ca">KMcpClientInspector</name>
+  <name xml:lang="ca-valencia">KMcpClientInspector</name>
   <name xml:lang="es">KMcpClientInspector</name>
   <name xml:lang="he">KMcpClientInspector</name>
+  <name xml:lang="it">KMcpClientInspector</name>
   <name xml:lang="ka">KMcpClientInspector</name>
   <name xml:lang="nl">KMcpClientInspecteur</name>
   <name xml:lang="pt-BR">KMcpClientInspector</name>
@@ -25,8 +27,10 @@
   <summary>MCP client inspector</summary>
   <summary xml:lang="ar">فاحص عميل MCP</summary>
   <summary xml:lang="ca">Inspector de client MCP</summary>
+  <summary xml:lang="ca-valencia">Inspector de client MCP</summary>
   <summary xml:lang="es">Inspector de clientes MCP</summary>
   <summary xml:lang="he">מאבחן לקוח MCP</summary>
+  <summary xml:lang="it">Inspector client MCP</summary>
   <summary xml:lang="ka">MCP კლიენტის ინსპექტორი</summary>
   <summary xml:lang="nl">MCP-clientinspecteur</summary>
   <summary xml:lang="pt-BR">Inspetor de cliente MCP</summary>
@@ -40,8 +44,10 @@
     </p>
     <p xml:lang="ar">يتيح KMcpClientInspector عرض تطبيقات عميل MCP.</p>
     <p xml:lang="ca">KMcpClientInspector permet mostrar aplicacions clients de MCP.</p>
+    <p xml:lang="ca-valencia">KMcpClientInspector permet mostrar aplicacions clients de MCP.</p>
     <p xml:lang="es">KMcpClientInspector permite mostrar aplicaciones clientes de MCP.</p>
     <p xml:lang="he">KMcpClientInspector מאפשר לך להציג יישומי לקוח mcp.</p>
+    <p xml:lang="it">KMcpClientInspector consente di visualizzare le applicazioni client MCP.</p>
     <p xml:lang="ka">KMcpClientInspector საშუალებას გაძლევთ, გამოიტანოთ mcp კლიენტის აპლიკაციები.</p>
     <p xml:lang="nl">KMcpClientInspecteur maakt het mogelijk om MCP-client-toepassingen weer te geven.</p>
     <p xml:lang="pt-BR">O KMcpClientInspector permite exibir aplicativos clientes MCP.</p>
@@ -81,8 +87,10 @@
         <ul>
           <li>Add MCP server menu.</li>
           <li xml:lang="ca">Afegeix el menú de servidor MCP.</li>
+          <li xml:lang="ca-valencia">Afig el menú de servidor MCP.</li>
           <li xml:lang="es">Añadir menú del servidor MCP.</li>
           <li xml:lang="he">נוסף תפריט שרת MCP.</li>
+          <li xml:lang="it">Aggiunge il menu per il server MCP</li>
           <li xml:lang="ka">დაემატა MCP სერვერის მენიუ.</li>
           <li xml:lang="nl">MCP-servermenu toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado menu de servidor MCP.</li>
@@ -98,8 +106,10 @@
           <li>Add call tool support.</li>
           <li xml:lang="ar">أضف دعم أداة الاستدعاء.</li>
           <li xml:lang="ca">Afegeix la implementació d'eina d'invocació.</li>
+          <li xml:lang="ca-valencia">Afig la implementació d'eina d'invocació.</li>
           <li xml:lang="es">Añadir compatibilidad con la herramienta de llamadas.</li>
           <li xml:lang="he">הוספת תמיכה בקריאה לכלים.</li>
+          <li xml:lang="it">Aggiunge il supporto per lo strumento di chiamata.</li>
           <li xml:lang="ka">დაემატა ხელსაწყოს გამოძახების მხარდაჭერა.</li>
           <li xml:lang="nl">Voegt ondersteuning van aanroephulpmiddelen toe</li>
           <li xml:lang="pt-BR">Adicionado suporte a ferramentas de chamada.</li>
@@ -110,8 +120,10 @@
           <li>Add What's new dialog.</li>
           <li xml:lang="ar">إضافة حوار «ما الجديد»</li>
           <li xml:lang="ca">Afegeix el diàleg Què hi ha de nou.</li>
+          <li xml:lang="ca-valencia">Afig el diàleg Què hi ha de nou.</li>
           <li xml:lang="es">Añadir diálogo de novedades.</li>
           <li xml:lang="he">הוספת חלונית מה חדש.</li>
+          <li xml:lang="it">Aggiunge la finestra Cosa c'è di nuovo</li>
           <li xml:lang="ka">დაემატა დიალოგი 'რა არის ახალი'.</li>
           <li xml:lang="nl">Dialoog Wat is nieuw toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado o diálogo "O que há de novo".</li>
@@ -128,8 +140,10 @@
     <screenshot type="default">
       <caption>Default Interface</caption>
       <caption xml:lang="ca">Interfície predeterminada</caption>
+      <caption xml:lang="ca-valencia">Interfície predeterminada</caption>
       <caption xml:lang="es">Interfaz predeterminada</caption>
       <caption xml:lang="he">ממשק ברירת מחדל</caption>
+      <caption xml:lang="it">Interfaccia predefinita</caption>
       <caption xml:lang="ka">ნაგულისხმევი ინტერფეისი</caption>
       <caption xml:lang="nl">Standaard interface</caption>
       <caption xml:lang="pt-BR">Interface padrão</caption>
