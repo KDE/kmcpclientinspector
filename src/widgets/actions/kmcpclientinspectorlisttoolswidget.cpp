@@ -18,9 +18,7 @@ KMcpClientInspectorListToolsWidget::KMcpClientInspectorListToolsWidget(TextAutoG
     , mToolsSizeWidget(new KMcpClientInspectorToolsSizeWidget(this))
 {
     mToolsSizeWidget->setObjectName(u"mToolsSizeWidget"_s);
-    auto mainLayout = qobject_cast<QVBoxLayout *>(layout());
-    Q_ASSERT(mainLayout);
-    mainLayout->addWidget(mToolsSizeWidget);
+    addWidgetInSplitter(mToolsSizeWidget);
 }
 
 KMcpClientInspectorListToolsWidget::~KMcpClientInspectorListToolsWidget() = default;

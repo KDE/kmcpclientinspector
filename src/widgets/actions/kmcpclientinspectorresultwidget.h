@@ -11,6 +11,7 @@
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolClientProtocolManager>
 class QJsonObject;
 class JsonPlainTextEditWidget;
+class QSplitter;
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorResultWidget : public KMcpClientInspectorActionTabPageBase
 {
     Q_OBJECT
@@ -23,9 +24,12 @@ public:
 
     virtual void setResult(const QJsonObject &obj);
 
+    void addWidgetInSplitter(QWidget *w);
+
 protected:
     void showJson(const QJsonObject &obj);
 
 private:
     JsonPlainTextEditWidget *const mJsonPlainTextEditWidget;
+    QSplitter *const mSplitter;
 };
