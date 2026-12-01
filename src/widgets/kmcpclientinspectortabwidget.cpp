@@ -45,6 +45,7 @@ void KMcpClientInspectorTabWidget::loadServers()
     }
     // Servers removed or disabled
     qDeleteAll(pages);
+    Q_EMIT hasPagesChanged(count() > 0);
 }
 
 KMcpClientInspectorTabPage *KMcpClientInspectorTabWidget::createPage(const TextAutoGenerateTextMcpProtocolCore::McpServer &server)

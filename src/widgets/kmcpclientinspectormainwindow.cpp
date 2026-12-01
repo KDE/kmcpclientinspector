@@ -45,6 +45,7 @@ KMcpClientInspectorMainWindow::KMcpClientInspectorMainWindow(const QList<KAboutR
     mServerMenu->slotUpdateServerMenu();
     connect(mServerMenu, &McpServerMenu::serverSelected, mMainWidget, &KMcpClientInspectorCentralWidget::setServerSelected);
     connect(mMainWidget, &KMcpClientInspectorCentralWidget::serverChanged, mServerMenu, &McpServerMenu::setCurrentServer);
+    connect(mMainWidget, &KMcpClientInspectorCentralWidget::configureClicked, this, &KMcpClientInspectorMainWindow::slotConfigure);
 }
 
 KMcpClientInspectorMainWindow::~KMcpClientInspectorMainWindow() = default;

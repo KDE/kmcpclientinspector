@@ -10,6 +10,7 @@
 #include <QWidget>
 class KMcpClientInspectorTabWidget;
 class KMcpClientInspectorManager;
+class KMcpClientInspectorConfigureWidget;
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorCentralWidget : public QWidget
 {
     Q_OBJECT
@@ -25,9 +26,11 @@ public:
 
 Q_SIGNALS:
     void serverChanged(int index);
+    void configureClicked();
 
 private:
     KMcpClientInspectorTabWidget *const mTabWidget;
+    KMcpClientInspectorConfigureWidget *const mConfigureWidget;
     KMcpClientInspectorManager *const mManager;
     QList<KAboutRelease> mReleases;
 };

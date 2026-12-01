@@ -5,9 +5,11 @@
  */
 
 #include "kmcpclientinspectorcentralwidget.h"
+#include "kmcpclientinspectorconfigurewidget.h"
 #include "kmcpclientinspectorglobalconfig.h"
 #include "kmcpclientinspectormanager.h"
 #include "kmcpclientinspectortabwidget.h"
+#include <QStackedWidget>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/WhatsNewMessageNgWidget>
 #include <TextAddonsWidgets/WhatsNewNgUtils>
@@ -16,6 +18,7 @@ using namespace Qt::Literals::StringLiterals;
 KMcpClientInspectorCentralWidget::KMcpClientInspectorCentralWidget(const QList<KAboutRelease> &releases, KMcpClientInspectorManager *manager, QWidget *parent)
     : QWidget{parent}
     , mTabWidget(new KMcpClientInspectorTabWidget(manager, this))
+    , mConfigureWidget(new KMcpClientInspectorConfigureWidget(this))
     , mManager(manager)
     , mReleases(releases)
 {
@@ -47,8 +50,22 @@ KMcpClientInspectorCentralWidget::KMcpClientInspectorCentralWidget(const QList<K
         }
     }
 
-    mainLayout->addWidget(mTabWidget);
+    auto stackedWidget = new QStackedWidget(this);
+    stackedWidget->setObjectName("stackedWidget"_L1);
+    stackedWidget->addWidget(mTabWidget);
+    stackedWidget->addWidget(mConfigureWidget);
+    stackedWidget->setCurrentWidget(mTabWidget);
+
+    mainLayout->addWidget(stackedWidget);
     connect(mTabWidget, &KMcpClientInspectorTabWidget::currentChanged, this, &KMcpClientInspectorCentralWidget::serverChanged);
+    connect(mConfigureWidget, &KMcpClientInspectorConfigureWidget::configureClicked, this, &KMcpClientInspectorCentralWidget::configureClicked);
+    connect(mTabWidget, &KMcpClientInspectorTabWidget::hasPagesChanged, this, [this, stackedWidget](bool hasPages) {
+        if (hasPages) {
+            stackedWidget->setCurrentWidget(mTabWidget);
+        } else {
+            stackedWidget->setCurrentWidget(mConfigureWidget);
+        }
+    });
 }
 
 KMcpClientInspectorCentralWidget::~KMcpClientInspectorCentralWidget() = default;

@@ -23,6 +23,9 @@ public:
     // Synchronize tabs with servers model, existing pages are kept
     void loadServers();
 
+Q_SIGNALS:
+    void hasPagesChanged(bool hasPages);
+
 private:
     [[nodiscard]] LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT KMcpClientInspectorTabPage *createPage(const TextAutoGenerateTextMcpProtocolCore::McpServer &server);
     KMcpClientInspectorManager *const mManager;
