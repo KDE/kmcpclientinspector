@@ -25,3 +25,5 @@ KMcpClientInspectorConfigureWidget::KMcpClientInspectorConfigureWidget(QWidget *
 }
 
 KMcpClientInspectorConfigureWidget::~KMcpClientInspectorConfigureWidget() = default;
+
+#include "moc_kmcpclientinspectorconfigurewidget.cpp"
