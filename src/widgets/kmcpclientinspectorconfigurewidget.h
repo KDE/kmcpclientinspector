@@ -14,4 +14,7 @@ class KMcpClientInspectorConfigureWidget : public QWidget
 public:
     explicit KMcpClientInspectorConfigureWidget(QWidget *parent = nullptr);
     ~KMcpClientInspectorConfigureWidget() override;
+
+Q_SIGNALS:
+    void configureClicked();
 };
