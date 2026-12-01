@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:04+0000\n"
-"PO-Revision-Date: 2026-11-26 07:09+0100\n"
+"POT-Creation-Date: 2026-12-01 01:03+0000\n"
+"PO-Revision-Date: 2026-11-30 08:07+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1000,28 +1000,28 @@ msgid ""
 "Tool definitions are sent to the model with every request. Token count is "
 "estimated as one token per four bytes of compact JSON."
 msgstr ""
+"ხელსაწყოს აღწერები მოდელს ყოველ მოთხოვნასთან ერთად ეგზავნება. ტოკენების "
+"რაოდენობა დაახლოებით ერთი ტოკენია კომპაქტური JSON-ის ყოველი ოთხი ბაიტისთვის."
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tools"
+#, kde-format
 msgctxt "@title:column"
 msgid "Tool"
-msgstr "ხელსაწყოები"
+msgstr "ხელსაწყო"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
-msgstr ""
+msgstr "ზომა (ბაიტი)"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
-msgstr ""
+msgstr "სავარაუდო ტოკენები"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:99
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:100
 #, kde-format
 msgid ""
 "%1 tool, about %2 tokens (%3 bytes) added to the model context for each "
@@ -1030,7 +1030,11 @@ msgid_plural ""
 "%1 tools, about %2 tokens (%3 bytes) added to the model context for each "
 "request."
 msgstr[0] ""
+"%1 ხელსაწყო. დაახლ %2 ტოკენი (%3 ბაიტი) დაემატა მოდელი კონტექსტს თითოეული "
+"მოთხოვნისთვის."
 msgstr[1] ""
+"%1 ხელსაწყო. დაახლ %2 ტოკენი (%3 ბაიტი) დაემატა მოდელი კონტექსტს თითოეული "
+"მოთხოვნისთვის."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
 #, kde-format

@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:04+0000\n"
-"PO-Revision-Date: 2026-11-24 08:37+0200\n"
+"POT-Creation-Date: 2026-12-01 01:03+0000\n"
+"PO-Revision-Date: 2026-11-30 09:22+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1009,28 +1009,28 @@ msgid ""
 "Tool definitions are sent to the model with every request. Token count is "
 "estimated as one token per four bytes of compact JSON."
 msgstr ""
+"Визначення інструментів буде надіслано моделі з кожним запитом. Кількість "
+"жетонів оцінюється як один жетон на чотири байти компактного JSON."
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tools"
+#, kde-format
 msgctxt "@title:column"
 msgid "Tool"
-msgstr "Інструменти"
+msgstr "Інструмент"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
-msgstr ""
+msgstr "Розмір (у байтах)"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
-msgstr ""
+msgstr "Оцінка жетонів"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:99
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:100
 #, kde-format
 msgid ""
 "%1 tool, about %2 tokens (%3 bytes) added to the model context for each "
@@ -1039,9 +1039,17 @@ msgid_plural ""
 "%1 tools, about %2 tokens (%3 bytes) added to the model context for each "
 "request."
 msgstr[0] ""
+"%1 інструмент, до контексту моделі для кожного запиту додається приблизно %2 "
+"жетонів (%3 байтів)."
 msgstr[1] ""
+"%1 інструменти, до контексту моделі для кожного запиту додається приблизно "
+"%2 жетонів (%3 байтів)."
 msgstr[2] ""
+"%1 інструментів, до контексту моделі для кожного запиту додається приблизно "
+"%2 жетонів (%3 байтів)."
 msgstr[3] ""
+"%1 інструмент, до контексту моделі для кожного запиту додається приблизно %2 "
+"жетонів (%3 байтів)."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
 #, kde-format

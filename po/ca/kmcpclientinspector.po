@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:04+0000\n"
-"PO-Revision-Date: 2026-11-24 09:20+0100\n"
+"POT-Creation-Date: 2026-12-01 01:03+0000\n"
+"PO-Revision-Date: 2026-11-30 10:02+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -1000,28 +1000,29 @@ msgid ""
 "Tool definitions are sent to the model with every request. Token count is "
 "estimated as one token per four bytes of compact JSON."
 msgstr ""
+"Les definicions d'eina s'envien al model amb cada sol·licitud. El comptador "
+"de segments textuals s'estima en un segment per cada quatre bytes de JSON "
+"compacte."
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tools"
+#, kde-format
 msgctxt "@title:column"
 msgid "Tool"
-msgstr "Eines"
+msgstr "Eina"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
-msgstr ""
+msgstr "Mida (bytes)"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
-msgstr ""
+msgstr "Segments textuals estimats"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:99
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:100
 #, kde-format
 msgid ""
 "%1 tool, about %2 tokens (%3 bytes) added to the model context for each "
@@ -1030,7 +1031,11 @@ msgid_plural ""
 "%1 tools, about %2 tokens (%3 bytes) added to the model context for each "
 "request."
 msgstr[0] ""
+"%1 eina, s'han afegit al voltant de %2 segments textuals (%3 bytes) al "
+"context del model a cada sol·licitud."
 msgstr[1] ""
+"%1 eines, s'han afegit al voltant de %2 segments textuals (%3 bytes) al "
+"context del model a cada sol·licitud."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
 #, kde-format
