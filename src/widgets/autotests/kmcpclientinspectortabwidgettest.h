@@ -18,4 +18,5 @@ private Q_SLOTS:
     void shouldHaveDefaultValues();
     void shouldCreateTabsForEnabledServers();
     void shouldKeepExistingPagesWhenServersChanged();
+    void shouldEmitHasPagesChanged();
 };

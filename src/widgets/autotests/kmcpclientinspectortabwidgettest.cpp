@@ -9,6 +9,7 @@
 #include "kmcpclientinspectortabpage.h"
 #include "kmcpclientinspectortabwidget.h"
 #include <QPointer>
+#include <QSignalSpy>
 #include <QTest>
 #include <TextAutoGenerateTextMcpProtocolCore/McpServer>
 #include <TextAutoGenerateTextMcpProtocolCore/McpServerModel>
@@ -89,6 +90,30 @@ void KMcpClientInspectorTabWidgetTest::shouldKeepExistingPagesWhenServersChanged
     QCOMPARE(w.tabText(1), u"foo2"_s);
     // QCOMPARE(page(w, 2), page1.data());
     QCOMPARE(w.tabText(2), u"new"_s);
+}
+
+void KMcpClientInspectorTabWidgetTest::shouldEmitHasPagesChanged()
+{
+    KMcpClientInspectorManager manager;
+    KMcpClientInspectorTabWidget w(&manager);
+    QSignalSpy spy(&w, &KMcpClientInspectorTabWidget::hasPagesChanged);
+
+    // No server
+    w.loadServers();
+    QCOMPARE(spy.count(), 1);
+    QCOMPARE(spy.at(0).at(0).toBool(), false);
+
+    // Enabled server
+    manager.mcpServerModel()->setMcpServers({createServer("1", u"foo"_s)});
+    w.loadServers();
+    QCOMPARE(spy.count(), 2);
+    QCOMPARE(spy.at(1).at(0).toBool(), true);
+
+    // Only disabled servers
+    manager.mcpServerModel()->setMcpServers({createServer("1", u"foo"_s, false)});
+    w.loadServers();
+    QCOMPARE(spy.count(), 3);
+    QCOMPARE(spy.at(2).at(0).toBool(), false);
 }
 
 #include "moc_kmcpclientinspectortabwidgettest.cpp"

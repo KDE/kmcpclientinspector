@@ -6,9 +6,10 @@
 
 #pragma once
 
+#include "libkmcpclientinspectorwidgets_private_export.h"
 #include <QWidget>
 
-class KMcpClientInspectorConfigureWidget : public QWidget
+class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorConfigureWidget : public QWidget
 {
     Q_OBJECT
 public:
