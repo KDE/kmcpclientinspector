@@ -21,6 +21,7 @@
   <name xml:lang="nl">KMcpClientInspecteur</name>
   <name xml:lang="pt-BR">KMcpClientInspector</name>
   <name xml:lang="sk">KMcpClientInspector</name>
+  <name xml:lang="sl">KMcpClientInspector</name>
   <name xml:lang="uk">KMcpClientInspector</name>
   <name xml:lang="zh-CN">KMcpClientInspector</name>
   <summary>MCP client inspector</summary>
@@ -34,6 +35,7 @@
   <summary xml:lang="nl">MCP-clientinspecteur</summary>
   <summary xml:lang="pt-BR">Inspetor de cliente MCP</summary>
   <summary xml:lang="sk">Inšpektor MCP klientov</summary>
+  <summary xml:lang="sl">Inšpektor odjemalca MCP</summary>
   <summary xml:lang="uk">Ревізор клієнта MCP</summary>
   <summary xml:lang="zh-CN">MCP 客户端检查器</summary>
   <description>
@@ -50,6 +52,7 @@
     <p xml:lang="nl">KMcpClientInspecteur maakt het mogelijk om MCP-client-toepassingen weer te geven.</p>
     <p xml:lang="pt-BR">O KMcpClientInspector permite exibir aplicativos clientes MCP.</p>
     <p xml:lang="sk">KMcpClientInspector umožňuje zobraziť aplikácie MCP klientov.</p>
+    <p xml:lang="sl">KMcpClientInspector omogoča prikaz odjemalskih aplikacij mcp.</p>
     <p xml:lang="uk">KMcpClientInspector надає змогу показувати програми-клієнти mcp.</p>
     <p xml:lang="zh-CN">KMcpClientInspector 允许显示 mcp 客户端应用。</p>
   </description>
@@ -93,6 +96,7 @@
           <li xml:lang="nl">Voegt ondersteuning van aanroephulpmiddelen toe</li>
           <li xml:lang="pt-BR">Adicionado suporte a ferramentas de chamada.</li>
           <li xml:lang="sk">Pridaná podpora volania nástrojov.</li>
+          <li xml:lang="sl">Dodajte podporo za orodje za klice.</li>
           <li xml:lang="uk">Додано підтримку виклику інструменту.</li>
           <li xml:lang="zh-CN">添加工具调用支持。</li>
           <li>Add What's new dialog.</li>
@@ -106,6 +110,7 @@
           <li xml:lang="nl">Dialoog Wat is nieuw toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado o diálogo "O que há de novo".</li>
           <li xml:lang="sk">Pridaný dialóg Čo je nové.</li>
+          <li xml:lang="sl">Pogovorno okno Dodaj kaj je novega.</li>
           <li xml:lang="uk">Додано вікно «Що нового?».</li>
           <li xml:lang="zh-CN">添加新功能对话框。</li>
         </ul>
