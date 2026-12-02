@@ -86,6 +86,13 @@
       <description>
         <ul>
           <li>Show token size for each tool.</li>
+          <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
+          <li xml:lang="es">Mostrar el tamaño del token para cada herramienta.</li>
+          <li xml:lang="ka">ტოკენის ზომის ჩვენება თითოეული ხელსაწყოსთვის.</li>
+          <li xml:lang="nl">Grootte van token voor elk hulpmiddel tonen</li>
+          <li xml:lang="pt-BR">Mostrar o tamanho em tokens para cada ferramenta.</li>
+          <li xml:lang="tr">Her bir araç için jeton boyutu gösteriliyor.</li>
+          <li xml:lang="uk">Показ розміру жетона для кожного інструмента.</li>
           <li>Add MCP server menu.</li>
           <li xml:lang="ca">Afegeix el menú de servidor MCP.</li>
           <li xml:lang="ca-valencia">Afig el menú de servidor MCP.</li>
