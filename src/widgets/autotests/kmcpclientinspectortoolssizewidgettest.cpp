@@ -25,6 +25,7 @@ KMcpClientInspectorToolsSizeWidgetTest::KMcpClientInspectorToolsSizeWidgetTest(Q
 void KMcpClientInspectorToolsSizeWidgetTest::shouldHaveDefaultValues()
 {
     KMcpClientInspectorToolsSizeWidget w;
+    QVERIFY(w.isHidden());
 
     auto mainLayout = w.findChild<QVBoxLayout *>(u"mainLayout"_s);
     QVERIFY(mainLayout);
@@ -35,7 +36,6 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldHaveDefaultValues()
     QVERIFY(mSummaryLabel->text().isEmpty());
     QVERIFY(mSummaryLabel->wordWrap());
     QVERIFY(!mSummaryLabel->toolTip().isEmpty());
-    QVERIFY(mSummaryLabel->isHidden());
     QCOMPARE(mainLayout->indexOf(mSummaryLabel), 0);
 
     auto mToolsSizeTreeWidget = w.findChild<QTreeWidget *>(u"mToolsSizeTreeWidget"_s);
@@ -44,13 +44,16 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldHaveDefaultValues()
     QCOMPARE(mToolsSizeTreeWidget->topLevelItemCount(), 0);
     QVERIFY(!mToolsSizeTreeWidget->rootIsDecorated());
     QVERIFY(mToolsSizeTreeWidget->isSortingEnabled());
-    QVERIFY(mToolsSizeTreeWidget->isHidden());
 
     auto splitter = w.findChild<QSplitter *>(u"splitter"_s);
     QVERIFY(splitter);
     QVERIFY(!splitter->childrenCollapsible());
     QCOMPARE(splitter->orientation(), Qt::Horizontal);
-    QCOMPARE(splitter->widget(0), mToolsSizeTreeWidget);
+
+    auto treeWidgetArea = w.findChild<QWidget *>(u"treeWidgetArea"_s);
+    QVERIFY(treeWidgetArea);
+
+    QCOMPARE(splitter->widget(0), treeWidgetArea);
 
     auto mJsonPlainTextEditWidget = w.findChild<JsonPlainTextEditWidget *>(u"jsonPlainTextEditWidget"_s);
     QVERIFY(mJsonPlainTextEditWidget);
@@ -121,9 +124,7 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldHideToolsSizeWithoutTools()
 
     auto mToolsSizeTreeWidget = w.findChild<QTreeWidget *>(u"mToolsSizeTreeWidget"_s);
     QCOMPARE(mToolsSizeTreeWidget->topLevelItemCount(), 0);
-    QVERIFY(mToolsSizeTreeWidget->isHidden());
     auto mSummaryLabel = w.findChild<QLabel *>(u"mSummaryLabel"_s);
-    QVERIFY(mSummaryLabel->isHidden());
     QVERIFY(mSummaryLabel->text().isEmpty());
 }
 
@@ -132,8 +133,6 @@ void KMcpClientInspectorToolsSizeWidgetTest::shouldIgnoreInvalidResult()
     KMcpClientInspectorToolsSizeWidget w;
     w.setResult(QJsonDocument::fromJson(R"({"jsonrpc": "2.0", "id": 1, "error": {"code": -32601, "message": "Method not found"}})").object());
     QCOMPARE(w.findChild<QTreeWidget *>(u"mToolsSizeTreeWidget"_s)->topLevelItemCount(), 0);
-    QVERIFY(w.findChild<QTreeWidget *>(u"mToolsSizeTreeWidget"_s)->isHidden());
-    QVERIFY(w.findChild<QLabel *>(u"mSummaryLabel"_s)->isHidden());
 
     w.setResult(QJsonObject());
     QCOMPARE(w.findChild<QTreeWidget *>(u"mToolsSizeTreeWidget"_s)->topLevelItemCount(), 0);

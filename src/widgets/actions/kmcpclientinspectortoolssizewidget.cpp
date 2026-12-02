@@ -38,12 +38,22 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     splitter->setObjectName(u"splitter"_s);
     splitter->setChildrenCollapsible(false);
 
+    auto treeWidgetArea = new QWidget(this);
+    treeWidgetArea->setObjectName(u"treeWidgetArea"_s);
+    auto treeWidgetAreaLayout = new QVBoxLayout(treeWidgetArea);
+    treeWidgetAreaLayout->setContentsMargins({});
+
+    auto searchLineEdit = new KTreeWidgetSearchLine(this, mToolsSizeTreeWidget);
+    searchLineEdit->setObjectName(u"searchLineEdit"_s);
+
     mToolsSizeTreeWidget->setObjectName(u"mToolsSizeTreeWidget"_s);
     mToolsSizeTreeWidget->setRootIsDecorated(false);
     mToolsSizeTreeWidget->setSortingEnabled(true);
     mToolsSizeTreeWidget->setHeaderLabels({i18nc("@title:column", "Tool"), i18nc("@title:column", "Size (bytes)"), i18nc("@title:column", "Estimated Tokens")});
     mToolsSizeTreeWidget->header()->setSectionResizeMode(0, QHeaderView::Stretch);
-    splitter->addWidget(mToolsSizeTreeWidget);
+    treeWidgetAreaLayout->addWidget(searchLineEdit);
+    treeWidgetAreaLayout->addWidget(mToolsSizeTreeWidget);
+    splitter->addWidget(treeWidgetArea);
 
     connect(mToolsSizeTreeWidget, &QTreeWidget::itemClicked, this, &KMcpClientInspectorToolsSizeWidget::setToolJson);
 
