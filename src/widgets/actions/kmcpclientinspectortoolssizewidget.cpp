@@ -7,6 +7,7 @@
 #include "kmcpclientinspectortoolssizewidget.h"
 #include "misc/jsonplaintexteditwidget.h"
 #include <KLocalizedString>
+#include <KTreeWidgetSearchLine>
 #include <QHeaderView>
 #include <QJsonArray>
 #include <QJsonDocument>
@@ -31,7 +32,6 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     mSummaryLabel->setToolTip(i18nc("@info:tooltip",
                                     "Tool definitions are sent to the model with every request. "
                                     "Token count is estimated as one token per four bytes of compact JSON."));
-    mSummaryLabel->setVisible(false);
 
     auto splitter = new QSplitter(this);
     splitter->setOrientation(Qt::Horizontal);
@@ -43,7 +43,6 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
     mToolsSizeTreeWidget->setSortingEnabled(true);
     mToolsSizeTreeWidget->setHeaderLabels({i18nc("@title:column", "Tool"), i18nc("@title:column", "Size (bytes)"), i18nc("@title:column", "Estimated Tokens")});
     mToolsSizeTreeWidget->header()->setSectionResizeMode(0, QHeaderView::Stretch);
-    mToolsSizeTreeWidget->setVisible(false);
     splitter->addWidget(mToolsSizeTreeWidget);
 
     connect(mToolsSizeTreeWidget, &QTreeWidget::itemClicked, this, &KMcpClientInspectorToolsSizeWidget::setToolJson);
@@ -53,6 +52,7 @@ KMcpClientInspectorToolsSizeWidget::KMcpClientInspectorToolsSizeWidget(QWidget *
 
     mainLayout->addWidget(mSummaryLabel);
     mainLayout->addWidget(splitter, 1);
+    setVisible(false);
 }
 
 KMcpClientInspectorToolsSizeWidget::~KMcpClientInspectorToolsSizeWidget() = default;
@@ -94,8 +94,7 @@ void KMcpClientInspectorToolsSizeWidget::setResult(const QJsonObject &obj)
     mToolsSizeTreeWidget->sortByColumn(2, Qt::DescendingOrder);
 
     const bool hasTools = !tools.isEmpty();
-    mToolsSizeTreeWidget->setVisible(hasTools);
-    mSummaryLabel->setVisible(hasTools);
+    setVisible(hasTools);
     if (hasTools) {
         mSummaryLabel->setText(i18np("%1 tool, about %2 tokens (%3 bytes) added to the model context for each request.",
                                      "%1 tools, about %2 tokens (%3 bytes) added to the model context for each request.",
