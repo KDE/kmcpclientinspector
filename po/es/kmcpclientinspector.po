@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:03+0000\n"
-"PO-Revision-Date: 2026-11-25 00:42+0100\n"
+"POT-Creation-Date: 2026-12-02 01:10+0000\n"
+"PO-Revision-Date: 2026-12-01 21:56+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -1002,26 +1002,27 @@ msgid ""
 "Tool definitions are sent to the model with every request. Token count is "
 "estimated as one token per four bytes of compact JSON."
 msgstr ""
+"Las definiciones de las herramientas se envían al modelo con cada solicitud. "
+"El recuento de tókenes se estima en un token por cada cuatro bytes de JSON "
+"compacto."
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tools"
+#, kde-format
 msgctxt "@title:column"
 msgid "Tool"
-msgstr "Herramientas"
+msgstr "Herramienta"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
-msgstr ""
+msgstr "Tamaño (bytes)"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
-msgstr ""
+msgstr "Tókenes estimados"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:100
 #, kde-format
@@ -1032,7 +1033,11 @@ msgid_plural ""
 "%1 tools, about %2 tokens (%3 bytes) added to the model context for each "
 "request."
 msgstr[0] ""
+"%1 herramienta, alrededor de %2 tókenes (%3 bytes) añadidos al contexto del "
+"modelo para cada solicitud."
 msgstr[1] ""
+"%1 herramientas, alrededor de %2 tókenes (%3 bytes) añadidos al contexto del "
+"modelo para cada solicitud."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
 #, kde-format
@@ -1219,6 +1224,14 @@ msgctxt "@action:button"
 msgid "Open"
 msgstr "Abrir"
 
+#: widgets/kmcpclientinspectorconfigurewidget.cpp:18
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Configure Roots"
+msgctxt "@action:button"
+msgid "Configure…"
+msgstr "Configurar raíces"
+
 #: widgets/kmcpclientinspectorconnectbuttonswidget.cpp:14
 #, kde-format
 msgctxt "@action:button"
@@ -1231,7 +1244,7 @@ msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Desconectar"
 
-#: widgets/kmcpclientinspectormainwindow.cpp:68
+#: widgets/kmcpclientinspectormainwindow.cpp:69
 #, kde-format
 msgid "What's new"
 msgstr "Novedades"

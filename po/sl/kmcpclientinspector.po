@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:03+0000\n"
+"POT-Creation-Date: 2026-12-02 01:10+0000\n"
 "PO-Revision-Date: 2026-11-18 10:42+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -11,8 +11,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100>=3 && n"
-"%100<=4 ? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
+"%100==4 ? 3 : 0);\n"
 "X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
@@ -1222,6 +1222,14 @@ msgctxt "@action:button"
 msgid "Open"
 msgstr "Odpri"
 
+#: widgets/kmcpclientinspectorconfigurewidget.cpp:18
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Configure Roots"
+msgctxt "@action:button"
+msgid "Configure…"
+msgstr "Konfiguriraj korene"
+
 #: widgets/kmcpclientinspectorconnectbuttonswidget.cpp:14
 #, kde-format
 msgctxt "@action:button"
@@ -1234,7 +1242,7 @@ msgctxt "@action:button"
 msgid "Disconnect"
 msgstr "Prekini povezavo"
 
-#: widgets/kmcpclientinspectormainwindow.cpp:68
+#: widgets/kmcpclientinspectormainwindow.cpp:69
 #, kde-format
 msgid "What's new"
 msgstr "Kaj je novega"
