@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:10+0000\n"
+"POT-Creation-Date: 2026-12-03 01:05+0000\n"
 "PO-Revision-Date: 2026-11-22 08:57\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -976,7 +976,7 @@ msgstr "无效的 JSON 参数：%1 (偏移 %2)。"
 msgid "Arguments must be a JSON object."
 msgstr "参数必须是 JSON 对象。"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:32
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:33
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -986,25 +986,25 @@ msgstr ""
 "每次请求都会将工具定义发送给模型。词元数按紧凑 JSON 的每 4 字节对应 1 个词元"
 "进行估算。"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Tool"
 msgstr "工具"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
 msgstr "大小 (字节)"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
 msgstr "估计词元数"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:100
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:109
 #, kde-format
 msgid ""
 "%1 tool, about %2 tokens (%3 bytes) added to the model context for each "

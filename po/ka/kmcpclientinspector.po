@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:10+0000\n"
-"PO-Revision-Date: 2026-11-30 08:07+0100\n"
+"POT-Creation-Date: 2026-12-03 01:05+0000\n"
+"PO-Revision-Date: 2026-12-02 08:03+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -993,7 +993,7 @@ msgstr "არასწორი JSON არგუმენტების: %1 (
 msgid "Arguments must be a JSON object."
 msgstr "არგუმენტების JSON ობიექტი უნდა იყოს."
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:32
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:33
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1003,25 +1003,25 @@ msgstr ""
 "ხელსაწყოს აღწერები მოდელს ყოველ მოთხოვნასთან ერთად ეგზავნება. ტოკენების "
 "რაოდენობა დაახლოებით ერთი ტოკენია კომპაქტური JSON-ის ყოველი ოთხი ბაიტისთვის."
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Tool"
 msgstr "ხელსაწყო"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
 msgstr "ზომა (ბაიტი)"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
 msgstr "სავარაუდო ტოკენები"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:100
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:109
 #, kde-format
 msgid ""
 "%1 tool, about %2 tokens (%3 bytes) added to the model context for each "
@@ -1221,12 +1221,10 @@ msgid "Open"
 msgstr "გახსნა"
 
 #: widgets/kmcpclientinspectorconfigurewidget.cpp:18
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Configure Roots"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
-msgstr "ფესვების მორგება"
+msgstr "მორგება…"
 
 #: widgets/kmcpclientinspectorconnectbuttonswidget.cpp:14
 #, kde-format

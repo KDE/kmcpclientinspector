@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:10+0000\n"
-"PO-Revision-Date: 2026-12-01 21:56+0100\n"
+"POT-Creation-Date: 2026-12-03 01:05+0000\n"
+"PO-Revision-Date: 2026-12-02 11:16+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -995,7 +995,7 @@ msgstr "Argumentos JSON no válidos: %1 (desplazamiento %2)."
 msgid "Arguments must be a JSON object."
 msgstr "Los argumentos deben ser un objeto JSON."
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:32
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:33
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1006,25 +1006,25 @@ msgstr ""
 "El recuento de tókenes se estima en un token por cada cuatro bytes de JSON "
 "compacto."
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Tool"
 msgstr "Herramienta"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
 msgstr "Tamaño (bytes)"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:44
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
 msgstr "Tókenes estimados"
 
-#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:100
+#: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:109
 #, kde-format
 msgid ""
 "%1 tool, about %2 tokens (%3 bytes) added to the model context for each "
@@ -1225,12 +1225,10 @@ msgid "Open"
 msgstr "Abrir"
 
 #: widgets/kmcpclientinspectorconfigurewidget.cpp:18
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Configure Roots"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
-msgstr "Configurar raíces"
+msgstr "Configurar…"
 
 #: widgets/kmcpclientinspectorconnectbuttonswidget.cpp:14
 #, kde-format
