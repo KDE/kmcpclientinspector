@@ -20,7 +20,9 @@
   <name xml:lang="ka">KMcpClientInspector</name>
   <name xml:lang="nl">KMcpClientInspecteur</name>
   <name xml:lang="pt-BR">KMcpClientInspector</name>
+  <name xml:lang="ru">KMcpClientInspector</name>
   <name xml:lang="sk">KMcpClientInspector</name>
+  <name xml:lang="sl">KMcpClientInspector</name>
   <name xml:lang="tr">K MCP İstemcisi Denetçisi</name>
   <name xml:lang="uk">KMcpClientInspector</name>
   <name xml:lang="zh-CN">KMcpClientInspector</name>
@@ -34,7 +36,9 @@
   <summary xml:lang="ka">MCP კლიენტის ინსპექტორი</summary>
   <summary xml:lang="nl">MCP-clientinspecteur</summary>
   <summary xml:lang="pt-BR">Inspetor de cliente MCP</summary>
+  <summary xml:lang="ru">Инспектор клиента MCP</summary>
   <summary xml:lang="sk">Inšpektor MCP klientov</summary>
+  <summary xml:lang="sl">MCP client inspector</summary>
   <summary xml:lang="tr">MCP istemcisi denetçisi</summary>
   <summary xml:lang="uk">Ревізор клієнта MCP</summary>
   <summary xml:lang="zh-CN">MCP 客户端检查器</summary>
@@ -51,7 +55,9 @@
     <p xml:lang="ka">KMcpClientInspector საშუალებას გაძლევთ, გამოიტანოთ mcp კლიენტის აპლიკაციები.</p>
     <p xml:lang="nl">KMcpClientInspecteur maakt het mogelijk om MCP-client-toepassingen weer te geven.</p>
     <p xml:lang="pt-BR">O KMcpClientInspector permite exibir aplicativos clientes MCP.</p>
+    <p xml:lang="ru">KMcpClientInspector позволяет просматривать клиентские приложения MCP.</p>
     <p xml:lang="sk">KMcpClientInspector umožňuje zobraziť aplikácie MCP klientov.</p>
+    <p xml:lang="sl">KMcpClientInspector omogoča prikaz odjemalskih aplikacij MCP.</p>
     <p xml:lang="tr">K MCP İstemcisi Denetçisi, MCP istemcisi uygulamalarını göstermeye olanak tanır.</p>
     <p xml:lang="uk">KMcpClientInspector надає змогу показувати програми-клієнти mcp.</p>
     <p xml:lang="zh-CN">KMcpClientInspector 允许显示 mcp 客户端应用。</p>
@@ -86,14 +92,18 @@
       <description>
         <ul>
           <li>Show token size for each tool.</li>
+          <li xml:lang="ar">عرض حجم الرمز المميز لكل أداة.</li>
           <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
           <li xml:lang="es">Mostrar el tamaño del token para cada herramienta.</li>
           <li xml:lang="ka">ტოკენის ზომის ჩვენება თითოეული ხელსაწყოსთვის.</li>
           <li xml:lang="nl">Grootte van token voor elk hulpmiddel tonen</li>
           <li xml:lang="pt-BR">Mostrar o tamanho em tokens para cada ferramenta.</li>
+          <li xml:lang="ru">Показ размера в токенах для каждого инструмента.</li>
+          <li xml:lang="sl">Prikaže velikost žetonov za vsako orodje.</li>
           <li xml:lang="tr">Her bir araç için jeton boyutu gösteriliyor.</li>
           <li xml:lang="uk">Показ розміру жетона для кожного інструмента.</li>
           <li>Add MCP server menu.</li>
+          <li xml:lang="ar">قائمة إضافة خادم MCP.</li>
           <li xml:lang="ca">Afegeix el menú de servidor MCP.</li>
           <li xml:lang="ca-valencia">Afig el menú de servidor MCP.</li>
           <li xml:lang="es">Añadir menú del servidor MCP.</li>
@@ -102,6 +112,8 @@
           <li xml:lang="ka">დაემატა MCP სერვერის მენიუ.</li>
           <li xml:lang="nl">MCP-servermenu toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado menu de servidor MCP.</li>
+          <li xml:lang="ru">Добавлено меню серверов MCP.</li>
+          <li xml:lang="sl">Dodaj meni strežnika MCP.</li>
           <li xml:lang="tr">MCP sunucusu menüsü eklendi.</li>
           <li xml:lang="uk">Додано меню сервера MCP.</li>
           <li xml:lang="zh-CN">添加 MCP 服务器菜单。</li>
@@ -121,7 +133,9 @@
           <li xml:lang="ka">დაემატა ხელსაწყოს გამოძახების მხარდაჭერა.</li>
           <li xml:lang="nl">Voegt ondersteuning van aanroephulpmiddelen toe</li>
           <li xml:lang="pt-BR">Adicionado suporte a ferramentas de chamada.</li>
+          <li xml:lang="ru">Добавлена поддержка вызова инструментов.</li>
           <li xml:lang="sk">Pridaná podpora volania nástrojov.</li>
+          <li xml:lang="sl">Dodaj podporo za orodja za klice.</li>
           <li xml:lang="tr">Çağrı aracı desteği eklendi.</li>
           <li xml:lang="uk">Додано підтримку виклику інструменту.</li>
           <li xml:lang="zh-CN">添加工具调用支持。</li>
@@ -135,7 +149,9 @@
           <li xml:lang="ka">დაემატა დიალოგი 'რა არის ახალი'.</li>
           <li xml:lang="nl">Dialoog Wat is nieuw toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado o diálogo "O que há de novo".</li>
+          <li xml:lang="ru">Добавлен диалог «Что нового».</li>
           <li xml:lang="sk">Pridaný dialóg Čo je nové.</li>
+          <li xml:lang="sl">Doda pogovorno okno »Kaj je novega«.</li>
           <li xml:lang="tr">“Neler Yeni” iletişim kutusu eklendi.</li>
           <li xml:lang="uk">Додано вікно «Що нового?».</li>
           <li xml:lang="zh-CN">添加新功能对话框。</li>
@@ -147,6 +163,7 @@
   <screenshots>
     <screenshot type="default">
       <caption>Default Interface</caption>
+      <caption xml:lang="ar">الواجهة المبدئية</caption>
       <caption xml:lang="ca">Interfície predeterminada</caption>
       <caption xml:lang="ca-valencia">Interfície predeterminada</caption>
       <caption xml:lang="es">Interfaz predeterminada</caption>
@@ -155,6 +172,8 @@
       <caption xml:lang="ka">ნაგულისხმევი ინტერფეისი</caption>
       <caption xml:lang="nl">Standaard interface</caption>
       <caption xml:lang="pt-BR">Interface padrão</caption>
+      <caption xml:lang="ru">Интерфейс по умолчанию</caption>
+      <caption xml:lang="sl">Privzeti vmesnik</caption>
       <caption xml:lang="tr">Varsayılan arayüz</caption>
       <caption xml:lang="uk">Типовий інтерфейс</caption>
       <caption xml:lang="zh-CN">默认界面</caption>
