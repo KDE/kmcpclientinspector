@@ -1,0 +1,904 @@
+<?xml version="1.0" ?>
+<!--
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+  SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!-- Define an entity for your application if it is not part of KDE
+       CVS -->
+  <!ENTITY i18n-kapplication "<application
+>KMcpClientInspector</application
+>">
+  <!ENTITY kappname "&i18n-kapplication;">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Russian "INCLUDE">
+]>
+
+<book id="kmcpclientinspector" lang="&language;">
+
+<bookinfo>
+<title
+>Руководство пользователя &kappname;</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> <email
+>montel@kde.org</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Александр</firstname
+><surname
+>Яворский</surname
+><affiliation
+><address
+><email
+>kekcuha@gmail.com</email
+></address
+></affiliation
+><contrib
+>Перевод на русский</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2026</year>
+<holder
+>Laurent Montel</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>7 ноября 2026 г.</date>
+<releaseinfo
+>0.2.7</releaseinfo>
+
+<abstract>
+<para
+>&kappname; — инструмент для исследования и отладки серверов, реализующих протокол Model Context Protocol (<acronym
+>MCP</acronym
+>). Он подключается к серверу как клиент <acronym
+>MCP</acronym
+>, позволяет отправлять серверу запросы и показывает сообщения, которыми они обмениваются. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>MCP</keyword>
+<keyword
+>Model Context Protocol</keyword>
+<keyword
+>инспектор</keyword>
+<keyword
+>отладка</keyword>
+<keyword
+>kmcpclientinspector</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Введение</title>
+
+<para
+>Model Context Protocol (<acronym
+>MCP</acronym
+>) — открытый протокол, с помощью которого приложения предоставляют инструменты, запросы и ресурсы клиентам, например ассистентам на основе <acronym
+>ИИ</acronym
+>. Обмен сообщениями выполняется по JSON-RPC. </para>
+
+<para
+>&kappname; работает как клиент <acronym
+>MCP</acronym
+>. Он позволяет разработчикам серверов <acronym
+>MCP</acronym
+>: </para>
+
+<itemizedlist>
+<listitem
+><para
+>вести список серверов <acronym
+>MCP</acronym
+>;</para
+></listitem>
+<listitem
+><para
+>подключаться к серверу и смотреть результат начального обмена при инициализации;</para
+></listitem>
+<listitem
+><para
+>получать список инструментов сервера и вызывать их;</para
+></listitem>
+<listitem
+><para
+>получать список запросов сервера и сами запросы;</para
+></listitem>
+<listitem
+><para
+>получать список ресурсов и шаблонов ресурсов сервера;</para
+></listitem>
+<listitem
+><para
+>читать ресурс и подписываться на его обновления;</para
+></listitem>
+<listitem
+><para
+>отвечать на запросы, которые отправляет сервер (запрос сведений, генерация, корневые папки);</para
+></listitem>
+<listitem
+><para
+>проверять, отвечает ли сервер, запросом ping;</para
+></listitem>
+<listitem
+><para
+>просматривать каждое отправленное и полученное сообщение JSON-RPC;</para
+></listitem>
+<listitem
+><para
+>следить за уведомлениями журнала, которые отправляет сервер.</para
+></listitem>
+</itemizedlist>
+
+</chapter>
+
+<chapter id="using-kapp">
+<title
+>Использование &kappname;</title>
+
+<sect1 id="main-window">
+<title
+>Главное окно</title>
+
+<para
+>Главное окно разделено на две части: </para>
+
+<itemizedlist>
+<listitem
+><para
+>Слева — список настроенных серверов <acronym
+>MCP</acronym
+>. Здесь можно добавить, изменить, удалить, включить или отключить сервер. </para
+></listitem>
+<listitem
+><para
+>Справа — по одной вкладке на каждый включённый сервер. Для отключённых серверов вкладок нет. </para
+></listitem>
+</itemizedlist>
+
+<para
+>Если в новой версии появились новые возможности, при первом запуске &kappname; вверху окна показывается сообщение. Полный список изменений можно открыть через <menuchoice
+><guimenu
+>Справка</guimenu
+><guimenuitem
+>Что нового</guimenuitem
+></menuchoice
+>. </para>
+</sect1>
+
+<sect1 id="server-tab">
+<title
+>Вкладка сервера</title>
+
+<para
+>Каждая вкладка сервера разделена на две части: слева параметры сервера, справа действия. </para>
+
+<sect2 id="server-settings">
+<title
+>Параметры сервера</title>
+
+<para
+>В верхней части показаны сведения о сервере: </para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Значок:</guilabel
+></term>
+<listitem
+><para
+>Значок сервера.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Имя:</guilabel
+></term>
+<listitem
+><para
+>Имя сервера.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Тип:</guilabel
+></term>
+<listitem
+><para
+>Способ связи &kappname; с сервером: запуск локального процесса или подключение по сетевому <acronym
+>URL</acronym
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Команда:</guilabel
+>, <guilabel
+>Аргументы:</guilabel
+>, <guilabel
+>Окружение:</guilabel
+></term>
+<listitem
+><para
+>Для локального сервера — программа, которую запускает &kappname;, её аргументы и передаваемые ей переменные окружения.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>URL:</guilabel
+></term>
+<listitem
+><para
+>Для удалённого сервера — адрес, по которому он доступен.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Корневые папки:</guilabel
+></term>
+<listitem
+><para
+>Корневые папки (каталоги или файлы), доступные серверу. Если для сервера свои корневые папки не заданы, используются общие, заданные на странице <link linkend="configure-general"
+>Общие</link
+> диалога настройки.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>В группе <guilabel
+>Возможности</guilabel
+> выбираются возможности клиента, о которых сообщается серверу при инициализации: <guilabel
+>Запрос сведений</guilabel
+>, <guilabel
+>Запрос открытия веб-страницы</guilabel
+>, <guilabel
+>Генерация</guilabel
+> и <guilabel
+>Корневые папки</guilabel
+>. Их начальное состояние берётся со страницы <link linkend="configure-general"
+>Общие</link
+> диалога настройки. Изменить их можно только при отключённом сервере. </para>
+
+<para
+>Кнопка рядом с флажком <guilabel
+>Корневые папки</guilabel
+> открывает диалог <guilabel
+>Настройка корневых папок</guilabel
+>, где выбираются корневые папки, доступные этому серверу. Если список совпадает с общим, сервер продолжает использовать общие корневые папки. Если корневые папки изменены при подключённом сервере, сервер получает уведомление. </para>
+
+<para
+>Кнопка <guibutton
+>Изменить…</guibutton
+> открывает диалог изменения параметров сервера. Пока сервер подключён, она недоступна. </para>
+
+<para
+>Кнопка <guibutton
+>Подключить</guibutton
+> запускает клиент и отправляет серверу запрос инициализации, кнопка <guibutton
+>Отключить</guibutton
+> останавливает клиент. </para>
+</sect2>
+
+<sect2 id="actions">
+<title
+>Действия</title>
+
+<para
+>В правой части вкладки сервера — по одной вкладке на каждый вид запроса или сведений. Вкладки инструментов, запросов и ресурсов показываются, только если сервер сообщил о соответствующей возможности при инициализации. </para>
+
+<variablelist>
+
+<varlistentry id="action-initialize">
+<term
+><guilabel
+>Инициализация</guilabel
+></term>
+<listitem
+><para
+>Показывает ответ сервера на запрос инициализации в формате JSON: версию протокола, сведения о сервере и его возможности. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-ping">
+<term
+><guilabel
+>Проверка связи</guilabel
+></term>
+<listitem
+><para
+>Кнопка <guibutton
+>Проверить связь</guibutton
+> отправляет запрос ping, чтобы проверить, отвечает ли ещё сервер. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-list-tools">
+<term
+><guilabel
+>Список инструментов</guilabel
+></term>
+<listitem
+><para
+>Кнопка <guibutton
+>Получить список инструментов</guibutton
+> запрашивает у сервера список его инструментов и показывает ответ. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-call-tool">
+<term
+><guilabel
+>Вызов инструмента</guilabel
+></term>
+<listitem>
+<para
+>Нажмите <guibutton
+>Получить список инструментов</guibutton
+>, чтобы заполнить список инструментов; поле <guilabel
+>Поиск</guilabel
+> фильтрует его. Выберите инструмент: будут показаны его аргументы, для каждого — поле, соответствующее типу аргумента (текст, целое число, число, логическое значение или значение JSON). Установите флажок <guilabel
+>Редактировать аргументы как JSON</guilabel
+>, чтобы записать все аргументы сразу в виде объекта JSON. </para>
+<para
+>Название инструмента и его аннотации показываются значками: <guilabel
+>Только чтение</guilabel
+>, <guilabel
+>Разрушающий</guilabel
+> или <guilabel
+>Добавляющий</guilabel
+>, <guilabel
+>Идемпотентный</guilabel
+>, <guilabel
+>Открытый мир</guilabel
+> или <guilabel
+>Закрытый мир</guilabel
+>. Значки серым курсивом — значения по умолчанию, которые сервер не объявил. Инструменты, объявившие себя разрушающими, отмечены в списке значком предупреждения. </para>
+<para
+>Нажмите <guibutton
+>Вызвать инструмент</guibutton
+>, чтобы вызвать инструмент. Перед отправкой запроса проверяется наличие обязательных аргументов и их типы. Если сервер отправляет уведомления о ходе выполнения, во время вызова показываются индикатор и сообщение о ходе выполнения. Результат показывается на двух вкладках: </para>
+<itemizedlist>
+<listitem
+><para
+><guilabel
+>Содержимое</guilabel
+>: возвращённое содержимое в удобном для чтения виде (текст, изображения, звук, ссылки на ресурсы, встроенные ресурсы и структурированное содержимое), а также признак того, выполнен ли инструмент успешно или вернул ошибку;</para
+></listitem>
+<listitem
+><para
+><guilabel
+>JSON</guilabel
+>: исходный ответ в формате JSON.</para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry id="action-list-prompts">
+<term
+><guilabel
+>Список запросов</guilabel
+></term>
+<listitem
+><para
+>Кнопка <guibutton
+>Получить список запросов</guibutton
+> запрашивает у сервера список его запросов и показывает ответ. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-get-prompt">
+<term
+><guilabel
+>Получение запроса</guilabel
+></term>
+<listitem>
+<para
+>Нажмите <guibutton
+>Получить список запросов</guibutton
+>, чтобы заполнить список запросов; поле <guilabel
+>Поиск</guilabel
+> фильтрует его. Выберите запрос, заполните его аргументы и нажмите <guibutton
+>Получить запрос</guibutton
+>. Результат показывается на двух вкладках: </para>
+<itemizedlist>
+<listitem
+><para
+><guilabel
+>Сообщения</guilabel
+>: сообщения запроса с их ролью (<guilabel
+>Пользователь</guilabel
+> или <guilabel
+>Ассистент</guilabel
+>);</para
+></listitem>
+<listitem
+><para
+><guilabel
+>JSON</guilabel
+>: исходный ответ в формате JSON.</para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry id="action-list-resources">
+<term
+><guilabel
+>Список ресурсов</guilabel
+></term>
+<listitem
+><para
+>Кнопка <guibutton
+>Получить список ресурсов</guibutton
+> запрашивает у сервера список его ресурсов и показывает ответ. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-read-resource">
+<term
+><guilabel
+>Чтение ресурса</guilabel
+></term>
+<listitem>
+<para
+>Нажмите <guibutton
+>Получить список ресурсов</guibutton
+>, чтобы заполнить список ресурсов; поле <guilabel
+>Поиск</guilabel
+> фильтрует его. Выберите ресурс или введите его адрес в поле <guilabel
+>URI:</guilabel
+> и нажмите <guibutton
+>Прочитать ресурс</guibutton
+>. Результат показывается на двух вкладках: </para>
+<itemizedlist>
+<listitem
+><para
+><guilabel
+>Содержимое</guilabel
+>: содержимое ресурса в удобном для чтения виде;</para
+></listitem>
+<listitem
+><para
+><guilabel
+>JSON</guilabel
+>: исходный ответ в формате JSON.</para
+></listitem>
+</itemizedlist>
+<para
+>Если сервер это поддерживает, кнопка <guibutton
+>Подписаться</guibutton
+> просит сервер присылать уведомление при изменении ресурса; после этого ресурс перечитывается автоматически. Кнопка <guibutton
+>Отписаться</guibutton
+> отключает эти уведомления. </para>
+</listitem>
+</varlistentry>
+
+<varlistentry id="action-resource-templates">
+<term
+><guilabel
+>Шаблоны ресурсов</guilabel
+></term>
+<listitem
+><para
+>Кнопка <guibutton
+>Шаблоны ресурсов</guibutton
+> запрашивает у сервера список его шаблонов ресурсов и показывает ответ. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-log">
+<term
+><guilabel
+>Журнал</guilabel
+></term>
+<listitem
+><para
+>Показывает каждое сообщение JSON-RPC, которым клиент обменялся с сервером: <guilabel
+>Идентификатор</guilabel
+>, <guilabel
+>Имя метода</guilabel
+>, <guilabel
+>Время</guilabel
+>, <guilabel
+>Длительность</guilabel
+> и <guilabel
+>Направление</guilabel
+> (<guilabel
+>Отправлено</guilabel
+> или <guilabel
+>Получено</guilabel
+>). Поле <guilabel
+>Поиск</guilabel
+> фильтрует список. При выборе сообщения показывается его содержимое в формате JSON. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-server-notification">
+<term
+><guilabel
+>Уведомления сервера</guilabel
+></term>
+<listitem
+><para
+>Показывает сообщения журнала, отправленные сервером: <guilabel
+>Время</guilabel
+>, <guilabel
+>Уровень</guilabel
+>, <guilabel
+>Журнал</guilabel
+> и <guilabel
+>Сообщение</guilabel
+>. Список <guilabel
+>Показывать начиная с:</guilabel
+> скрывает сообщения ниже выбранного уровня (<guilabel
+>Отладка</guilabel
+>, <guilabel
+>Информация</guilabel
+>, <guilabel
+>Замечание</guilabel
+>, <guilabel
+>Предупреждение</guilabel
+>, <guilabel
+>Ошибка</guilabel
+>, <guilabel
+>Критическая ошибка</guilabel
+>, <guilabel
+>Тревога</guilabel
+>, <guilabel
+>Авария</guilabel
+>). Кнопка <guibutton
+>Очистить</guibutton
+> очищает список. </para
+></listitem>
+</varlistentry>
+
+</variablelist>
+</sect2>
+</sect1>
+
+<sect1 id="server-requests">
+<title
+>Запросы от сервера</title>
+
+<para
+>Сервер <acronym
+>MCP</acronym
+> тоже может отправлять клиенту запросы, если соответствующая возможность включена. Для каждого из них &kappname; показывает диалог: </para>
+
+<variablelist>
+<varlistentry id="request-elicitation">
+<term
+><guilabel
+>Сервер запрашивает сведения</guilabel
+></term>
+<listitem
+><para
+>Сервер запрашивает у пользователя сведения (запрос сведений). Для каждого запрошенного значения показывается поле. Нажмите <guibutton
+>Принять</guibutton
+>, чтобы отправить значения, <guibutton
+>Отклонить</guibutton
+>, чтобы отказать, или <guibutton
+>Отмена</guibutton
+>, чтобы отменить запрос. </para
+></listitem>
+</varlistentry>
+<varlistentry id="request-url-elicitation">
+<term
+><guilabel
+>Сервер запрашивает открытие веб-страницы</guilabel
+></term>
+<listitem
+><para
+>Сервер просит пользователя выполнить действие в веб-браузере (запрос открытия веб-страницы). Показываются домен и полный <acronym
+>URL</acronym
+>; страница откроется, только если нажать <guibutton
+>Открыть</guibutton
+>. Когда сервер сообщит, что действие выполнено, на вкладке сервера появится сообщение, и запрос можно будет повторить. </para
+></listitem>
+</varlistentry>
+<varlistentry id="request-sampling">
+<term
+><guilabel
+>Сервер запрашивает генерацию сообщения</guilabel
+></term>
+<listitem
+><para
+>Сервер просит клиента сгенерировать сообщение с помощью языковой модели (генерация). Показывается запрос, а ответ пишется вручную; при желании можно указать <guilabel
+>Модель:</guilabel
+> и <guilabel
+>Причина остановки:</guilabel
+>. Нажмите <guibutton
+>Отправить</guibutton
+>, чтобы ответить, или <guibutton
+>Отклонить</guibutton
+>, чтобы отказать. </para
+></listitem>
+</varlistentry>
+<varlistentry id="request-roots">
+<term
+>Корневые папки</term>
+<listitem
+><para
+>Когда сервер запрашивает список корневых папок, &kappname; автоматически отвечает корневыми папками этого сервера. </para
+></listitem>
+</varlistentry>
+</variablelist>
+</sect1>
+
+</chapter>
+
+<chapter id="configuration">
+<title
+>Настройка &kappname;</title>
+
+<para
+><menuchoice
+><guimenu
+>Настройка</guimenu
+><guimenuitem
+>Настроить &kappname;…</guimenuitem
+></menuchoice
+> открывает диалог настройки. </para>
+
+<sect1 id="configure-general">
+<title
+>Общие</title>
+<para
+>На странице <guilabel
+>Общие</guilabel
+> задаются <guilabel
+>Возможности</guilabel
+>, о которых по умолчанию сообщается серверам: <guilabel
+>Запрос сведений</guilabel
+>, <guilabel
+>Запрос открытия веб-страницы</guilabel
+>, <guilabel
+>Генерация</guilabel
+> и <guilabel
+>Корневые папки</guilabel
+>. По умолчанию все они включены. </para>
+<para
+>Кнопка рядом с флажком <guilabel
+>Корневые папки</guilabel
+> открывает диалог <guilabel
+>Настройка корневых папок</guilabel
+>, где задаются общие корневые папки. Они используются всеми серверами, для которых свои корневые папки не заданы. </para>
+</sect1>
+
+<sect1 id="configure-mcp-servers">
+<title
+>Серверы MCP</title>
+<para
+>На странице <guilabel
+>Серверы MCP</guilabel
+> показан список настроенных серверов. Здесь можно добавить, изменить, удалить, включить или отключить сервер. Изменения сохраняются сразу, и вкладки серверов в главном окне обновляются. </para>
+</sect1>
+
+</chapter>
+
+<chapter id="commands">
+<title
+>Список команд</title>
+
+<sect1 id="kapp-mainwindow">
+<title
+>Меню</title>
+
+<sect2 id="file-menu">
+<title
+>Меню «Файл»</title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Файл</guimenu
+><guimenuitem
+>Выход</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Завершает работу</action
+> &kappname;.</para
+></listitem>
+</varlistentry>
+</variablelist>
+</sect2>
+
+<sect2 id="settings-menu">
+<title
+>Меню «Настройка»</title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+><keycap
+>F11</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Настройка</guimenu
+><guimenuitem
+>Полноэкранный режим</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Включает или выключает</action
+> полноэкранный режим.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Настройка</guimenu
+><guisubmenu
+>Цветовая схема окна</guisubmenu
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Выбирает</action
+> цветовую схему окна.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Настройка</guimenu
+><guimenuitem
+>Настроить уведомления…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Настраивает</action
+> уведомления &kappname;.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Настройка</guimenu
+><guimenuitem
+>Настроить &kappname;…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Открывает</action
+> <link linkend="configuration"
+>диалог настройки</link
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+<para
+>В &kappname; есть стандартные для &kde; пункты меню <guimenu
+>Настройка</guimenu
+>, описанные в разделе <ulink url="help:/fundamentals/menus.html#menus-settings"
+>Меню «Настройка»</ulink
+> руководства «Основы &kde;». </para>
+</sect2>
+
+<sect2 id="help-menu">
+<title
+>Меню «Справка»</title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Справка</guimenu
+><guimenuitem
+>Что нового</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><action
+>Показывает</action
+> новые возможности каждого выпуска.</para
+></listitem>
+</varlistentry>
+</variablelist>
+<para
+>В &Windows; и &macOS; меню <guimenu
+>Справка</guimenu
+> также содержит пункт для проверки наличия новой версии. </para>
+<para
+>В &kappname; есть стандартные для &kde; пункты меню <guimenu
+>Справка</guimenu
+>, описанные в разделе <ulink url="help:/fundamentals/menus.html#menus-help"
+>Меню «Справка»</ulink
+> руководства «Основы &kde;». </para>
+</sect2>
+
+</sect1>
+</chapter>
+
+<chapter id="credits">
+<title
+>Авторские права и лицензия</title>
+
+<para
+>&kappname; </para>
+<para
+>Авторские права на программу © Laurent Montel, 2026 <email
+>montel@kde.org</email
+> </para>
+
+<para
+>Авторские права на документацию &copy; Laurent Montel, 2026 <email
+>montel@kde.org</email
+> </para>
+
+<para
+>Перевод на русский — Александр Яворский<email
+>kekcuha@gmail.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
