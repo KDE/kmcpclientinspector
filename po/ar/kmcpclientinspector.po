@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:05+0000\n"
-"PO-Revision-Date: 2026-11-19 18:34+0400\n"
+"PO-Revision-Date: 2026-12-03 15:35+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -1003,26 +1003,26 @@ msgid ""
 "Tool definitions are sent to the model with every request. Token count is "
 "estimated as one token per four bytes of compact JSON."
 msgstr ""
+"تُرسَل تعريفات الأدوات إلى النموذج مع كل طلب. يُقدَّر عدد الرموز برمز واحد لكل "
+"أربعة بايتات من JSON المضغوط."
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tools"
+#, kde-format
 msgctxt "@title:column"
 msgid "Tool"
-msgstr "أدوات"
+msgstr "أداة"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
-msgstr ""
+msgstr "الحجم (بايتات)"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
-msgstr ""
+msgstr "الرموز المقدَّرة"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:109
 #, kde-format
@@ -1032,12 +1032,12 @@ msgid ""
 msgid_plural ""
 "%1 tools, about %2 tokens (%3 bytes) added to the model context for each "
 "request."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "ولا أداة، تُضاف قرابة %2 رمز (%3 بايت) إلى سياق النموذج لكل طلب."
+msgstr[1] "أداة واحدة، تُضاف قرابة %2 رمز (%3 بايت) إلى سياق النموذج لكل طلب."
+msgstr[2] "أداتان، تُضاف قرابة %2 رمز (%3 بايت) إلى سياق النموذج لكل طلب."
+msgstr[3] "%1 أدوات، تُضاف قرابة %2 رمز (%3 بايت) إلى سياق النموذج لكل طلب."
+msgstr[4] "%1 أداةً، تُضاف قرابة %2 رمز (%3 بايت) إلى سياق النموذج لكل طلب."
+msgstr[5] "%1 أداة، تُضاف قرابة %2 رمز (%3 بايت) إلى سياق النموذج لكل طلب."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
 #, kde-format
@@ -1228,12 +1228,10 @@ msgid "Open"
 msgstr "افتح"
 
 #: widgets/kmcpclientinspectorconfigurewidget.cpp:18
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Configure Roots"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
-msgstr "اضبط الجذور"
+msgstr "اضبط…"
 
 #: widgets/kmcpclientinspectorconnectbuttonswidget.cpp:14
 #, kde-format
@@ -1369,21 +1367,21 @@ msgid ""
 "Could not write the file %1:\n"
 "\"%2\" is the detailed error description."
 msgstr ""
+"تعذّرت كتابة الملفّ %1:\n"
+"وصف الخطأ المفصّل هو ”%2“."
 
 #: widgets/misc/jsonplaintexteditwidget.cpp:55
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
-msgstr ""
+msgstr "خطأ في حفظ الملف"
 
 #: widgets/misc/jsonplaintexteditwidget.cpp:81
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
-msgstr ""
+msgstr "ملفات JSON (*.json);;كل الملفات (*)"
 
 #: widgets/misc/mcpservermenu.cpp:22
-#, fuzzy, kde-format
-#| msgctxt "@title Preferences page name"
-#| msgid "MCP Servers"
+#, kde-format
 msgid "Server"
-msgstr "خوادم MCP"
+msgstr "الخادم"
