@@ -14,6 +14,7 @@
   <name xml:lang="ar">KMcpClientInspector</name>
   <name xml:lang="ca">KMcpClientInspector</name>
   <name xml:lang="ca-valencia">KMcpClientInspector</name>
+  <name xml:lang="cs">KMcpClientInspector</name>
   <name xml:lang="es">KMcpClientInspector</name>
   <name xml:lang="he">KMcpClientInspector</name>
   <name xml:lang="it">KMcpClientInspector</name>
@@ -30,6 +31,7 @@
   <summary xml:lang="ar">فاحص عميل MCP</summary>
   <summary xml:lang="ca">Inspector de client MCP</summary>
   <summary xml:lang="ca-valencia">Inspector de client MCP</summary>
+  <summary xml:lang="cs">Inspektor klienta MCP</summary>
   <summary xml:lang="es">Inspector de clientes MCP</summary>
   <summary xml:lang="he">מאבחן לקוח MCP</summary>
   <summary xml:lang="it">Inspector client MCP</summary>
@@ -49,6 +51,7 @@
     <p xml:lang="ar">يتيح KMcpClientInspector عرض تطبيقات عميل MCP.</p>
     <p xml:lang="ca">KMcpClientInspector permet mostrar aplicacions clients de MCP.</p>
     <p xml:lang="ca-valencia">KMcpClientInspector permet mostrar aplicacions clients de MCP.</p>
+    <p xml:lang="cs">KMcpClientInspector umožňuje zobrazit klientské aplikace mcp.</p>
     <p xml:lang="es">KMcpClientInspector permite mostrar aplicaciones clientes de MCP.</p>
     <p xml:lang="he">KMcpClientInspector מאפשר לך להציג יישומי לקוח mcp.</p>
     <p xml:lang="it">KMcpClientInspector consente di visualizzare le applicazioni client MCP.</p>
@@ -94,6 +97,7 @@
           <li>Show token size for each tool.</li>
           <li xml:lang="ar">عرض حجم الرمز المميز لكل أداة.</li>
           <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
+          <li xml:lang="cs">Zobrazit velikost tokenu pro každý nástroj.</li>
           <li xml:lang="es">Mostrar el tamaño del token para cada herramienta.</li>
           <li xml:lang="ka">ტოკენის ზომის ჩვენება თითოეული ხელსაწყოსთვის.</li>
           <li xml:lang="nl">Grootte van token voor elk hulpmiddel tonen</li>
@@ -106,6 +110,7 @@
           <li xml:lang="ar">قائمة إضافة خادم MCP.</li>
           <li xml:lang="ca">Afegeix el menú de servidor MCP.</li>
           <li xml:lang="ca-valencia">Afig el menú de servidor MCP.</li>
+          <li xml:lang="cs">Přidána nabídka serveru MCP.</li>
           <li xml:lang="es">Añadir menú del servidor MCP.</li>
           <li xml:lang="he">נוסף תפריט שרת MCP.</li>
           <li xml:lang="it">Aggiunge il menu per il server MCP</li>
@@ -127,6 +132,7 @@
           <li xml:lang="ar">أضف دعم أداة الاستدعاء.</li>
           <li xml:lang="ca">Afegeix la implementació d'eina d'invocació.</li>
           <li xml:lang="ca-valencia">Afig la implementació d'eina d'invocació.</li>
+          <li xml:lang="cs">Přidána podpora nástroje pro volání.</li>
           <li xml:lang="es">Añadir compatibilidad con la herramienta de llamadas.</li>
           <li xml:lang="he">הוספת תמיכה בקריאה לכלים.</li>
           <li xml:lang="it">Aggiunge il supporto per lo strumento di chiamata.</li>
@@ -143,6 +149,7 @@
           <li xml:lang="ar">إضافة حوار «ما الجديد»</li>
           <li xml:lang="ca">Afegeix el diàleg Què hi ha de nou.</li>
           <li xml:lang="ca-valencia">Afig el diàleg Què hi ha de nou.</li>
+          <li xml:lang="cs">Přidáno dialogové okno "Co je nového".</li>
           <li xml:lang="es">Añadir diálogo de novedades.</li>
           <li xml:lang="he">הוספת חלונית מה חדש.</li>
           <li xml:lang="it">Aggiunge la finestra Cosa c'è di nuovo</li>
@@ -166,6 +173,7 @@
       <caption xml:lang="ar">الواجهة المبدئية</caption>
       <caption xml:lang="ca">Interfície predeterminada</caption>
       <caption xml:lang="ca-valencia">Interfície predeterminada</caption>
+      <caption xml:lang="cs">Výchozí rozhraní</caption>
       <caption xml:lang="es">Interfaz predeterminada</caption>
       <caption xml:lang="he">ממשק ברירת מחדל</caption>
       <caption xml:lang="it">Interfaccia predefinita</caption>
