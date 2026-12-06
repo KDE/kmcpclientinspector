@@ -123,4 +123,9 @@ int KMcpClientInspectorLogModel::columnCount([[maybe_unused]] const QModelIndex 
     return val;
 }
 
+const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo> &KMcpClientInspectorLogModel::logInfos() const
+{
+    return mLogInfos;
+}
+
 #include "moc_kmcpclientinspectorlogmodel.cpp"

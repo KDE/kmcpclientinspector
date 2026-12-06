@@ -17,6 +17,8 @@ target_sources(
         kmcpclientinspectorlogsortfilterproxymodel.cpp
         kmcpclientinspectorlogmodel.h
         kmcpclientinspectorlogmodel.cpp
+        kmcpclientinspectorlogexporter.h
+        kmcpclientinspectorlogexporter.cpp
         kmcpclientinspectorserverlogmodel.h
         kmcpclientinspectorserverlogmodel.cpp
         kmcpclientinspectorserverlogsortfilterproxymodel.h

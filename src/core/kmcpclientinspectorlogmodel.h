@@ -48,6 +48,8 @@ public:
 
     [[nodiscard]] int columnCount(const QModelIndex &parent = QModelIndex()) const override;
 
+    [[nodiscard]] const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo> &logInfos() const;
+
 private:
     QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo> mLogInfos;
 };
