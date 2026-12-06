@@ -5,6 +5,8 @@
 */
 
 #include "jsonplaintexteditwidget.h"
+#include "kmcpclientinspectorutils.h"
+
 #include "kmcpclientinspector_widget_debug.h"
 #include <KLocalizedString>
 #include <KMessageBox>
@@ -22,42 +24,6 @@
 using namespace Qt::Literals::StringLiterals;
 
 Q_GLOBAL_STATIC(KSyntaxHighlighting::Repository, s_syntaxRepository)
-
-namespace
-{
-[[nodiscard]] bool saveToFile(const QString &fileName, const QString &text, QString &errorStr)
-{
-    QFile file(fileName);
-    if (!file.open(QIODevice::WriteOnly | QIODevice::Text)) {
-        errorStr = file.errorString();
-        return false;
-    }
-    if (file.write(text.toUtf8()) == -1) {
-        errorStr = file.errorString();
-        return false;
-    }
-    return true;
-}
-
-void saveTextAs(const QString &text, const QString &filter, QWidget *parent)
-{
-    QPointer<QFileDialog> fdlg(new QFileDialog(parent, QString(), QString(), filter));
-    fdlg->setAcceptMode(QFileDialog::AcceptSave);
-    if (fdlg->exec() == QDialog::Accepted && fdlg) {
-        const QString fileName = fdlg->selectedFiles().at(0);
-        QString errorStr;
-        if (!saveToFile(fileName, text, errorStr)) {
-            KMessageBox::error(parent,
-                               i18n("Could not write the file %1:\n"
-                                    "\"%2\" is the detailed error description.",
-                                    fileName,
-                                    errorStr),
-                               i18nc("@title:window", "Save File Error"));
-        }
-    }
-    delete fdlg;
-}
-}
 
 JsonPlainTextEditor::JsonPlainTextEditor(QWidget *parent)
     : TextCustomEditor::PlainTextEditor(parent)
@@ -79,7 +45,7 @@ void JsonPlainTextEditor::addExtraMenuEntry(QMenu *menu, QPoint pos)
 void JsonPlainTextEditor::slotSaveAs()
 {
     const QString filter = i18n("JSON Files (*.json);;All Files (*)");
-    saveTextAs(toPlainText(), filter, this);
+    KMcpClientInspectorUtils::saveTextAs(toPlainText(), filter, this);
 }
 
 JsonPlainTextEditor::~JsonPlainTextEditor() = default;
