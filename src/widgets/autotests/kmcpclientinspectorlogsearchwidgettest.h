@@ -18,4 +18,5 @@ private Q_SLOTS:
     void shouldHaveDefaultValues();
     void shouldEmitSearchTextChanged();
     void shouldEmitSearchClearRequested();
+    void shouldEmitSearchExportRequested();
 };

@@ -20,8 +20,10 @@ public:
 Q_SIGNALS:
     void searchTextChanged(const QString &str);
     void clearRequested();
+    void exportResquested();
 
 private:
     QLineEdit *const mSearchLineEdit;
     QPushButton *const mClearButton;
+    QPushButton *const mExportButton;
 };

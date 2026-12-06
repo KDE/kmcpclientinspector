@@ -36,12 +36,16 @@ void KMcpClientInspectorLogSearchWidgetTest::shouldHaveDefaultValues()
     auto mClearButton = w.findChild<QPushButton *>(u"mClearButton"_s);
     QVERIFY(mClearButton);
     QVERIFY(!mClearButton->text().isEmpty());
+
+    auto mExportButton = w.findChild<QPushButton *>(u"mExportButton"_s);
+    QVERIFY(mExportButton);
+    QVERIFY(!mExportButton->text().isEmpty());
 }
 
 void KMcpClientInspectorLogSearchWidgetTest::shouldEmitSearchTextChanged()
 {
     KMcpClientInspectorLogSearchWidget w;
-    QSignalSpy searchTextChangedSpy(&w, &KMcpClientInspectorLogSearchWidget::searchTextChanged);
+    const QSignalSpy searchTextChangedSpy(&w, &KMcpClientInspectorLogSearchWidget::searchTextChanged);
     auto mSearchLineEdit = w.findChild<QLineEdit *>(u"mSearchLineEdit"_s);
     mSearchLineEdit->setText(u"foo"_s);
     QCOMPARE(searchTextChangedSpy.count(), 1);
@@ -55,10 +59,19 @@ void KMcpClientInspectorLogSearchWidgetTest::shouldEmitSearchTextChanged()
 void KMcpClientInspectorLogSearchWidgetTest::shouldEmitSearchClearRequested()
 {
     KMcpClientInspectorLogSearchWidget w;
-    QSignalSpy clearRequestedSpy(&w, &KMcpClientInspectorLogSearchWidget::clearRequested);
+    const QSignalSpy clearRequestedSpy(&w, &KMcpClientInspectorLogSearchWidget::clearRequested);
     auto mClearButton = w.findChild<QPushButton *>(u"mClearButton"_s);
     QTest::mouseClick(mClearButton, Qt::LeftButton);
     QCOMPARE(clearRequestedSpy.count(), 1);
+}
+
+void KMcpClientInspectorLogSearchWidgetTest::shouldEmitSearchExportRequested()
+{
+    KMcpClientInspectorLogSearchWidget w;
+    const QSignalSpy exportRequestedSpy(&w, &KMcpClientInspectorLogSearchWidget::exportResquested);
+    auto mExportButton = w.findChild<QPushButton *>(u"mExportButton"_s);
+    QTest::mouseClick(mExportButton, Qt::LeftButton);
+    QCOMPARE(exportRequestedSpy.count(), 1);
 }
 
 #include "moc_kmcpclientinspectorlogsearchwidgettest.cpp"
