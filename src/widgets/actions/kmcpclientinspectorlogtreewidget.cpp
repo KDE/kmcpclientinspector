@@ -5,9 +5,11 @@
  */
 #include "kmcpclientinspectorlogtreewidget.h"
 #include "actions/kmcpclientinspectorlogsearchwidget.h"
+#include "kmcpclientinspectorlogexporter.h"
 #include "kmcpclientinspectorlogmodel.h"
 #include "kmcpclientinspectorlogsortfilterproxymodel.h"
 #include "misc/directioncombobox.h"
+#include "misc/kmcpclientinspectorutils.h"
 #include <KLocalizedString>
 #include <QHBoxLayout>
 #include <QJsonDocument>
@@ -85,7 +87,8 @@ KMcpClientInspectorLogTreeWidget::~KMcpClientInspectorLogTreeWidget() = default;
 
 void KMcpClientInspectorLogTreeWidget::slotExportRequested()
 {
-    // TODO
+    const QString filter = i18n("JSON Files (*.json);;All Files (*)");
+    KMcpClientInspectorUtils::saveTextAs(QString::fromUtf8(KMcpClientInspectorLogExporter::toJson(mLogModel->logInfos())), filter, this);
 }
 
 void KMcpClientInspectorLogTreeWidget::slotMessageLogged(const TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo &info)
