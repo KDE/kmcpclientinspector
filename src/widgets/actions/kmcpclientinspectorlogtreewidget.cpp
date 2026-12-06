@@ -71,6 +71,7 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
             &KMcpClientInspectorLogSearchWidget::searchTextChanged,
             mLogSortFilterProxyModel,
             &KMcpClientInspectorLogSortFilterProxyModel::setFilterString);
+    connect(mLogSearchWidget, &KMcpClientInspectorLogSearchWidget::exportResquested, this, &KMcpClientInspectorLogTreeWidget::slotExportRequested);
     connect(mLogSearchWidget, &KMcpClientInspectorLogSearchWidget::clearRequested, this, [this]() {
         mLogModel->clear();
         Q_EMIT clearRequested();
@@ -82,10 +83,16 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
 
 KMcpClientInspectorLogTreeWidget::~KMcpClientInspectorLogTreeWidget() = default;
 
+void KMcpClientInspectorLogTreeWidget::slotExportRequested()
+{
+    // TODO
+}
+
 void KMcpClientInspectorLogTreeWidget::slotMessageLogged(const TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo &info)
 {
     mLogModel->addLogInfo(info);
 }
+
 void KMcpClientInspectorLogTreeWidget::slotCurrentChanged(const QModelIndex &index)
 {
     if (!index.isValid()) {

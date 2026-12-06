@@ -26,6 +26,7 @@ Q_SIGNALS:
     void clearRequested();
 
 private:
+    LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void slotExportRequested();
     LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void slotCurrentChanged(const QModelIndex &index);
     LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void
     slotMessageLogged(const TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo &info);
