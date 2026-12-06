@@ -15,7 +15,7 @@ KMcpClientInspectorLogSearchWidget::KMcpClientInspectorLogSearchWidget(QWidget *
     : QWidget{parent}
     , mSearchLineEdit(new QLineEdit(this))
     , mClearButton(new QPushButton(QIcon::fromTheme(u"edit-clear-history"_s), i18nc("@action:button", "Clear"), this))
-    , mExportButton(new QPushButton(i18nc("@action:button", "Export"), this))
+    , mExportButton(new QPushButton(i18nc("@action:button", "Export…"), this))
 {
     auto mainLayout = new QHBoxLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
