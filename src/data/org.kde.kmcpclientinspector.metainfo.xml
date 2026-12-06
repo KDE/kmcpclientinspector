@@ -94,6 +94,7 @@
     <release version="0.4.0" type="snapshot">
       <description>
         <ul>
+          <li>Export log.</li>
           <li>Show token size for each tool.</li>
           <li xml:lang="ar">عرض حجم الرمز المميز لكل أداة.</li>
           <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
