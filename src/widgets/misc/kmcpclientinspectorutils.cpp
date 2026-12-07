@@ -25,12 +25,13 @@
     return true;
 }
 
-void KMcpClientInspectorUtils::saveTextAs(const QString &text, const QString &filter, QWidget *parent)
+QString KMcpClientInspectorUtils::saveTextAs(const QString &text, const QString &filter, QWidget *parent)
 {
     QPointer<QFileDialog> fdlg(new QFileDialog(parent, QString(), QString(), filter));
     fdlg->setAcceptMode(QFileDialog::AcceptSave);
+    QString fileName;
     if (fdlg->exec() == QDialog::Accepted && fdlg) {
-        const QString fileName = fdlg->selectedFiles().at(0);
+        fileName = fdlg->selectedFiles().at(0);
         QString errorStr;
         if (!saveToFile(fileName, text, errorStr)) {
             KMessageBox::error(parent,
@@ -42,4 +43,5 @@ void KMcpClientInspectorUtils::saveTextAs(const QString &text, const QString &fi
         }
     }
     delete fdlg;
+    return fileName;
 }

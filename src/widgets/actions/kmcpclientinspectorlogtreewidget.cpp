@@ -17,8 +17,8 @@
 #include <QLabel>
 #include <QTreeView>
 #include <QVBoxLayout>
+#include <TextAddonsWidgets/OpenSavedFileFolderWidget>
 #include <TextAutoGenerateTextMcpProtocolCore/McpServerModel>
-
 using namespace Qt::Literals::StringLiterals;
 
 KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager *protocolManager,
@@ -30,6 +30,7 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
     , mLogSortFilterProxyModel(new KMcpClientInspectorLogSortFilterProxyModel(this))
     , mLogSearchWidget(new KMcpClientInspectorLogSearchWidget(this))
     , mDirectionComboBox(new DirectionComboBox(this))
+    , mOpenSavedFileFolderWidget(new TextAddonsWidgets::OpenSavedFileFolderWidget(this))
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
@@ -51,6 +52,9 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
     hboxLayout->addWidget(mLogSearchWidget);
 
     mainLayout->addLayout(hboxLayout);
+
+    mOpenSavedFileFolderWidget->setObjectName(u"mOpenSavedFileFolderWidget"_s);
+    mainLayout->addWidget(mOpenSavedFileFolderWidget);
 
     mTreeView->setObjectName(u"mTreeView"_s);
     mainLayout->addWidget(mTreeView);
@@ -88,7 +92,11 @@ KMcpClientInspectorLogTreeWidget::~KMcpClientInspectorLogTreeWidget() = default;
 void KMcpClientInspectorLogTreeWidget::slotExportRequested()
 {
     const QString filter = i18n("JSON Files (*.json);;All Files (*)");
-    KMcpClientInspectorUtils::saveTextAs(QString::fromUtf8(KMcpClientInspectorLogExporter::toJson(mLogModel->logInfos())), filter, this);
+    const QString fileName =
+        KMcpClientInspectorUtils::saveTextAs(QString::fromUtf8(KMcpClientInspectorLogExporter::toJson(mLogModel->logInfos())), filter, this);
+    if (!fileName.isEmpty()) {
+        mOpenSavedFileFolderWidget->setUrls({QUrl::fromLocalFile(fileName)}, TextAddonsWidgets::OpenSavedFileFolderWidget::FileType::File);
+    }
 }
 
 void KMcpClientInspectorLogTreeWidget::slotMessageLogged(const TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo &info)

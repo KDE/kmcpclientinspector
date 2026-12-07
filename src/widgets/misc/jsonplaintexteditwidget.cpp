@@ -45,7 +45,7 @@ void JsonPlainTextEditor::addExtraMenuEntry(QMenu *menu, QPoint pos)
 void JsonPlainTextEditor::slotSaveAs()
 {
     const QString filter = i18n("JSON Files (*.json);;All Files (*)");
-    KMcpClientInspectorUtils::saveTextAs(toPlainText(), filter, this);
+    std::ignore = KMcpClientInspectorUtils::saveTextAs(toPlainText(), filter, this);
 }
 
 JsonPlainTextEditor::~JsonPlainTextEditor() = default;

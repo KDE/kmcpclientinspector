@@ -9,6 +9,7 @@
 class QSplitter;
 class JsonPlainTextEditWidget;
 class KMcpClientInspectorLogTreeWidget;
+
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorLogWidget : public KMcpClientInspectorActionTabPageBase
 {
     Q_OBJECT

@@ -6,6 +6,7 @@
 #include "kmcpclientinspectorlogwidget.h"
 #include "actions/kmcpclientinspectorlogtreewidget.h"
 #include "misc/jsonplaintexteditwidget.h"
+
 #include <QSplitter>
 #include <QVBoxLayout>
 

@@ -13,6 +13,10 @@ class KMcpClientInspectorLogModel;
 class KMcpClientInspectorLogSortFilterProxyModel;
 class KMcpClientInspectorLogSearchWidget;
 class DirectionComboBox;
+namespace TextAddonsWidgets
+{
+class OpenSavedFileFolderWidget;
+}
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorLogTreeWidget : public QWidget
 {
     Q_OBJECT
@@ -36,4 +40,5 @@ private:
     KMcpClientInspectorLogSortFilterProxyModel *const mLogSortFilterProxyModel;
     KMcpClientInspectorLogSearchWidget *const mLogSearchWidget;
     DirectionComboBox *const mDirectionComboBox;
+    TextAddonsWidgets::OpenSavedFileFolderWidget *const mOpenSavedFileFolderWidget;
 };

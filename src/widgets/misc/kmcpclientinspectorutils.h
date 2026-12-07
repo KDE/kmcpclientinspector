@@ -12,5 +12,5 @@ class QWidget;
 namespace KMcpClientInspectorUtils
 {
 [[nodiscard]] bool saveToFile(const QString &fileName, const QString &text, QString &errorStr);
-void saveTextAs(const QString &text, const QString &filter, QWidget *parent);
+[[nodiscard]] QString saveTextAs(const QString &text, const QString &filter, QWidget *parent);
 };
