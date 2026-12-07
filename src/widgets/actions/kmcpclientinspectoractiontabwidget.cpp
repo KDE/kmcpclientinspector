@@ -15,6 +15,7 @@
 #include "actions/kmcpclientinspectorlogwidget.h"
 #include "actions/kmcpclientinspectormessagewidget.h"
 #include "actions/kmcpclientinspectorpingwidget.h"
+#include "actions/kmcpclientinspectorrawrequestwidget.h"
 #include "actions/kmcpclientinspectorreadresourcewidget.h"
 #include "actions/kmcpclientinspectorresourcetemplateswidget.h"
 #include "actions/kmcpclientinspectorservernotificationwidget.h"
@@ -43,6 +44,7 @@ KMcpClientInspectorActionTabWidget::KMcpClientInspectorActionTabWidget(TextAutoG
     , mTabWidget(new QTabWidget(this))
     , mMessageWidget(new KMcpClientInspectorMessageWidget(this))
     , mServerNotificationWidget(new KMcpClientInspectorServerNotificationWidget(protocolManager, this))
+    , mRawRequestWidget(new KMcpClientInspectorRawRequestWidget(protocolManager, this))
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName("mainLayout"_L1);
@@ -62,6 +64,7 @@ KMcpClientInspectorActionTabWidget::KMcpClientInspectorActionTabWidget(TextAutoG
     mCompleteWidget->setObjectName(u"mCompleteWidget"_s);
     mMessageWidget->setObjectName(u"mMessageWidget"_s);
     mServerNotificationWidget->setObjectName(u"mServerNotificationWidget"_s);
+    mRawRequestWidget->setObjectName(u"mRawRequestWidget"_s);
 
     mainLayout->addWidget(mMessageWidget);
     mainLayout->addWidget(mTabWidget);
@@ -77,6 +80,7 @@ KMcpClientInspectorActionTabWidget::KMcpClientInspectorActionTabWidget(TextAutoG
     mTabWidget->addTab(mCompleteWidget, i18n("Complete"));
     mTabWidget->addTab(mLogWidget, i18n("Log"));
     mTabWidget->addTab(mServerNotificationWidget, i18n("Server Notification"));
+    mTabWidget->addTab(mRawRequestWidget, i18n("Raw Request"));
 
     mTabWidget->setTabVisible(mTabWidget->indexOf(mResourceTemplatesWidget), false);
     mTabWidget->setTabVisible(mTabWidget->indexOf(mListPromptsWidget), false);

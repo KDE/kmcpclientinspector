@@ -82,6 +82,7 @@ KMcpClientInspectorServerNotificationWidget::KMcpClientInspectorServerNotificati
 
     mTreeView->setObjectName(u"mTreeView"_s);
     mTreeView->setRootIsDecorated(false);
+    mTreeView->setSortingEnabled(true);
     mTreeView->setModel(mServerLogSortFilterProxyModel);
     mTreeView->setColumnHidden(KMcpClientInspectorServerLogModel::ServerLogColumns::Json, true);
     mTreeView->header()->setStretchLastSection(false);

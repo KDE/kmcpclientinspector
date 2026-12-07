@@ -3,11 +3,7 @@
 
 add_subdirectory(icons)
 
-add_library(
-    libkmcpclientinspectorwidgets
-    misc/kmcpclientinspectorutils.h
-    misc/kmcpclientinspectorutils.cpp
-)
+add_library(libkmcpclientinspectorwidgets)
 ecm_qt_declare_logging_category(libkmcpclientinspectorwidgets HEADER kmcpclientinspector_widget_debug.h IDENTIFIER KMCPCLIENTINSPECTOR_WIDGET_LOG
     CATEGORY_NAME org.kde.kmcpclientinspector_widget DESCRIPTION "kmcpclientinspector (widget lib)" EXPORT KMCPCLIENTINSPECTOR
 )
@@ -81,6 +77,8 @@ target_sources(
         actions/kmcpclientinspectorservernotificationwidget.cpp
         actions/kmcpclientinspectorcompletewidget.h
         actions/kmcpclientinspectorcompletewidget.cpp
+        actions/kmcpclientinspectorrawrequestwidget.h
+        actions/kmcpclientinspectorrawrequestwidget.cpp
         common/kmcpclientinspectorcapabilitywidget.h
         common/kmcpclientinspectorcapabilitywidget.cpp
         common/kmcpclientinspectorrootsutils.h
@@ -93,6 +91,8 @@ target_sources(
         misc/directioncombobox.cpp
         misc/mcpservermenu.cpp
         misc/mcpservermenu.h
+        misc/kmcpclientinspectorutils.h
+        misc/kmcpclientinspectorutils.cpp
         dialogs/kmcpclientinspectorelicitationdialog.h
         dialogs/kmcpclientinspectorelicitationdialog.cpp
         dialogs/kmcpclientinspectorsamplingdialog.h

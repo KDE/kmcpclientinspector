@@ -22,6 +22,7 @@ class KMcpClientInspectorCompleteWidget;
 class KMcpClientInspectorLogWidget;
 class KMcpClientInspectorServerNotificationWidget;
 class KMcpClientInspectorMessageWidget;
+class KMcpClientInspectorRawRequestWidget;
 namespace TextAutoGenerateTextMcpProtocolCore
 {
 class McpProtocolClient;
@@ -50,4 +51,5 @@ private:
     QTabWidget *const mTabWidget;
     KMcpClientInspectorMessageWidget *const mMessageWidget;
     KMcpClientInspectorServerNotificationWidget *const mServerNotificationWidget;
+    KMcpClientInspectorRawRequestWidget *const mRawRequestWidget;
 };
