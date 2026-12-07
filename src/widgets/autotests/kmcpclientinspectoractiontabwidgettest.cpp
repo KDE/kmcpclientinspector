@@ -45,7 +45,7 @@ void KMcpClientInspectorActionTabWidgetTest::shouldHaveDefaultValues()
 
     auto mTabWidget = w.findChild<QTabWidget *>(u"mTabWidget"_s);
     QVERIFY(mTabWidget);
-    QCOMPARE(mTabWidget->count(), 12);
+    QCOMPARE(mTabWidget->count(), 13);
 
     auto mInitializeWidget = w.findChild<KMcpClientInspectorInitializeWidget *>(u"mInitializeWidget"_s);
     QVERIFY(mInitializeWidget);
