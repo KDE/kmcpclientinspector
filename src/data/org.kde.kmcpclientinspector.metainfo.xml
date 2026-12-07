@@ -16,6 +16,7 @@
   <name xml:lang="ca-valencia">KMcpClientInspector</name>
   <name xml:lang="cs">KMcpClientInspector</name>
   <name xml:lang="es">KMcpClientInspector</name>
+  <name xml:lang="fi">KMcpClientInspector</name>
   <name xml:lang="he">KMcpClientInspector</name>
   <name xml:lang="it">KMcpClientInspector</name>
   <name xml:lang="ka">KMcpClientInspector</name>
@@ -33,6 +34,7 @@
   <summary xml:lang="ca-valencia">Inspector de client MCP</summary>
   <summary xml:lang="cs">Inspektor klienta MCP</summary>
   <summary xml:lang="es">Inspector de clientes MCP</summary>
+  <summary xml:lang="fi">MCP-asiakastutkija</summary>
   <summary xml:lang="he">מאבחן לקוח MCP</summary>
   <summary xml:lang="it">Inspector client MCP</summary>
   <summary xml:lang="ka">MCP კლიენტის ინსპექტორი</summary>
@@ -53,6 +55,7 @@
     <p xml:lang="ca-valencia">KMcpClientInspector permet mostrar aplicacions clients de MCP.</p>
     <p xml:lang="cs">KMcpClientInspector umožňuje zobrazit klientské aplikace mcp.</p>
     <p xml:lang="es">KMcpClientInspector permite mostrar aplicaciones clientes de MCP.</p>
+    <p xml:lang="fi">KMcpClientInspector mahdollistaa MCP-asiakassovellusten näyttämisen.</p>
     <p xml:lang="he">KMcpClientInspector מאפשר לך להציג יישומי לקוח mcp.</p>
     <p xml:lang="it">KMcpClientInspector consente di visualizzare le applicazioni client MCP.</p>
     <p xml:lang="ka">KMcpClientInspector საშუალებას გაძლევთ, გამოიტანოთ mcp კლიენტის აპლიკაციები.</p>
@@ -135,6 +138,7 @@
           <li xml:lang="ca-valencia">Afig la implementació d'eina d'invocació.</li>
           <li xml:lang="cs">Přidána podpora nástroje pro volání.</li>
           <li xml:lang="es">Añadir compatibilidad con la herramienta de llamadas.</li>
+          <li xml:lang="fi">Lisätty työkalukutsutuki.</li>
           <li xml:lang="he">הוספת תמיכה בקריאה לכלים.</li>
           <li xml:lang="it">Aggiunge il supporto per lo strumento di chiamata.</li>
           <li xml:lang="ka">დაემატა ხელსაწყოს გამოძახების მხარდაჭერა.</li>
@@ -152,6 +156,7 @@
           <li xml:lang="ca-valencia">Afig el diàleg Què hi ha de nou.</li>
           <li xml:lang="cs">Přidáno dialogové okno "Co je nového".</li>
           <li xml:lang="es">Añadir diálogo de novedades.</li>
+          <li xml:lang="fi">Lisätty Mitä uutta -ikkuna.</li>
           <li xml:lang="he">הוספת חלונית מה חדש.</li>
           <li xml:lang="it">Aggiunge la finestra Cosa c'è di nuovo</li>
           <li xml:lang="ka">დაემატა დიალოგი 'რა არის ახალი'.</li>
