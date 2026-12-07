@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 04:04+0000\n"
-"PO-Revision-Date: 2026-12-05 10:34+0100\n"
+"PO-Revision-Date: 2026-12-06 23:21+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -127,7 +127,7 @@ msgstr "Seznam promptů"
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
 #, kde-format
 msgid "Get Prompt"
-msgstr "Získat prompt"
+msgstr "Načíst prompt"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
 #, kde-format
@@ -157,7 +157,7 @@ msgstr "Záznam"
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
 #, kde-format
 msgid "Server Notification"
-msgstr ""
+msgstr "Oznámení serveru"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:99
 #, kde-format
@@ -167,26 +167,26 @@ msgstr "Chyba v %1"
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:76
 #, kde-format
 msgid "%1: not set (default: %2)"
-msgstr ""
+msgstr "%1: nenastaveno (výchozí: %2)"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:89
 #: widgets/actions/kmcpclientinspectorlisttoolswidget.cpp:12
 #, kde-format
 msgctxt "@action:button"
 msgid "List Tools"
-msgstr ""
+msgstr "Seznam nástrojů"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:95
 #, kde-format
 msgctxt "@action:button"
 msgid "Call Tool"
-msgstr ""
+msgstr "Nástroj pro volání"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:102
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel Tool"
-msgstr ""
+msgstr "Zrušit nástroj"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:126
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:87
@@ -220,23 +220,23 @@ msgstr "Nástroje aktualizovány"
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
 #, kde-format
 msgid "Tools were updated in '%1'."
-msgstr ""
+msgstr "Nástroje byly aktualizovány v '%1'."
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:329
 #, kde-format
 msgid "No tool selected"
-msgstr ""
+msgstr "Není vybrán žádný nástroj"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:384
 #, kde-format
 msgid "Tool call cancelled."
-msgstr ""
+msgstr "Volání nástroje bylo zrušeno."
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:403
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
-msgstr ""
+msgstr "Nástroj nelze spustit. Je server připojen a podporuje nástroje?"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:407
 #, kde-format
@@ -249,6 +249,8 @@ msgid ""
 "The server requires an interaction in the web browser before calling this "
 "tool: %1"
 msgstr ""
+"Server vyžaduje, aby uživatel provedl nějakou interakci ve webovém "
+"prohlížeči před spuštěním tohoto nástroje: %1"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:423
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
@@ -261,12 +263,12 @@ msgstr "Chyba %1: %2"
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
 #, kde-format
 msgid "Tool returned an error."
-msgstr ""
+msgstr "Nástroj vrátil chybu."
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
 #, kde-format
 msgid "Tool executed successfully."
-msgstr ""
+msgstr "Nástroj byl úspěšně spuštěn."
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
 #, kde-format
@@ -278,41 +280,41 @@ msgstr "Pouze ke čtení"
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
-msgstr ""
+msgstr "Destruktivní"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:467
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
-msgstr ""
+msgstr "Doplňující"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:471
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
-msgstr ""
+msgstr "Idempotentní"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:476
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
-msgstr ""
+msgstr "Otevřený svět"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:478
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
-msgstr ""
+msgstr "Uzavřený svět"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:486
 #, kde-format
 msgid "The server did not send annotations: default values are used."
-msgstr ""
+msgstr "Server neodeslal poznámky: používají se výchozí hodnoty."
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:510
 #, kde-format
 msgid "Structured Content"
-msgstr ""
+msgstr "Strukturovaný obsah"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
 #, kde-format
@@ -332,7 +334,7 @@ msgstr "Zvuk (%1, %2)"
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
 #, kde-format
 msgid "Resource link:"
-msgstr ""
+msgstr "Zdrojový odkaz:"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
 #, kde-format
@@ -342,7 +344,7 @@ msgstr "neznámý typ"
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
 #, kde-format
 msgid "Binary resource (%1, %2)"
-msgstr ""
+msgstr "Binární zdroj (%1, %2)"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:40
 #, kde-format
@@ -360,7 +362,7 @@ msgstr "Prompt"
 #, kde-format
 msgctxt "@item:inlistbox completion reference"
 msgid "Resource Template"
-msgstr ""
+msgstr "Šablona zdroje"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:68
 #, kde-format
@@ -384,7 +386,7 @@ msgstr "Argument:"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Value to complete"
-msgstr ""
+msgstr "Hodnota k vyplnění"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:83
 #, kde-format
@@ -396,7 +398,7 @@ msgstr "Hodnota:"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Already resolved arguments, e.g. {\"language\": \"cpp\"}"
-msgstr ""
+msgstr "Již vyřešené argumenty, např. {\"language\": \"cpp\"}"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:88
 #, kde-format
@@ -408,7 +410,7 @@ msgstr "Kontext:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Double-click on a value to use it"
-msgstr ""
+msgstr "Chcete-li hodnotu použít, dvakrát na ni klikněte"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:107
 #, kde-format
@@ -426,39 +428,39 @@ msgstr "Název promptu"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Resource template uri, e.g. file:///{path}"
-msgstr ""
+msgstr "URI šablony zdroje, např. file:///{path}"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:302
 #, kde-format
 msgid "A reference is required."
-msgstr ""
+msgstr "Je nutné uvést zdroj."
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:307
 #, kde-format
 msgid "An argument name is required."
-msgstr ""
+msgstr "Je nutné zadat název argumentu."
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:336
 #, kde-format
 msgid "Context must be a JSON object, e.g. {\"language\": \"cpp\"}."
-msgstr ""
+msgstr "Context musí být objekt JSON, např. {\"language\": \"cpp\"}."
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:343
 #, kde-format
 msgid "Context value of \"%1\" must be a string."
-msgstr ""
+msgstr "Hodnota kontextu \"%1\" musí být řetězec."
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:398
 #, kde-format
 msgid ""
 "Completion cannot be requested. Is the server connected and does it support "
 "completions?"
-msgstr ""
+msgstr "Doplňování nelze vyžádat. Je server připojen a podporuje doplňování?"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:402
 #, kde-format
 msgid "Requesting completion…"
-msgstr ""
+msgstr "Požadavek na doplnění.…"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:422
 #, kde-format
@@ -476,7 +478,7 @@ msgstr "Celkem: %1."
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:427
 #, kde-format
 msgid "More values are available."
-msgstr ""
+msgstr "K dispozici jsou další hodnoty."
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:42
 #, kde-format
@@ -494,20 +496,20 @@ msgstr "Asistent"
 #, kde-format
 msgctxt "@title message role"
 msgid "Unknown role"
-msgstr ""
+msgstr "Neznámá role"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:54
 #: widgets/actions/kmcpclientinspectorlistpromptswidget.cpp:15
 #, kde-format
 msgctxt "@action:button"
 msgid "List Prompts"
-msgstr ""
+msgstr "Seznam promptů"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:59
 #, kde-format
 msgctxt "@action:button"
 msgid "Get Prompt"
-msgstr ""
+msgstr "Načíst prompt"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:140
 #, kde-format
@@ -523,43 +525,45 @@ msgstr "Prompty aktualizovány"
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:156
 #, kde-format
 msgid "Prompts were updated in '%1'."
-msgstr ""
+msgstr "Prompty byly v '%1' aktualizovány."
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:243
 #, kde-format
 msgid "No prompt selected"
-msgstr ""
+msgstr "Není vybrán žádný prompt"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:292
 #, kde-format
 msgid "Argument \"%2\" is required."
 msgid_plural "Arguments %2 are required."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Argument \"%2\" je povinný."
+msgstr[1] "Argumenty %2 jsou povinné."
+msgstr[2] "Argumenty %2 jsou povinné."
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:297
 #, kde-format
 msgid ""
 "Prompt cannot be retrieved. Is the server connected and does it support "
 "prompts?"
-msgstr ""
+msgstr "Prompt nelze načíst. Je server připojen a podporuje prompty?"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:301
 #, kde-format
 msgid "Getting prompt…"
-msgstr ""
+msgstr "Načítání promptu…"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:317
 #, kde-format
 msgid "Prompt retrieved: %1 message."
 msgid_plural "Prompt retrieved: %1 messages."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Načtený prompt: %1 zpráva."
+msgstr[1] "Načtený prompt: %1 zprávy."
+msgstr[2] "Načtený prompt: %1 zpráv."
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:336
 #, kde-format
 msgid "No messages."
-msgstr ""
+msgstr "Žádné zprávy."
 
 #: widgets/actions/kmcpclientinspectorinitializewidget.cpp:49
 #: widgets/kmcpclientinspectorserverinfowidget.cpp:32
@@ -613,7 +617,7 @@ msgstr "Pokyny:"
 #: widgets/actions/kmcpclientinspectorinitializewidget.cpp:69
 #, kde-format
 msgid "The server did not send instructions."
-msgstr ""
+msgstr "Server neodeslal žádné instrukce."
 
 #: widgets/actions/kmcpclientinspectorinitializewidget.cpp:72
 #, kde-format
@@ -629,7 +633,7 @@ msgstr "JSON"
 #, kde-format
 msgctxt "@info server capability option"
 msgid "list changed notifications"
-msgstr ""
+msgstr "seznam změněných oznámení"
 
 #: widgets/actions/kmcpclientinspectorinitializewidget.cpp:140
 #, kde-format
@@ -647,7 +651,7 @@ msgstr "Prompty"
 #, kde-format
 msgctxt "@info server capability option"
 msgid "subscribe"
-msgstr "zaregistrovat"
+msgstr "odebírat"
 
 #: widgets/actions/kmcpclientinspectorinitializewidget.cpp:154
 #, kde-format
@@ -690,7 +694,7 @@ msgstr "Žádný"
 #, kde-format
 msgctxt "@action:button"
 msgid "List Resources"
-msgstr ""
+msgstr "Seznam zdrojů"
 
 #: widgets/actions/kmcpclientinspectorlistresourceswidget.cpp:30
 #, kde-format
@@ -700,13 +704,13 @@ msgstr "Zdroje aktualizovány"
 #: widgets/actions/kmcpclientinspectorlistresourceswidget.cpp:31
 #, kde-format
 msgid "Resources were updated in '%1'."
-msgstr ""
+msgstr "Zdroje byly v '%1' aktualizovány."
 
 #: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:17
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear"
-msgstr "Vyprázdnit"
+msgstr "Vymazat"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:40
 #, kde-format
@@ -723,19 +727,19 @@ msgstr "Ping"
 #: widgets/actions/kmcpclientinspectorpromptargumentswidget.cpp:21
 #, kde-format
 msgid "This prompt has no arguments."
-msgstr ""
+msgstr "Tento prompt nemá žádné parametry."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format
 msgctxt "@action:button"
 msgid "Read Resource"
-msgstr ""
+msgstr "Načíst zdroj"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:53
 #, kde-format
 msgctxt "@action:button"
 msgid "Subscribe"
-msgstr "Zaregistrovat"
+msgstr "Odebírat"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:54
 #, kde-format
@@ -753,7 +757,7 @@ msgstr "URI:"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select a resource or enter its URI"
-msgstr ""
+msgstr "Vyberte zdroj nebo zadejte jeho URI"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:154
 #, kde-format
@@ -764,89 +768,90 @@ msgstr "Obsah"
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:262
 #, kde-format
 msgid "Subscribed to updates"
-msgstr ""
+msgstr "Přihlášeno k odběru aktualizací"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:271
 #, kde-format
 msgid "No resource selected"
-msgstr ""
+msgstr "Není vybrán žádný zdroj"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:323
 #, kde-format
 msgid ""
 "Resource cannot be read. Is the server connected and does it support "
 "resources?"
-msgstr ""
+msgstr "Zdroj nelze načíst. Je server připojen a podporuje zdroje?"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:327
 #, kde-format
 msgid "Reading resource…"
-msgstr ""
+msgstr "Načítání zdroje…"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:336
 #, kde-format
 msgid ""
 "Cannot subscribe to resource. Does the server support resource subscriptions?"
-msgstr ""
+msgstr "Nelze se přihlásit k odběru zdroje. Podporuje server odběry zdrojů?"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:340
 #, kde-format
 msgid "Subscribing to resource…"
-msgstr ""
+msgstr "Přihlašování k odběru zdroje…"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:349
 #, kde-format
 msgid "Cannot unsubscribe from resource."
-msgstr ""
+msgstr "Nelze se odhlásit z odběru zdroje."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:353
 #, kde-format
 msgid "Unsubscribing from resource…"
-msgstr ""
+msgstr "Odhlašování z odběru zdroje…"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:365
 #, kde-format
 msgid "Subscribed to \"%1\"."
-msgstr ""
+msgstr "Přihlášeno k odběru \"%1\"."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:368
 #, kde-format
 msgid "Unsubscribed from \"%1\"."
-msgstr ""
+msgstr "Odhlášeno z odběru \"%1\"."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:381
 #, kde-format
 msgid "Resource \"%1\" was updated, reading it again…"
-msgstr ""
+msgstr "Zdroj \"%1\" byl aktualizován, provádí se jeho opětovné načtení…"
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:384
 #, kde-format
 msgid "Resource \"%1\" was updated."
-msgstr ""
+msgstr "Zdroj \"%1\" byl aktualizován."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:400
 #, kde-format
 msgid "Resource read: %1 content."
 msgid_plural "Resource read: %1 contents."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Načtení zdroje: %1 obsah."
+msgstr[1] "Načtení zdroje: %1 obsahy."
+msgstr[2] "Načtení zdroje: %1 obsahů."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:413
 #, kde-format
 msgid "No contents."
-msgstr ""
+msgstr "Žádný obsah."
 
 #: widgets/actions/kmcpclientinspectorresourcetemplateswidget.cpp:15
 #, kde-format
 msgctxt "@action:button"
 msgid "Resource Templates"
-msgstr ""
+msgstr "Šablony zdroje"
 
 #: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:51
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
-msgstr ""
+msgstr "Úroveň serveru:"
 
 #: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:57
 #, kde-format
@@ -860,6 +865,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Minimum level of the log messages sent by the server (logging/setLevel)."
 msgstr ""
+"Minimální úroveň zpráv záznamu odesílaných serverem (logging/setLevel)."
 
 #: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
 #, kde-format
@@ -871,7 +877,7 @@ msgstr "Zobrazit od:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
-msgstr ""
+msgstr "Skrýt přijaté zprávy záznamu pod touto úrovní."
 
 #: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:123
 #, kde-format
@@ -925,12 +931,12 @@ msgstr "Stav nouze"
 #, kde-format
 msgctxt "@option:check"
 msgid "Edit arguments as JSON"
-msgstr ""
+msgstr "Upravit argumenty jako JSON"
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:49
 #, kde-format
 msgid "This tool has no arguments."
-msgstr ""
+msgstr "Tento nástroj nemá žádné argumenty."
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:169
 #, kde-format
@@ -948,61 +954,61 @@ msgstr "Číslo"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "JSON value"
-msgstr ""
+msgstr "Hodnota JSON"
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:330
 #, kde-format
 msgid "Argument \"%1\" is required."
-msgstr ""
+msgstr "Argument \"%1\" je povinný."
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:340
 #, kde-format
 msgid "Argument \"%1\" must be an integer."
-msgstr ""
+msgstr "Argument \"%1\" musí být celé číslo."
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:349
 #, kde-format
 msgid "Argument \"%1\" must be a number."
-msgstr ""
+msgstr "Argument \"%1\" musí být číslo."
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:358
 #, kde-format
 msgid "Argument \"%1\" is not a valid JSON value."
-msgstr ""
+msgstr "Argument \"%1\" není platnou hodnotou JSON."
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:379
 #, kde-format
 msgid "Invalid JSON arguments: %1 (offset %2)."
-msgstr ""
+msgstr "Neplatné argumenty JSON: %1 (offset %2)."
 
 #: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:385
 #, kde-format
 msgid "Arguments must be a JSON object."
-msgstr ""
+msgstr "Argumenty musí mít podobu objektu JSON."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
 #, kde-format
 msgctxt "@option:check"
 msgid "Elicitation"
-msgstr ""
+msgstr "Zjišťování"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:18
 #, kde-format
 msgctxt "@option:check"
 msgid "URL elicitation"
-msgstr ""
+msgstr "Zjišťování URL"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:19
 #, kde-format
 msgctxt "@option:check"
 msgid "Roots"
-msgstr ""
+msgstr "Kořeny"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Sampling"
-msgstr ""
+msgstr "Vzorkování"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:27
 #, kde-format
@@ -1013,7 +1019,7 @@ msgstr "Schopnosti"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure Roots"
-msgstr ""
+msgstr "Nastavit kořeny"
 
 #: widgets/configure/kmcpclientinspectorconfiguregeneralwidget.cpp:34
 #, kde-format
@@ -1033,7 +1039,7 @@ msgstr[2] "%v sekund"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure KMcpClientInspector"
-msgstr ""
+msgstr "Nastavit KMcpClientInspector"
 
 #: widgets/configure/kmcpclientinspectorconfiguresettingsdialog.cpp:27
 #, kde-format
@@ -1051,12 +1057,12 @@ msgstr "MCP server"
 #, kde-format
 msgctxt "@title:window"
 msgid "Server Requests Information"
-msgstr ""
+msgstr "Server požaduje informace"
 
 #: widgets/dialogs/kmcpclientinspectorelicitationdialog.cpp:42
 #, kde-format
 msgid "No information is requested."
-msgstr ""
+msgstr "Nejsou požadovány žádné informace."
 
 #: widgets/dialogs/kmcpclientinspectorelicitationdialog.cpp:50
 #, kde-format
@@ -1075,19 +1081,19 @@ msgstr "Odmítnout"
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid Information"
-msgstr ""
+msgstr "Neplatné informace"
 
 #: widgets/dialogs/kmcpclientinspectorrootsdialog.cpp:22
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Roots"
-msgstr ""
+msgstr "Nastavit kořeny"
 
 #: widgets/dialogs/kmcpclientinspectorsamplingdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Server Requests Message Generation"
-msgstr ""
+msgstr "Generování zpráv o požadavcích serveru"
 
 #: widgets/dialogs/kmcpclientinspectorsamplingdialog.cpp:41
 #, kde-format
@@ -1105,7 +1111,7 @@ msgstr "Model:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Stop reason:"
-msgstr ""
+msgstr "Důvod zastavení:"
 
 #: widgets/dialogs/kmcpclientinspectorsamplingdialog.cpp:60
 #, kde-format
@@ -1117,7 +1123,7 @@ msgstr "Odpověď:"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Write the message generated for the server…"
-msgstr ""
+msgstr "Napište zprávu vygenerovanou pro server…"
 
 #: widgets/dialogs/kmcpclientinspectorsamplingdialog.cpp:71
 #, kde-format
@@ -1135,7 +1141,7 @@ msgstr "Odmítnout"
 #, kde-format
 msgctxt "@title:window"
 msgid "Server Requests to Open a Web Page"
-msgstr ""
+msgstr "Požadavky serveru na otevření webové stránky"
 
 #: widgets/dialogs/kmcpclientinspectorurlelicitationdialog.cpp:47
 #, kde-format
@@ -1153,11 +1159,15 @@ msgstr "URL:"
 #, kde-format
 msgid "The page will be opened in your web browser only if you click \"Open\"."
 msgstr ""
+"Stránka se ve vašem webovém prohlížeči otevře pouze v případě, že kliknete "
+"na tlačítko \"Otevřít\"."
 
 #: widgets/dialogs/kmcpclientinspectorurlelicitationdialog.cpp:58
 #, kde-format
 msgid "This URL is invalid or is not a web page: it cannot be opened."
 msgstr ""
+"Tato adresa URL je neplatná nebo se nejedná o webovou stránku: nelze ji "
+"otevřít."
 
 #: widgets/dialogs/kmcpclientinspectorurlelicitationdialog.cpp:67
 #, kde-format
@@ -1234,7 +1244,7 @@ msgstr "Ověření:"
 #, kde-format
 msgctxt "@label"
 msgid "Roots:"
-msgstr ""
+msgstr "Kořeny:"
 
 #: widgets/kmcpclientinspectorserverinfowidget.cpp:82
 #, kde-format
@@ -1246,7 +1256,7 @@ msgstr "Žádný"
 #, kde-format
 msgctxt "@info"
 msgid "Bearer token"
-msgstr ""
+msgstr "Přístupový token"
 
 #: widgets/kmcpclientinspectorserversettingswidget.cpp:25
 #, kde-format
@@ -1260,6 +1270,8 @@ msgid ""
 "The server reports that the interaction in the web browser is complete "
 "(elicitation \"%1\"). You can retry the request."
 msgstr ""
+"Server hlásí, že interakce ve webovém prohlížeči byla dokončena (vyvolání "
+"\"%1\"). Můžete požadavek zkusit znovu."
 
 #. i18n: ectx: Menu (settings)
 #: widgets/kmcpclientinspectorui.rc:11
