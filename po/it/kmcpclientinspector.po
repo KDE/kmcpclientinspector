@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:05+0000\n"
+"POT-Creation-Date: 2026-12-07 01:10+0000\n"
 "PO-Revision-Date: 2026-12-03 15:09+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -191,7 +191,7 @@ msgstr ""
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:126
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:87
-#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:23
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:24
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:82
 #, kde-format
 msgctxt "@info:placeholder"
@@ -710,11 +710,23 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr "Pulisci"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:40
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Export…"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:42
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Direzione:"
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:90
+#: widgets/misc/jsonplaintexteditwidget.cpp:47
+#, kde-format
+msgid "JSON Files (*.json);;All Files (*)"
+msgstr "File JSON (*.json);;Tutti i file (*)"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -1340,7 +1352,7 @@ msgctxt "@item:inlistbox message direction"
 msgid "Received"
 msgstr "Ricevuti"
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:51
+#: widgets/misc/kmcpclientinspectorutils.cpp:37
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -1349,16 +1361,11 @@ msgstr ""
 "Impossibile scrivere il file %1:\n"
 "«%2» è la descrizione dettagliata del messaggio di errore."
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:55
+#: widgets/misc/kmcpclientinspectorutils.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
 msgstr "Errore nel salvataggio del file"
-
-#: widgets/misc/jsonplaintexteditwidget.cpp:81
-#, kde-format
-msgid "JSON Files (*.json);;All Files (*)"
-msgstr "File JSON (*.json);;Tutti i file (*)"
 
 #: widgets/misc/mcpservermenu.cpp:22
 #, kde-format

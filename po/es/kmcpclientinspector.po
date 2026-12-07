@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:05+0000\n"
+"POT-Creation-Date: 2026-12-07 01:10+0000\n"
 "PO-Revision-Date: 2026-12-02 11:16+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -191,7 +191,7 @@ msgstr "Cancelar herramienta"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:126
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:87
-#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:23
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:24
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:82
 #, kde-format
 msgctxt "@info:placeholder"
@@ -717,11 +717,23 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr "Borrar todo"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:40
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Export…"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:42
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Dirección:"
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:90
+#: widgets/misc/jsonplaintexteditwidget.cpp:47
+#, kde-format
+msgid "JSON Files (*.json);;All Files (*)"
+msgstr "Archivos JSON (*.json);; Todos los archivos (*)"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -1358,7 +1370,7 @@ msgctxt "@item:inlistbox message direction"
 msgid "Received"
 msgstr "Recibido"
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:51
+#: widgets/misc/kmcpclientinspectorutils.cpp:37
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -1367,16 +1379,11 @@ msgstr ""
 "No se ha podido escribir el archivo %1:\n"
 "«%2» es la descripción detallada del error."
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:55
+#: widgets/misc/kmcpclientinspectorutils.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
 msgstr "Error al guardar el archivo"
-
-#: widgets/misc/jsonplaintexteditwidget.cpp:81
-#, kde-format
-msgid "JSON Files (*.json);;All Files (*)"
-msgstr "Archivos JSON (*.json);; Todos los archivos (*)"
 
 #: widgets/misc/mcpservermenu.cpp:22
 #, kde-format

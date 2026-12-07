@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:05+0000\n"
+"POT-Creation-Date: 2026-12-07 01:10+0000\n"
 "PO-Revision-Date: 2026-11-17 03:01+0000\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: KDE Francophone <kde-francophone@kde.org>\n"
@@ -186,7 +186,7 @@ msgstr ""
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:126
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:87
-#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:23
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:24
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:82
 #, kde-format
 msgctxt "@info:placeholder"
@@ -703,10 +703,22 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:40
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Export…"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:42
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:90
+#: widgets/misc/jsonplaintexteditwidget.cpp:47
+#, kde-format
+msgid "JSON Files (*.json);;All Files (*)"
 msgstr ""
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
@@ -1328,22 +1340,17 @@ msgctxt "@item:inlistbox message direction"
 msgid "Received"
 msgstr ""
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:51
+#: widgets/misc/kmcpclientinspectorutils.cpp:37
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
 "\"%2\" is the detailed error description."
 msgstr ""
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:55
+#: widgets/misc/kmcpclientinspectorutils.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
-msgstr ""
-
-#: widgets/misc/jsonplaintexteditwidget.cpp:81
-#, kde-format
-msgid "JSON Files (*.json);;All Files (*)"
 msgstr ""
 
 #: widgets/misc/mcpservermenu.cpp:22

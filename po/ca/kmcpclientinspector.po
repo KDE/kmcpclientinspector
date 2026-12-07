@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:05+0000\n"
+"POT-Creation-Date: 2026-12-07 01:10+0000\n"
 "PO-Revision-Date: 2026-12-02 15:07+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -192,7 +192,7 @@ msgstr "Cancel·la l'eina"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:126
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:87
-#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:23
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:24
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:82
 #, kde-format
 msgctxt "@info:placeholder"
@@ -716,11 +716,23 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr "Neteja"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:40
+#: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:18
+#, kde-format
+msgctxt "@action:button"
+msgid "Export…"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:42
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Direcció:"
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:90
+#: widgets/misc/jsonplaintexteditwidget.cpp:47
+#, kde-format
+msgid "JSON Files (*.json);;All Files (*)"
+msgstr "Fitxers JSON (*.json) (*);;Tots els fitxers (*)"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -1355,7 +1367,7 @@ msgctxt "@item:inlistbox message direction"
 msgid "Received"
 msgstr "Rebut"
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:51
+#: widgets/misc/kmcpclientinspectorutils.cpp:37
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -1364,16 +1376,11 @@ msgstr ""
 "No s'ha pogut escriure el fitxer %1:\n"
 "«%2» és la descripció detallada de l'error."
 
-#: widgets/misc/jsonplaintexteditwidget.cpp:55
+#: widgets/misc/kmcpclientinspectorutils.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
 msgstr "Error en desar el fitxer"
-
-#: widgets/misc/jsonplaintexteditwidget.cpp:81
-#, kde-format
-msgid "JSON Files (*.json);;All Files (*)"
-msgstr "Fitxers JSON (*.json) (*);;Tots els fitxers (*)"
 
 #: widgets/misc/mcpservermenu.cpp:22
 #, kde-format
