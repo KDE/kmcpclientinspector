@@ -8,6 +8,7 @@
 #include <KLocalizedString>
 #include <QPushButton>
 #include <QVBoxLayout>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolClientProtocolManager>
 
 using namespace Qt::Literals::StringLiterals;
 KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager *protocolManager,
@@ -29,6 +30,16 @@ KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAut
     mSendRawRequestButton->setEnabled(false);
     connect(mJsonPlainTextEditWidget, &JsonPlainTextEditWidget::textChanged, this, [this]() {
         mSendRawRequestButton->setEnabled(!mJsonPlainTextEditWidget->toPlainText().trimmed().isEmpty());
+    });
+
+    mJsonPlainTextEditWidget->setEnabled(mProtocolManager->isInitialized());
+    connect(mProtocolManager, &TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::initialized, this, [this]() {
+        mSendRawRequestButton->setEnabled(true);
+        mJsonPlainTextEditWidget->setEnabled(true);
+    });
+    connect(mProtocolManager, &TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::finished, this, [this]() {
+        mSendRawRequestButton->setEnabled(false);
+        mJsonPlainTextEditWidget->setEnabled(false);
     });
 }
 
