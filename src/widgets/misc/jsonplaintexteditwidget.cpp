@@ -71,6 +71,7 @@ JsonPlainTextEditWidget::JsonPlainTextEditWidget(QWidget *parent)
     hl->setTheme((palette().color(QPalette::Base).lightness() < 128) ? s_syntaxRepository->defaultTheme(KSyntaxHighlighting::Repository::DarkTheme)
                                                                      : s_syntaxRepository->defaultTheme(KSyntaxHighlighting::Repository::LightTheme));
     hl->setDefinition(def);
+    connect(mPlainTextEdit->editor(), &TextCustomEditor::PlainTextEditor::textChanged, this, &JsonPlainTextEditWidget::textChanged);
 }
 
 JsonPlainTextEditWidget::~JsonPlainTextEditWidget() = default;

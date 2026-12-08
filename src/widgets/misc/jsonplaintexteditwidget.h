@@ -40,6 +40,9 @@ public:
 
     void clear();
 
+Q_SIGNALS:
+    void textChanged();
+
 private:
     TextCustomEditor::PlainTextEditorWidget *const mPlainTextEdit;
 };

@@ -5,6 +5,8 @@
  */
 #include "kmcpclientinspectorrawrequestwidget.h"
 #include "misc/jsonplaintexteditwidget.h"
+#include <KLocalizedString>
+#include <QPushButton>
 #include <QVBoxLayout>
 
 using namespace Qt::Literals::StringLiterals;
@@ -12,6 +14,7 @@ KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAut
                                                                          QWidget *parent)
     : KMcpClientInspectorActionTabPageBase(protocolManager, parent)
     , mJsonPlainTextEditWidget(new JsonPlainTextEditWidget(this))
+    , mSendRawRequestButton(new QPushButton(i18nc("@action:button", "Send Raw Request"), this))
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
@@ -20,7 +23,12 @@ KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAut
     mJsonPlainTextEditWidget->setObjectName(u"mJsonPlainTextEditWidget"_s);
     mainLayout->addWidget(mJsonPlainTextEditWidget);
 
-    // TODO add send Request
+    mSendRawRequestButton->setObjectName(u"mSendRawRequestButton"_s);
+    mainLayout->addWidget(mSendRawRequestButton);
+    mSendRawRequestButton->setEnabled(false);
+    connect(mJsonPlainTextEditWidget, &JsonPlainTextEditWidget::textChanged, this, [this]() {
+        mSendRawRequestButton->setEnabled(!mJsonPlainTextEditWidget->toPlainText().trimmed().isEmpty());
+    });
 }
 
 KMcpClientInspectorRawRequestWidget::~KMcpClientInspectorRawRequestWidget() = default;

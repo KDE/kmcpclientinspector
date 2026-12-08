@@ -8,7 +8,7 @@
 #include "kmcpclientinspectoractiontabpagebase.h"
 #include "libkmcpclientinspectorwidgets_private_export.h"
 class JsonPlainTextEditWidget;
-
+class QPushButton;
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorRawRequestWidget : public KMcpClientInspectorActionTabPageBase
 {
     Q_OBJECT
@@ -19,4 +19,5 @@ public:
 
 private:
     JsonPlainTextEditWidget *const mJsonPlainTextEditWidget;
+    QPushButton *const mSendRawRequestButton;
 };
