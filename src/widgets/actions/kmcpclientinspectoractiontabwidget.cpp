@@ -83,6 +83,11 @@ KMcpClientInspectorActionTabWidget::KMcpClientInspectorActionTabWidget(TextAutoG
     mTabWidget->addTab(mServerNotificationWidget, i18n("Server Notification"));
     mTabWidget->addTab(mRawRequestWidget, i18n("Raw Request"));
 
+    connect(mLogWidget, &KMcpClientInspectorLogWidget::replayRequested, this, [this](const QJsonObject &request, bool send) {
+        mRawRequestWidget->setRequest(request, send);
+        mTabWidget->setCurrentWidget(mRawRequestWidget);
+    });
+
     mTabWidget->setTabVisible(mTabWidget->indexOf(mResourceTemplatesWidget), false);
     mTabWidget->setTabVisible(mTabWidget->indexOf(mListPromptsWidget), false);
     mTabWidget->setTabVisible(mTabWidget->indexOf(mGetPromptWidget), false);

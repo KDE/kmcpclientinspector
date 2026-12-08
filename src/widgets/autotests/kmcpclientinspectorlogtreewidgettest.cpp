@@ -149,4 +149,43 @@ void KMcpClientInspectorLogTreeWidgetTest::shouldFilterDirection()
     QCOMPARE(mTreeView->model()->rowCount(), 3);
 }
 
+void KMcpClientInspectorLogTreeWidgetTest::shouldReturnReplayableRequest()
+{
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager manager(TextAutoGenerateTextMcpProtocolCore::McpServer{});
+    KMcpClientInspectorLogTreeWidget w(&manager);
+    auto mTreeView = w.findChild<QTreeView *>(u"mTreeView"_s);
+
+    QVERIFY(KMcpClientInspectorLogTreeWidget::replayableRequest({}).isEmpty());
+
+    // Sent request
+    auto request = createMessageInfo(1, TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MethodType::CallTool);
+    request.message.insert(u"method"_s, u"tools/call"_s);
+    request.message.insert(u"params"_s, QJsonObject({{u"name"_s, u"foo"_s}}));
+    Q_EMIT manager.messageLogged(request);
+    // Response
+    auto response = createMessageInfo(1,
+                                      TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MethodType::CallTool,
+                                      TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageDirection::Received);
+    response.message.insert(u"method"_s, u"tools/call"_s);
+    Q_EMIT manager.messageLogged(response);
+    // Notification (no id)
+    auto notification = createMessageInfo(-1, TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MethodType::Unknown);
+    notification.message = QJsonObject({{u"jsonrpc"_s, u"2.0"_s}, {u"method"_s, u"notifications/initialized"_s}});
+    Q_EMIT manager.messageLogged(notification);
+    // Sent answer to a server request (no method)
+    Q_EMIT manager.messageLogged(createMessageInfo(3, TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MethodType::ServerRequest));
+
+    auto model = mTreeView->model();
+    QCOMPARE(model->rowCount(), 4);
+    int replayable = 0;
+    for (int row = 0; row < model->rowCount(); ++row) {
+        const QJsonObject obj = KMcpClientInspectorLogTreeWidget::replayableRequest(model->index(row, 0));
+        if (!obj.isEmpty()) {
+            ++replayable;
+            QCOMPARE(obj, request.message);
+        }
+    }
+    QCOMPARE(replayable, 1);
+}
+
 #include "moc_kmcpclientinspectorlogtreewidgettest.cpp"

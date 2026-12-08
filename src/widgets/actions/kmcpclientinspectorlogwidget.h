@@ -6,6 +6,7 @@
 #pragma once
 #include "kmcpclientinspectoractiontabpagebase.h"
 #include "libkmcpclientinspectorwidgets_private_export.h"
+#include <QJsonObject>
 class QSplitter;
 class JsonPlainTextEditWidget;
 class KMcpClientInspectorLogTreeWidget;
@@ -16,6 +17,9 @@ class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorLogWidget : 
 public:
     explicit KMcpClientInspectorLogWidget(TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager *protocolManager, QWidget *parent = nullptr);
     ~KMcpClientInspectorLogWidget() override;
+
+Q_SIGNALS:
+    void replayRequested(const QJsonObject &request, bool send);
 
 private:
     QSplitter *const mSplitter;

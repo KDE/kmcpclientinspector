@@ -89,6 +89,18 @@ void KMcpClientInspectorRawRequestWidget::slotSendRawRequest()
 #endif
 }
 
+void KMcpClientInspectorRawRequestWidget::setRequest(const QJsonObject &request, bool send)
+{
+    QJsonObject obj = request;
+    obj.remove("id"_L1);
+    mStatusLabel->clear();
+    mResultWidget->clear();
+    mJsonPlainTextEditWidget->setPlainText(QString::fromUtf8(QJsonDocument(obj).toJson(QJsonDocument::Indented)));
+    if (send) {
+        slotSendRawRequest();
+    }
+}
+
 void KMcpClientInspectorRawRequestWidget::setResult(const QJsonObject &obj)
 {
     if (obj.value("id"_L1).toInteger(-1) != mRequestId) {

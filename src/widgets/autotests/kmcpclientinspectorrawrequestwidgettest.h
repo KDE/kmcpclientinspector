@@ -17,6 +17,7 @@ public:
 private Q_SLOTS:
     void shouldHaveDefaultValues();
     void shouldEnableSendButton();
+    void shouldSetRequest();
     void shouldShowErrorWhenRequestIsInvalid();
     void shouldIgnoreResultOfOtherRequest();
 };

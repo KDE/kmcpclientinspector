@@ -15,6 +15,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLabel>
+#include <QMenu>
 #include <QTreeView>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/OpenSavedFileFolderWidget>
@@ -68,6 +69,8 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
     mTreeView->setColumnHidden(KMcpClientInspectorLogModel::LogColumns::Json, true);
     mTreeView->setColumnHidden(KMcpClientInspectorLogModel::LogColumns::DurationValue, true);
     mTreeView->setColumnHidden(KMcpClientInspectorLogModel::LogColumns::DirectionValue, true);
+    mTreeView->setContextMenuPolicy(Qt::CustomContextMenu);
+    connect(mTreeView, &QTreeView::customContextMenuRequested, this, &KMcpClientInspectorLogTreeWidget::slotCustomContextMenuRequested);
     connect(mTreeView->selectionModel(), &QItemSelectionModel::currentChanged, this, &KMcpClientInspectorLogTreeWidget::slotCurrentChanged);
     connect(mProtocolManager,
             &TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::messageLogged,
@@ -102,6 +105,42 @@ void KMcpClientInspectorLogTreeWidget::slotExportRequested()
 void KMcpClientInspectorLogTreeWidget::slotMessageLogged(const TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo &info)
 {
     mLogModel->addLogInfo(info);
+}
+
+QJsonObject KMcpClientInspectorLogTreeWidget::replayableRequest(const QModelIndex &index)
+{
+    if (!index.isValid()) {
+        return {};
+    }
+    if (index.siblingAtColumn(KMcpClientInspectorLogModel::LogColumns::DirectionValue).data().value<KMcpClientInspectorLogModel::DirectionType>()
+        != KMcpClientInspectorLogModel::DirectionType::Sent) {
+        return {};
+    }
+    const QJsonObject obj = index.siblingAtColumn(KMcpClientInspectorLogModel::LogColumns::Json).data().toJsonObject();
+    // Notifications (no id) and responses to server requests (no method) can't be replayed
+    if (!obj.contains("id"_L1) || obj.value("method"_L1).toString().isEmpty()) {
+        return {};
+    }
+    return obj;
+}
+
+void KMcpClientInspectorLogTreeWidget::slotCustomContextMenuRequested(const QPoint &pos)
+{
+    const QJsonObject request = replayableRequest(mTreeView->indexAt(pos));
+    if (request.isEmpty()) {
+        return;
+    }
+    const bool initialized = mProtocolManager->isInitialized();
+    QMenu menu(this);
+    auto replayAction = menu.addAction(QIcon::fromTheme(u"media-playlist-repeat"_s), i18nc("@action", "Replay"), this, [this, request]() {
+        Q_EMIT replayRequested(request, true);
+    });
+    replayAction->setEnabled(initialized);
+    auto editAction = menu.addAction(QIcon::fromTheme(u"document-edit"_s), i18nc("@action", "Edit in Raw Request…"), this, [this, request]() {
+        Q_EMIT replayRequested(request, false);
+    });
+    editAction->setEnabled(initialized);
+    menu.exec(mTreeView->viewport()->mapToGlobal(pos));
 }
 
 void KMcpClientInspectorLogTreeWidget::slotCurrentChanged(const QModelIndex &index)

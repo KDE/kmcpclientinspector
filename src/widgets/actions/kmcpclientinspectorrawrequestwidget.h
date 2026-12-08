@@ -21,6 +21,9 @@ public:
 
     void setResult(const QJsonObject &obj);
 
+    // Fill the editor with a previously sent request. "id" is dropped (a new one is assigned when sending).
+    void setRequest(const QJsonObject &request, bool send);
+
 private:
     LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void slotSendRawRequest();
     JsonPlainTextEditWidget *const mJsonPlainTextEditWidget;

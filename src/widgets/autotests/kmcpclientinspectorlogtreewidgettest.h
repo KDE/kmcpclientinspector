@@ -19,4 +19,5 @@ private Q_SLOTS:
     void shouldAddLogMessage();
     void shouldFilterLog();
     void shouldFilterDirection();
+    void shouldReturnReplayableRequest();
 };

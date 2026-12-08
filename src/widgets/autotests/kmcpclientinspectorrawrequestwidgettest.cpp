@@ -105,4 +105,25 @@ void KMcpClientInspectorRawRequestWidgetTest::shouldEnableSendButton()
     QVERIFY(!mSendRawRequestButton->isEnabled());
 }
 
+void KMcpClientInspectorRawRequestWidgetTest::shouldSetRequest()
+{
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager manager(TextAutoGenerateTextMcpProtocolCore::McpServer{});
+    KMcpClientInspectorRawRequestWidget w(&manager);
+
+    auto mJsonPlainTextEditWidget = w.findChild<JsonPlainTextEditWidget *>(u"mJsonPlainTextEditWidget"_s);
+    auto mStatusLabel = w.findChild<QLabel *>(u"mStatusLabel"_s);
+
+    const QJsonObject request = QJsonDocument::fromJson(R"({"jsonrpc": "2.0", "id": 5, "method": "tools/call", "params": {"name": "foo"}})").object();
+    w.setRequest(request, false);
+    const QJsonObject obj = QJsonDocument::fromJson(mJsonPlainTextEditWidget->toPlainText().toUtf8()).object();
+    QVERIFY(!obj.contains(u"id"_s));
+    QCOMPARE(obj.value(u"method"_s).toString(), u"tools/call"_s);
+    QCOMPARE(obj.value(u"params"_s).toObject().value(u"name"_s).toString(), u"foo"_s);
+    QVERIFY(mStatusLabel->text().isEmpty());
+
+    // Client not started: sending reports an error
+    w.setRequest(request, true);
+    QVERIFY(!mStatusLabel->text().isEmpty());
+}
+
 #include "moc_kmcpclientinspectorrawrequestwidgettest.cpp"

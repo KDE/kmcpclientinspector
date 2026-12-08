@@ -37,6 +37,7 @@ KMcpClientInspectorLogWidget::KMcpClientInspectorLogWidget(TextAutoGenerateTextM
 
     connect(mLogTreeWidget, &KMcpClientInspectorLogTreeWidget::jsonSelected, mJsonPlainTextEditWidget, &JsonPlainTextEditWidget::setPlainText);
     connect(mLogTreeWidget, &KMcpClientInspectorLogTreeWidget::clearRequested, mJsonPlainTextEditWidget, &JsonPlainTextEditWidget::clear);
+    connect(mLogTreeWidget, &KMcpClientInspectorLogTreeWidget::replayRequested, this, &KMcpClientInspectorLogWidget::replayRequested);
 }
 
 KMcpClientInspectorLogWidget::~KMcpClientInspectorLogWidget() = default;
