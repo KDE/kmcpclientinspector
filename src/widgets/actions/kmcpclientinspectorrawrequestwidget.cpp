@@ -40,7 +40,7 @@ KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAut
 
     mJsonPlainTextEditWidget->setEnabled(mProtocolManager->isInitialized());
     connect(mProtocolManager, &TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::initialized, this, [this]() {
-        mSendRawRequestButton->setEnabled(true);
+        mSendRawRequestButton->setEnabled(!mJsonPlainTextEditWidget->toPlainText().isEmpty());
         mJsonPlainTextEditWidget->setEnabled(true);
     });
     connect(mProtocolManager, &TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::finished, this, [this]() {
