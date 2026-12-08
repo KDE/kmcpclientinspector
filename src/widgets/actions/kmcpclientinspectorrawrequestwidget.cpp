@@ -6,9 +6,13 @@
 #include "kmcpclientinspectorrawrequestwidget.h"
 #include "misc/jsonplaintexteditwidget.h"
 #include <KLocalizedString>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QLabel>
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolClientProtocolManager>
+#include <textautogeneratetextmcpprotocolcore_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager *protocolManager,
@@ -16,6 +20,8 @@ KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAut
     : KMcpClientInspectorActionTabPageBase(protocolManager, parent)
     , mJsonPlainTextEditWidget(new JsonPlainTextEditWidget(this))
     , mSendRawRequestButton(new QPushButton(i18nc("@action:button", "Send Raw Request"), this))
+    , mStatusLabel(new QLabel(this))
+    , mResultWidget(new JsonPlainTextEditWidget(this))
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
@@ -41,8 +47,55 @@ KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAut
         mSendRawRequestButton->setEnabled(false);
         mJsonPlainTextEditWidget->setEnabled(false);
     });
+    connect(mSendRawRequestButton, &QPushButton::clicked, this, &KMcpClientInspectorRawRequestWidget::slotSendRawRequest);
+
+    mStatusLabel->setObjectName(u"mStatusLabel"_s);
+    mStatusLabel->setWordWrap(true);
+    mStatusLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
+    mainLayout->addWidget(mStatusLabel);
+
+    mResultWidget->setObjectName(u"mResultWidget"_s);
+    mainLayout->addWidget(mResultWidget);
 }
 
 KMcpClientInspectorRawRequestWidget::~KMcpClientInspectorRawRequestWidget() = default;
+
+void KMcpClientInspectorRawRequestWidget::slotSendRawRequest()
+{
+    mResultWidget->clear();
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 53)
+    QJsonParseError parseError;
+    const QJsonDocument doc = QJsonDocument::fromJson(mJsonPlainTextEditWidget->toPlainText().toUtf8(), &parseError);
+    if (parseError.error != QJsonParseError::NoError) {
+        mStatusLabel->setText(i18n("Invalid JSON: %1", parseError.errorString()));
+        return;
+    }
+    if (!doc.isObject()) {
+        mStatusLabel->setText(i18n("Request must be a JSON object."));
+        return;
+    }
+    if (doc.object().value("method"_L1).toString().isEmpty()) {
+        mStatusLabel->setText(i18n("Request must contain a \"method\"."));
+        return;
+    }
+    mRequestId = mProtocolManager->sendRawRequest(doc.object());
+    if (mRequestId < 0) {
+        mStatusLabel->setText(i18n("Request was not sent. Is the client connected?"));
+    } else {
+        mStatusLabel->setText(i18n("Request sent (id %1).", mRequestId));
+    }
+#else
+    mStatusLabel->setText(i18n("Sending raw requests requires KTextAddons 2.3.53 or later."));
+#endif
+}
+
+void KMcpClientInspectorRawRequestWidget::setResult(const QJsonObject &obj)
+{
+    if (obj.value("id"_L1).toInteger(-1) != mRequestId) {
+        return;
+    }
+    mStatusLabel->clear();
+    mResultWidget->setPlainText(QString::fromUtf8(QJsonDocument(obj).toJson(QJsonDocument::Indented)));
+}
 
 #include "moc_kmcpclientinspectorrawrequestwidget.cpp"

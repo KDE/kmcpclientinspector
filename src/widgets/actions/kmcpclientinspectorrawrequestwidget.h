@@ -7,7 +7,9 @@
 
 #include "kmcpclientinspectoractiontabpagebase.h"
 #include "libkmcpclientinspectorwidgets_private_export.h"
+#include <QJsonObject>
 class JsonPlainTextEditWidget;
+class QLabel;
 class QPushButton;
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorRawRequestWidget : public KMcpClientInspectorActionTabPageBase
 {
@@ -17,7 +19,13 @@ public:
                                                  QWidget *parent = nullptr);
     ~KMcpClientInspectorRawRequestWidget() override;
 
+    void setResult(const QJsonObject &obj);
+
 private:
+    LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void slotSendRawRequest();
     JsonPlainTextEditWidget *const mJsonPlainTextEditWidget;
     QPushButton *const mSendRawRequestButton;
+    QLabel *const mStatusLabel;
+    JsonPlainTextEditWidget *const mResultWidget;
+    qint64 mRequestId = -1;
 };

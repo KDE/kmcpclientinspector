@@ -7,6 +7,9 @@
 #include "kmcpclientinspectorrawrequestwidgettest.h"
 #include "actions/kmcpclientinspectorrawrequestwidget.h"
 #include "misc/jsonplaintexteditwidget.h"
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QLabel>
 #include <QPushButton>
 #include <QTest>
 #include <QVBoxLayout>
@@ -36,6 +39,49 @@ void KMcpClientInspectorRawRequestWidgetTest::shouldHaveDefaultValues()
     QVERIFY(mSendRawRequestButton);
     QVERIFY(!mSendRawRequestButton->text().isEmpty());
     QVERIFY(!mSendRawRequestButton->isEnabled());
+
+    auto mStatusLabel = w.findChild<QLabel *>(u"mStatusLabel"_s);
+    QVERIFY(mStatusLabel);
+    QVERIFY(mStatusLabel->text().isEmpty());
+    QVERIFY(mStatusLabel->wordWrap());
+
+    auto mResultWidget = w.findChild<JsonPlainTextEditWidget *>(u"mResultWidget"_s);
+    QVERIFY(mResultWidget);
+    QVERIFY(mResultWidget->toPlainText().isEmpty());
+}
+
+void KMcpClientInspectorRawRequestWidgetTest::shouldShowErrorWhenRequestIsInvalid()
+{
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager manager(TextAutoGenerateTextMcpProtocolCore::McpServer{});
+    KMcpClientInspectorRawRequestWidget w(&manager);
+
+    auto mJsonPlainTextEditWidget = w.findChild<JsonPlainTextEditWidget *>(u"mJsonPlainTextEditWidget"_s);
+    auto mSendRawRequestButton = w.findChild<QPushButton *>(u"mSendRawRequestButton"_s);
+    auto mStatusLabel = w.findChild<QLabel *>(u"mStatusLabel"_s);
+
+    mJsonPlainTextEditWidget->setPlainText(u"{foo"_s);
+    mSendRawRequestButton->click();
+    QVERIFY(!mStatusLabel->text().isEmpty());
+
+    mStatusLabel->clear();
+    mJsonPlainTextEditWidget->setPlainText(u"{\"id\": 1}"_s);
+    mSendRawRequestButton->click();
+    QVERIFY(!mStatusLabel->text().isEmpty());
+
+    // Client not started
+    mStatusLabel->clear();
+    mJsonPlainTextEditWidget->setPlainText(u"{\"method\": \"ping\"}"_s);
+    mSendRawRequestButton->click();
+    QVERIFY(!mStatusLabel->text().isEmpty());
+}
+
+void KMcpClientInspectorRawRequestWidgetTest::shouldIgnoreResultOfOtherRequest()
+{
+    TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager manager(TextAutoGenerateTextMcpProtocolCore::McpServer{});
+    KMcpClientInspectorRawRequestWidget w(&manager);
+    // No request sent
+    w.setResult(QJsonDocument::fromJson(R"({"jsonrpc": "2.0", "id": 1, "result": {}})").object());
+    QVERIFY(w.findChild<JsonPlainTextEditWidget *>(u"mResultWidget"_s)->toPlainText().isEmpty());
 }
 
 void KMcpClientInspectorRawRequestWidgetTest::shouldEnableSendButton()
