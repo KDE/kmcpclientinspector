@@ -22,6 +22,7 @@ KMcpClientInspectorRawRequestWidget::KMcpClientInspectorRawRequestWidget(TextAut
 
     mJsonPlainTextEditWidget->setObjectName(u"mJsonPlainTextEditWidget"_s);
     mainLayout->addWidget(mJsonPlainTextEditWidget);
+    mJsonPlainTextEditWidget->setReadOnly(false);
 
     mSendRawRequestButton->setObjectName(u"mSendRawRequestButton"_s);
     mainLayout->addWidget(mSendRawRequestButton);
