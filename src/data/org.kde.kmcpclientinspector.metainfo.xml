@@ -97,6 +97,7 @@
     <release version="0.4.0" type="snapshot">
       <description>
         <ul>
+          <li>Allow to replay request</li>
           <li>Implement Raw Request</li>
           <li>Export log.</li>
           <li xml:lang="ca">Exportació del registre.</li>
