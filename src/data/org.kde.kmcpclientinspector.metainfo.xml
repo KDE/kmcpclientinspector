@@ -98,6 +98,15 @@
       <description>
         <ul>
           <li>Export log.</li>
+          <li xml:lang="ca">Exportació del registre.</li>
+          <li xml:lang="es">Exportar registro.</li>
+          <li xml:lang="ka">ჟურნალის გატანა.</li>
+          <li xml:lang="nl">Log exporteren.</li>
+          <li xml:lang="pt-BR">Exportar log.</li>
+          <li xml:lang="ru">Добавлен экспорт журнала.</li>
+          <li xml:lang="sl">Izvozi dnevnik.</li>
+          <li xml:lang="tr">Günlükleri dışa aktarın.</li>
+          <li xml:lang="uk">Експортування журналу.</li>
           <li>Show token size for each tool.</li>
           <li xml:lang="ar">عرض حجم الرمز المميز لكل أداة.</li>
           <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
