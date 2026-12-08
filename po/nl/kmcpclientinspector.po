@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:10+0000\n"
-"PO-Revision-Date: 2026-12-02 12:44+0100\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-08 01:04+0000\n"
+"PO-Revision-Date: 2026-12-07 17:43+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.04.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -99,67 +99,74 @@ msgstr "Logger"
 msgid "Message"
 msgstr "Bericht"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:68
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:71
 #, kde-format
 msgid "Initialize"
 msgstr "Initialiseren"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:69
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
 #, kde-format
 msgid "Ping"
 msgstr "Ping"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:70
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
 #, kde-format
 msgid "List Tools"
 msgstr "Hulpmiddelen laten zien"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:71
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
 #, kde-format
 msgid "Call Tool"
 msgstr "Hulpmiddel aanroepen"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
 #, kde-format
 msgid "List Prompts"
 msgstr "Prompts laten zien"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
 #, kde-format
 msgid "Get Prompt"
 msgstr "Prompt ophalen"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
 #, kde-format
 msgid "List Resources"
 msgstr "Hulpbronnen laten zien"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
 #, kde-format
 msgid "Read Resource"
 msgstr "Hulpbron lezen"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
 #, kde-format
 msgid "Resource Templates"
 msgstr "Hulpbronsjablonen"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:80
 #, kde-format
 msgid "Complete"
 msgstr "Voltooid"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:81
 #, kde-format
 msgid "Log"
 msgstr "Log"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:82
 #, kde-format
 msgid "Server Notification"
 msgstr "Servermelding"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:99
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:83
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Request:"
+msgid "Raw Request"
+msgstr "Verzoek:"
+
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:103
 #, kde-format
 msgid "Error in %1"
 msgstr "Fout in %1"
@@ -721,15 +728,15 @@ msgstr "Wissen"
 #, kde-format
 msgctxt "@action:button"
 msgid "Export…"
-msgstr ""
+msgstr "Exporteren…"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:42
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:43
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Richting:"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:90
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:94
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -900,49 +907,49 @@ msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Ontvangen logberichten onder dit niveau verbergen."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:123
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:124
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Debuggen"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:124
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:125
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Informatie"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:125
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:126
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Notitie"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:126
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:127
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Waarschuwing"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:127
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:128
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Fout"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:128
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:129
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Kritiek"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:129
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:130
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Waarschuwing"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:130
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:131
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1370,7 +1377,7 @@ msgctxt "@item:inlistbox message direction"
 msgid "Received"
 msgstr "Ontvangen"
 
-#: widgets/misc/kmcpclientinspectorutils.cpp:37
+#: widgets/misc/kmcpclientinspectorutils.cpp:38
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -1379,7 +1386,7 @@ msgstr ""
 "Kon bestand %1 niet wegschrijven:\n"
 "\"%2\" is de gedetailleerde foutbeschrijving."
 
-#: widgets/misc/kmcpclientinspectorutils.cpp:41
+#: widgets/misc/kmcpclientinspectorutils.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"

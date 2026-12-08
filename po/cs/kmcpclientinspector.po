@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:10+0000\n"
+"POT-Creation-Date: 2026-12-08 01:04+0000\n"
 "PO-Revision-Date: 2026-12-06 23:21+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -99,67 +99,74 @@ msgstr "Záznamník"
 msgid "Message"
 msgstr "Zpráva"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:68
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:71
 #, kde-format
 msgid "Initialize"
 msgstr "Inicializace"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:69
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
 #, kde-format
 msgid "Ping"
 msgstr "Ping"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:70
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
 #, kde-format
 msgid "List Tools"
 msgstr "Seznam nástrojů"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:71
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
 #, kde-format
 msgid "Call Tool"
 msgstr "Nástroj pro volání"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
 #, kde-format
 msgid "List Prompts"
 msgstr "Seznam promptů"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
 #, kde-format
 msgid "Get Prompt"
 msgstr "Načíst prompt"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
 #, kde-format
 msgid "List Resources"
 msgstr "Seznam zdrojů"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
 #, kde-format
 msgid "Read Resource"
 msgstr "Načíst zdroj"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
 #, kde-format
 msgid "Resource Templates"
 msgstr "Šablony zdroje"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:80
 #, kde-format
 msgid "Complete"
 msgstr "Dokončeno"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:81
 #, kde-format
 msgid "Log"
 msgstr "Záznam"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:82
 #, kde-format
 msgid "Server Notification"
 msgstr "Oznámení serveru"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:99
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:83
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Request:"
+msgid "Raw Request"
+msgstr "Požadavek:"
+
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:103
 #, kde-format
 msgid "Error in %1"
 msgstr "Chyba v %1"
@@ -716,15 +723,15 @@ msgstr "Vymazat"
 #, kde-format
 msgctxt "@action:button"
 msgid "Export…"
-msgstr ""
+msgstr "Exportovat…"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:42
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:43
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Směr:"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:90
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:94
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -891,49 +898,49 @@ msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Skrýt přijaté zprávy záznamu pod touto úrovní."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:123
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:124
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Ladění"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:124
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:125
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Informace"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:125
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:126
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Upozornění"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:126
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:127
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Varování"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:127
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:128
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Chyba"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:128
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:129
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Kritické"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:129
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:130
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Upozornění"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:130
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:131
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1367,7 +1374,7 @@ msgctxt "@item:inlistbox message direction"
 msgid "Received"
 msgstr "Přijato"
 
-#: widgets/misc/kmcpclientinspectorutils.cpp:37
+#: widgets/misc/kmcpclientinspectorutils.cpp:38
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -1376,7 +1383,7 @@ msgstr ""
 "Nelze zapsat soubor %1:\n"
 "Podrobný popis chyby: %2."
 
-#: widgets/misc/kmcpclientinspectorutils.cpp:41
+#: widgets/misc/kmcpclientinspectorutils.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"

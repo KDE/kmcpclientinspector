@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 01:10+0000\n"
+"POT-Creation-Date: 2026-12-08 01:04+0000\n"
 "PO-Revision-Date: 2026-11-24 09:20+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -101,67 +101,74 @@ msgstr "Registrador"
 msgid "Message"
 msgstr "Missatge"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:68
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:71
 #, kde-format
 msgid "Initialize"
 msgstr "Restablix"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:69
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
 #, kde-format
 msgid "Ping"
 msgstr "Ping"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:70
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
 #, kde-format
 msgid "List Tools"
 msgstr "Llista d'eines"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:71
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
 #, kde-format
 msgid "Call Tool"
 msgstr "Invocació d'eina"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
 #, kde-format
 msgid "List Prompts"
 msgstr "Llista d'indicacions"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
 #, kde-format
 msgid "Get Prompt"
 msgstr "Obtín una indicació"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
 #, kde-format
 msgid "List Resources"
 msgstr "Llista de recursos"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
 #, kde-format
 msgid "Read Resource"
 msgstr "Lectura de recurs"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
 #, kde-format
 msgid "Resource Templates"
 msgstr "Plantilles de recursos"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:80
 #, kde-format
 msgid "Complete"
 msgstr "Completat"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:81
 #, kde-format
 msgid "Log"
 msgstr "Registre"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:82
 #, kde-format
 msgid "Server Notification"
 msgstr "Notificació del servidor"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:99
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:83
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Request:"
+msgid "Raw Request"
+msgstr "Sol·licitud:"
+
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:103
 #, kde-format
 msgid "Error in %1"
 msgstr "S'ha produït un error en %1"
@@ -722,13 +729,13 @@ msgctxt "@action:button"
 msgid "Export…"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:42
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:43
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Direcció:"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:90
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:94
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -898,49 +905,49 @@ msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Oculta els missatges de registre rebuts per davall d'este nivell."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:123
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:124
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Depuració"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:124
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:125
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Informació"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:125
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:126
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Anotació"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:126
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:127
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Avís"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:127
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:128
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "S'ha produït un error"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:128
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:129
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Crítica"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:129
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:130
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Alerta"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:130
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:131
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1365,7 +1372,7 @@ msgctxt "@item:inlistbox message direction"
 msgid "Received"
 msgstr "Rebut"
 
-#: widgets/misc/kmcpclientinspectorutils.cpp:37
+#: widgets/misc/kmcpclientinspectorutils.cpp:38
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -1374,7 +1381,7 @@ msgstr ""
 "No s'ha pogut escriure el fitxer %1:\n"
 "«%2» és la descripció detallada de l'error."
 
-#: widgets/misc/kmcpclientinspectorutils.cpp:41
+#: widgets/misc/kmcpclientinspectorutils.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
