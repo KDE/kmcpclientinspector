@@ -189,6 +189,7 @@ KMcpClientInspectorCallToolWidget::KMcpClientInspectorCallToolWidget(McpProtocol
     auto resultWidget = new QWidget(this);
     resultWidget->setObjectName(u"resultWidget"_s);
     auto vboxLayout = new QVBoxLayout(resultWidget);
+    vboxLayout->setContentsMargins({});
     vboxLayout->addWidget(mResultTabWidget);
     mProgressBar->setObjectName(u"mProgressBar"_s);
     mProgressBarLabel->setObjectName(u"mProgressBarLabel"_s);
