@@ -202,6 +202,10 @@ KMcpClientInspectorActionTabWidget::KMcpClientInspectorActionTabWidget(TextAutoG
                     mRawRequestWidget->setResult(obj);
                     break;
 #endif
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 57)
+                case TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MethodType::SubscriptionsListen:
+                    break;
+#endif
                 case TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MethodType::Unknown:
                     qCWarning(KMCPCLIENTINSPECTOR_WIDGET_LOG) << "It's a bug. MethodType::Unknown must not used.";
                     break;
