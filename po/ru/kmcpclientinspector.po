@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:04+0000\n"
-"PO-Revision-Date: 2026-12-07 07:43+0200\n"
+"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"PO-Revision-Date: 2026-12-08 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -99,74 +99,72 @@ msgstr "Журнал"
 msgid "Message"
 msgstr "Сообщение"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:71
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
 #, kde-format
 msgid "Initialize"
 msgstr "Инициализация"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:72
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
 #, kde-format
 msgid "Ping"
 msgstr "Проверка связи"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:73
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
 #, kde-format
 msgid "List Tools"
 msgstr "Список инструментов"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:74
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
 #, kde-format
 msgid "Call Tool"
 msgstr "Вызов инструмента"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:75
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
 #, kde-format
 msgid "List Prompts"
 msgstr "Список запросов"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
 #, kde-format
 msgid "Get Prompt"
 msgstr "Получение запроса"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
 #, kde-format
 msgid "List Resources"
 msgstr "Список ресурсов"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
 #, kde-format
 msgid "Read Resource"
 msgstr "Чтение ресурса"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:79
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:80
 #, kde-format
 msgid "Resource Templates"
 msgstr "Шаблоны ресурсов"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:80
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:81
 #, kde-format
 msgid "Complete"
 msgstr "Автодополнение"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:81
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:82
 #, kde-format
 msgid "Log"
 msgstr "Журнал"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:82
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:83
 #, kde-format
 msgid "Server Notification"
 msgstr "Уведомления сервера"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:84
+#, kde-format
 msgid "Raw Request"
-msgstr "Запрос:"
+msgstr "Необработанный запрос"
 
-#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:103
+#: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:109
 #, kde-format
 msgid "Error in %1"
 msgstr "Ошибка в %1"
@@ -733,17 +731,30 @@ msgctxt "@action:button"
 msgid "Export…"
 msgstr "Экспорт…"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:43
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:44
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Направление:"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:94
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:97
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
 msgstr "Файлы JSON (*.json);;Все файлы (*)"
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:135
+#, kde-format
+msgctxt "@action"
+msgid "Replay"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:139
+#, fuzzy, kde-format
+#| msgid "Raw Request"
+msgctxt "@action"
+msgid "Edit in Raw Request…"
+msgstr "Необработанный запрос"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -755,6 +766,44 @@ msgstr "Проверить связь"
 #, kde-format
 msgid "This prompt has no arguments."
 msgstr "У этого запроса нет аргументов."
+
+#: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:22
+#, fuzzy, kde-format
+#| msgid "Raw Request"
+msgctxt "@action:button"
+msgid "Send Raw Request"
+msgstr "Необработанный запрос"
+
+#: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
+#, kde-format
+msgid "Invalid JSON: %1"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
+#, fuzzy, kde-format
+#| msgid "Arguments must be a JSON object."
+msgid "Request must be a JSON object."
+msgstr "Аргументы должны быть объектом JSON."
+
+#: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
+#, kde-format
+msgid "Request must contain a \"method\"."
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
+#, kde-format
+msgid "Request was not sent. Is the client connected?"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
+#, kde-format
+msgid "Request sent (id %1)."
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
+#, kde-format
+msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
+msgstr ""
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format
