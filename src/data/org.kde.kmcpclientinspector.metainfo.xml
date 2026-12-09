@@ -101,6 +101,7 @@
           <li>Implement Raw Request</li>
           <li>Export log.</li>
           <li xml:lang="ca">Exportació del registre.</li>
+          <li xml:lang="cs">Export záznamu.</li>
           <li xml:lang="es">Exportar registro.</li>
           <li xml:lang="ka">ჟურნალის გატანა.</li>
           <li xml:lang="nl">Log exporteren.</li>
@@ -112,7 +113,7 @@
           <li>Show token size for each tool.</li>
           <li xml:lang="ar">عرض حجم الرمز المميز لكل أداة.</li>
           <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
-          <li xml:lang="cs">Zobrazit velikost tokenu pro každý nástroj.</li>
+          <li xml:lang="cs">Zobrazení velikosti tokenu pro každý nástroj.</li>
           <li xml:lang="es">Mostrar el tamaño del token para cada herramienta.</li>
           <li xml:lang="ka">ტოკენის ზომის ჩვენება თითოეული ხელსაწყოსთვის.</li>
           <li xml:lang="nl">Grootte van token voor elk hulpmiddel tonen</li>
