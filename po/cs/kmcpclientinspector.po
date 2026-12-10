@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
-"PO-Revision-Date: 2026-12-06 23:21+0100\n"
+"POT-Creation-Date: 2026-12-10 01:05+0000\n"
+"PO-Revision-Date: 2026-12-09 17:13+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -160,11 +160,9 @@ msgid "Server Notification"
 msgstr "Oznámení serveru"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#, kde-format
 msgid "Raw Request"
-msgstr "Požadavek:"
+msgstr "Surový požadavek"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:109
 #, kde-format
@@ -219,38 +217,38 @@ msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:214
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
 #, kde-format
 msgid "Tools Updated"
 msgstr "Nástroje aktualizovány"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:216
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "Nástroje byly aktualizovány v '%1'."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:329
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:330
 #, kde-format
 msgid "No tool selected"
 msgstr "Není vybrán žádný nástroj"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:384
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:385
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "Volání nástroje bylo zrušeno."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:403
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:404
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
 msgstr "Nástroj nelze spustit. Je server připojen a podporuje nástroje?"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:407
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:408
 #, kde-format
 msgid "Calling tool…"
 msgstr "Spouštění nástroje…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:420
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:421
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
@@ -259,7 +257,7 @@ msgstr ""
 "Server vyžaduje, aby uživatel provedl nějakou interakci ve webovém "
 "prohlížeči před spuštěním tohoto nástroje: %1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:423
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:424
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
@@ -267,88 +265,88 @@ msgstr ""
 msgid "Error %1: %2"
 msgstr "Chyba %1: %2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:430
 #, kde-format
 msgid "Tool returned an error."
 msgstr "Nástroj vrátil chybu."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:432
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "Nástroj byl úspěšně spuštěn."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:460
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "Pouze ke čtení"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:465
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:466
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "Destruktivní"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:467
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:468
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "Doplňující"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:471
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:472
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "Idempotentní"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:476
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:477
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "Otevřený svět"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:478
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:479
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "Uzavřený svět"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:486
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr "Server neodeslal poznámky: používají se výchozí hodnoty."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:510
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:511
 #, kde-format
 msgid "Structured Content"
 msgstr "Strukturovaný obsah"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:515
 #, kde-format
 msgid "No content."
 msgstr "Žádný obsah."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:531
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:532
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "Obrázek (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:534
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:535
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "Zvuk (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:537
 #, kde-format
 msgid "Resource link:"
 msgstr "Zdrojový odkaz:"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "unknown type"
 msgstr "neznámý typ"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "Binární zdroj (%1, %2)"
@@ -741,13 +739,13 @@ msgstr "Soubory JSON (*.json);;Všechny soubory (*)"
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
-msgstr ""
+msgstr "Opakovat"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:139
 #, kde-format
 msgctxt "@action"
 msgid "Edit in Raw Request…"
-msgstr ""
+msgstr "Upravit v surovém požadavku…"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -764,38 +762,39 @@ msgstr "Tento prompt nemá žádné parametry."
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Raw Request"
-msgstr ""
+msgstr "Odeslat surový požadavek"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
 #, kde-format
 msgid "Invalid JSON: %1"
-msgstr ""
+msgstr "Neplatný JSON: %1"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Arguments must be a JSON object."
+#, kde-format
 msgid "Request must be a JSON object."
-msgstr "Argumenty musí mít podobu objektu JSON."
+msgstr "Požadavek musí být objektem JSON."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
 #, kde-format
 msgid "Request must contain a \"method\"."
-msgstr ""
+msgstr "Žádost musí obsahovat \"metodu\"."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
 #, kde-format
 msgid "Request was not sent. Is the client connected?"
-msgstr ""
+msgstr "Požadavek nebyl odeslán. Je klient připojen?"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
 #, kde-format
 msgid "Request sent (id %1)."
-msgstr ""
+msgstr "Požadavek odeslán (ID %1)."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
 #, kde-format
 msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
 msgstr ""
+"K odesílání surových požadavků je zapotřebí KTextAddons verze 2.3.53 nebo "
+"novější."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format

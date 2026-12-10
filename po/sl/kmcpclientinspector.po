@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
-"PO-Revision-Date: 2026-12-08 07:35+0100\n"
+"POT-Creation-Date: 2026-12-10 01:05+0000\n"
+"PO-Revision-Date: 2026-12-09 07:23+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -215,39 +215,39 @@ msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:214
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
 #, kde-format
 msgid "Tools Updated"
 msgstr "Orodja posodobljena"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:216
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "Orodja v »%1« so bila posodobljena."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:329
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:330
 #, kde-format
 msgid "No tool selected"
 msgstr "Ni izbranega orodja"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:384
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:385
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "Orodje klica je bilo preklicano."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:403
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:404
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
 msgstr ""
 "Orodja ni mogoče poklicati. Ali je strežnik povezan in ali podpira orodja?"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:407
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:408
 #, kde-format
 msgid "Calling tool…"
 msgstr "Orodje klicanja…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:420
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:421
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
@@ -256,7 +256,7 @@ msgstr ""
 "Pred klicem tega orodja strežnik zahteva interakcijo v spletnem brskalniku: "
 "%1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:423
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:424
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
@@ -264,88 +264,88 @@ msgstr ""
 msgid "Error %1: %2"
 msgstr "Napaka %1: %2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:430
 #, kde-format
 msgid "Tool returned an error."
 msgstr "Orodje je vrnilo napako."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:432
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "Orodje je bilo uspešno izvedeno."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:460
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "Samo za branje"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:465
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:466
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "Destruktivno"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:467
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:468
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "Aditivno"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:471
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:472
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "Idempotentno"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:476
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:477
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "Odprti svet"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:478
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:479
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "Zaprti svet"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:486
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr "Strežnik ni poslal anotacij: uporabljene so privzete vrednosti."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:510
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:511
 #, kde-format
 msgid "Structured Content"
 msgstr "Strukturirana vsebina"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:515
 #, kde-format
 msgid "No content."
 msgstr "Brez vsebine."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:531
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:532
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "Slika (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:534
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:535
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "Zvok (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:537
 #, kde-format
 msgid "Resource link:"
 msgstr "Povezava do vira:"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "unknown type"
 msgstr "neznana vrsta"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "Binarni vir (%1, %2)"
@@ -744,14 +744,13 @@ msgstr "Datoteke JSON (*.json);;Vse datoteke (*)"
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
-msgstr ""
+msgstr "Ponovni predvajanje"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:139
-#, fuzzy, kde-format
-#| msgid "Raw Request"
+#, kde-format
 msgctxt "@action"
 msgid "Edit in Raw Request…"
-msgstr "Surova zahteva"
+msgstr "Uredi v surovi zahtevi…"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -765,42 +764,41 @@ msgid "This prompt has no arguments."
 msgstr "Ta poziv nima argumentov."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:22
-#, fuzzy, kde-format
-#| msgid "Raw Request"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send Raw Request"
-msgstr "Surova zahteva"
+msgstr "Pošlji surovo zahtevo"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
 #, kde-format
 msgid "Invalid JSON: %1"
-msgstr ""
+msgstr "Neveljavni JSON: %1"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Arguments must be a JSON object."
+#, kde-format
 msgid "Request must be a JSON object."
-msgstr "Argumenti morajo biti objekt JSON."
+msgstr "Zahteva mora biti objekt JSON."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
 #, kde-format
 msgid "Request must contain a \"method\"."
-msgstr ""
+msgstr "Zahteva mora vsebovati \"method\"."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
 #, kde-format
 msgid "Request was not sent. Is the client connected?"
-msgstr ""
+msgstr "Zahteva ni bila poslana. Ali je odjemalec povezan?"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
 #, kde-format
 msgid "Request sent (id %1)."
-msgstr ""
+msgstr "Zahteva poslana (id %1)."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
 #, kde-format
 msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
 msgstr ""
+"Za pošiljanje surovih zahtev je potreben KTextAddons 2.3.53 ali novejši."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format

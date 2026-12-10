@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
+"POT-Creation-Date: 2026-12-10 01:05+0000\n"
 "PO-Revision-Date: 2026-12-08 13:28+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -218,27 +218,27 @@ msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:214
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
 #, kde-format
 msgid "Tools Updated"
 msgstr "Herramientas actualizadas"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:216
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "Se han actualizado las herramientas en «%1»."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:329
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:330
 #, kde-format
 msgid "No tool selected"
 msgstr "Ninguna herramienta seleccionada"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:384
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:385
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "Llamada de herramienta cancelada."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:403
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:404
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
@@ -246,12 +246,12 @@ msgstr ""
 "No se puede llamar a la herramienta. ¿Está conectado el servidor y permite "
 "usar herramientas?"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:407
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:408
 #, kde-format
 msgid "Calling tool…"
 msgstr "Llamando a la herramienta…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:420
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:421
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
@@ -260,7 +260,7 @@ msgstr ""
 "Este servidor necesita una interacción en el navegador web antes de llamar a "
 "esta herramienta: %1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:423
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:424
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
@@ -268,89 +268,89 @@ msgstr ""
 msgid "Error %1: %2"
 msgstr "Error %1: %2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:430
 #, kde-format
 msgid "Tool returned an error."
 msgstr "La herramienta ha devuelto un error."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:432
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "La herramienta se ha ejecutado correctamente."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:460
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "Solo lectura"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:465
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:466
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "Destructiva"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:467
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:468
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "Aditiva"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:471
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:472
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "Idempotente"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:476
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:477
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "Mundo abierto"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:478
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:479
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "Mundo cerrado"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:486
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr ""
 "El servidor no ha enviado anotaciones: se usan los valores predeterminados."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:510
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:511
 #, kde-format
 msgid "Structured Content"
 msgstr "Contenido estructurado"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:515
 #, kde-format
 msgid "No content."
 msgstr "Sin contenido."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:531
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:532
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "Imagen (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:534
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:535
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "Sonido (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:537
 #, kde-format
 msgid "Resource link:"
 msgstr "Enlace de recurso:"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "unknown type"
 msgstr "tipo desconocido"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "Recurso binario (%1, %2)"

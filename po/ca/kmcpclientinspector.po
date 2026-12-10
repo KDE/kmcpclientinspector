@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
-"PO-Revision-Date: 2026-12-08 09:48+0100\n"
+"POT-Creation-Date: 2026-12-10 01:05+0000\n"
+"PO-Revision-Date: 2026-12-09 10:53+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -219,38 +219,38 @@ msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:214
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
 #, kde-format
 msgid "Tools Updated"
 msgstr "Eines actualitzades"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:216
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "Les eines s'han actualitzat a «%1»."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:329
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:330
 #, kde-format
 msgid "No tool selected"
 msgstr "No s'ha seleccionat cap eina"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:384
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:385
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "S'ha cancel·lat la invocació a l'eina."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:403
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:404
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
 msgstr "No es pot invocar l'eina. El servidor està connectat i admet eines?"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:407
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:408
 #, kde-format
 msgid "Calling tool…"
 msgstr "S'està invocant l'eina…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:420
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:421
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
@@ -259,7 +259,7 @@ msgstr ""
 "El servidor requereix una interacció en el navegador web abans d'invocar "
 "aquesta eina: %1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:423
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:424
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
@@ -267,89 +267,89 @@ msgstr ""
 msgid "Error %1: %2"
 msgstr "Error %1: %2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:430
 #, kde-format
 msgid "Tool returned an error."
 msgstr "L'eina ha retornat un error."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:432
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "L'eina s'ha executat correctament."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:460
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "Només de lectura"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:465
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:466
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "Destructiu"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:467
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:468
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "Additiu"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:471
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:472
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "Idempotent"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:476
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:477
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "Món obert"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:478
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:479
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "Món tancat"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:486
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr ""
 "El servidor no ha enviat anotacions: s'utilitzen els valors predeterminats."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:510
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:511
 #, kde-format
 msgid "Structured Content"
 msgstr "Contingut estructurat"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:515
 #, kde-format
 msgid "No content."
 msgstr "Sense contingut."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:531
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:532
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "Imatge (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:534
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:535
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "Àudio (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:537
 #, kde-format
 msgid "Resource link:"
 msgstr "Enllaç del recurs:"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "unknown type"
 msgstr "tipus desconegut"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "Recurs binari (%1, %2)"
@@ -743,14 +743,13 @@ msgstr "Fitxers JSON (*.json) (*);;Tots els fitxers (*)"
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
-msgstr ""
+msgstr "Repetició"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:139
-#, fuzzy, kde-format
-#| msgid "Raw Request"
+#, kde-format
 msgctxt "@action"
 msgid "Edit in Raw Request…"
-msgstr "Sol·licitud en brut"
+msgstr "Edita en la sol·licitud en brut…"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -764,42 +763,42 @@ msgid "This prompt has no arguments."
 msgstr "Aquesta indicació no té arguments."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:22
-#, fuzzy, kde-format
-#| msgid "Raw Request"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send Raw Request"
-msgstr "Sol·licitud en brut"
+msgstr "Envia la sol·licitud en brut"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
 #, kde-format
 msgid "Invalid JSON: %1"
-msgstr ""
+msgstr "JSON no vàlid: %1"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Arguments must be a JSON object."
+#, kde-format
 msgid "Request must be a JSON object."
-msgstr "Els arguments han de ser un objecte JSON."
+msgstr "La sol·licitud cal que sigui un objecte JSON."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
 #, kde-format
 msgid "Request must contain a \"method\"."
-msgstr ""
+msgstr "La sol·licitud cal que contingui un «mètode»."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
 #, kde-format
 msgid "Request was not sent. Is the client connected?"
-msgstr ""
+msgstr "No s'ha enviat la sol·licitud. El client està connectat?"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
 #, kde-format
 msgid "Request sent (id %1)."
-msgstr ""
+msgstr "S'ha enviat la sol·licitud (ID %1)."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
 #, kde-format
 msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
 msgstr ""
+"L'enviament de sol·licituds en brut requereix el KTextAddons 2.3.53 o "
+"posterior."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format

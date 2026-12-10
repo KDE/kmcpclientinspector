@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:09+0000\n"
-"PO-Revision-Date: 2026-12-08 07:46+0200\n"
+"POT-Creation-Date: 2026-12-10 01:05+0000\n"
+"PO-Revision-Date: 2026-12-09 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -217,27 +217,27 @@ msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:214
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
 #, kde-format
 msgid "Tools Updated"
 msgstr "Список инструментов обновлён"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:216
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "Список инструментов на сервере «%1» обновлён."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:329
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:330
 #, kde-format
 msgid "No tool selected"
 msgstr "Инструмент не выбран"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:384
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:385
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "Вызов инструмента отменён."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:403
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:404
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
@@ -245,12 +245,12 @@ msgstr ""
 "Не удалось вызвать инструмент. Подключён ли сервер и поддерживает ли он "
 "инструменты?"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:407
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:408
 #, kde-format
 msgid "Calling tool…"
 msgstr "Вызов инструмента…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:420
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:421
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
@@ -259,7 +259,7 @@ msgstr ""
 "Перед вызовом этого инструмента сервер требует выполнить действие в веб-"
 "браузере: %1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:423
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:424
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
@@ -267,88 +267,88 @@ msgstr ""
 msgid "Error %1: %2"
 msgstr "Ошибка %1: %2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:430
 #, kde-format
 msgid "Tool returned an error."
 msgstr "Инструмент вернул ошибку."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:432
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "Инструмент успешно выполнен."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:460
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "Только чтение"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:465
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:466
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "Разрушающий"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:467
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:468
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "Добавляющий"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:471
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:472
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "Идемпотентный"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:476
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:477
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "Открытый мир"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:478
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:479
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "Закрытый мир"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:486
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr "Сервер не передал аннотации: используются значения по умолчанию."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:510
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:511
 #, kde-format
 msgid "Structured Content"
 msgstr "Структурированное содержимое"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:515
 #, kde-format
 msgid "No content."
 msgstr "Нет содержимого."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:531
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:532
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "Изображение (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:534
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:535
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "Аудио (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:537
 #, kde-format
 msgid "Resource link:"
 msgstr "Ссылка на ресурс:"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "unknown type"
 msgstr "неизвестный тип"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "Двоичный ресурс (%1, %2)"
@@ -747,14 +747,13 @@ msgstr "Файлы JSON (*.json);;Все файлы (*)"
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
-msgstr ""
+msgstr "Повторить"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:139
-#, fuzzy, kde-format
-#| msgid "Raw Request"
+#, kde-format
 msgctxt "@action"
 msgid "Edit in Raw Request…"
-msgstr "Необработанный запрос"
+msgstr "Изменить в необработанном запросе…"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -768,42 +767,42 @@ msgid "This prompt has no arguments."
 msgstr "У этого запроса нет аргументов."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:22
-#, fuzzy, kde-format
-#| msgid "Raw Request"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send Raw Request"
-msgstr "Необработанный запрос"
+msgstr "Отправить необработанный запрос"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
 #, kde-format
 msgid "Invalid JSON: %1"
-msgstr ""
+msgstr "Некорректный JSON: %1"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Arguments must be a JSON object."
+#, kde-format
 msgid "Request must be a JSON object."
-msgstr "Аргументы должны быть объектом JSON."
+msgstr "Запрос должен быть объектом JSON."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
 #, kde-format
 msgid "Request must contain a \"method\"."
-msgstr ""
+msgstr "Запрос должен содержать поле «method»."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
 #, kde-format
 msgid "Request was not sent. Is the client connected?"
-msgstr ""
+msgstr "Запрос не отправлен. Клиент подключён?"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
 #, kde-format
 msgid "Request sent (id %1)."
-msgstr ""
+msgstr "Запрос отправлен (идентификатор %1)."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
 #, kde-format
 msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
 msgstr ""
+"Для отправки необработанных запросов требуется KTextAddons версии 2.3.53 или "
+"новее."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format
