@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:05+0000\n"
-"PO-Revision-Date: 2026-12-03 15:35+0400\n"
+"PO-Revision-Date: 2026-12-10 10:11+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -123,12 +123,12 @@ msgstr "استدعاء أداة"
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:76
 #, kde-format
 msgid "List Prompts"
-msgstr "سرد التوجيهات"
+msgstr "سرد المطالبات"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:77
 #, kde-format
 msgid "Get Prompt"
-msgstr "اجلب التوجيه"
+msgstr "اجلب المطالبة"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:78
 #, kde-format
@@ -161,11 +161,9 @@ msgid "Server Notification"
 msgstr "إشعار الخادم"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#, kde-format
 msgid "Raw Request"
-msgstr "الطلب:"
+msgstr "طلب خام"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:109
 #, kde-format
@@ -428,7 +426,7 @@ msgstr "القيم"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Prompt name"
-msgstr "اسم التوجيه"
+msgstr "اسم المطالبة"
 
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:218
 #, kde-format
@@ -512,13 +510,13 @@ msgstr "دور مجهول"
 #, kde-format
 msgctxt "@action:button"
 msgid "List Prompts"
-msgstr "اسرد التوجيهات"
+msgstr "اسرد المطالبات"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:59
 #, kde-format
 msgctxt "@action:button"
 msgid "Get Prompt"
-msgstr "اجلب التوجيه"
+msgstr "اجلب المطالبة"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:140
 #, kde-format
@@ -529,12 +527,12 @@ msgstr "الرسائل"
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:155
 #, kde-format
 msgid "Prompts Updated"
-msgstr "حُدّثت التوجيهات"
+msgstr "حُدّثت المطالبات"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:156
 #, kde-format
 msgid "Prompts were updated in '%1'."
-msgstr "حُدّثت التوجيهات في '%1'."
+msgstr "حُدّثت المطالبات في '%1'."
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:243
 #, kde-format
@@ -557,23 +555,23 @@ msgstr[5] "المُعاملات %2 مطلوبة."
 msgid ""
 "Prompt cannot be retrieved. Is the server connected and does it support "
 "prompts?"
-msgstr "لا يمكن جلب التوجيه. هل الخادم متصل وهل يدعم التوجيهات؟"
+msgstr "لا يمكن جلب المطالبة. هل الخادم متصل وهل يدعم المطالبات؟"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:301
 #, kde-format
 msgid "Getting prompt…"
-msgstr "تُجلب التوجيه…"
+msgstr "تُجلب المطالبة…"
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:317
 #, kde-format
 msgid "Prompt retrieved: %1 message."
 msgid_plural "Prompt retrieved: %1 messages."
-msgstr[0] "جُلب التوجيه: %1 رسالة."
-msgstr[1] "جُلب التوجيه: رسالة واحدة."
-msgstr[2] "جُلب التوجيه: رسالتان."
-msgstr[3] "جُلب التوجيه: %1 رسائل."
-msgstr[4] "جُلب التوجيه: %1 رسالة."
-msgstr[5] "جُلب التوجيه: %1 رسالة."
+msgstr[0] "جُلب المطالبة: %1 رسالة."
+msgstr[1] "جُلب المطالبة: رسالة واحدة."
+msgstr[2] "جُلب المطالبة: رسالتان."
+msgstr[3] "جُلب المطالبة: %1 رسائل."
+msgstr[4] "جُلب المطالبة: %1 رسالة."
+msgstr[5] "جُلب المطالبة: %1 رسالة."
 
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:336
 #, kde-format
@@ -660,7 +658,7 @@ msgstr "أدوات"
 #, kde-format
 msgctxt "@info server capability"
 msgid "Prompts"
-msgstr "التوجيهات"
+msgstr "المطالبات"
 
 #: widgets/actions/kmcpclientinspectorinitializewidget.cpp:149
 #, kde-format
@@ -731,7 +729,7 @@ msgstr "امحُ"
 #, kde-format
 msgctxt "@action:button"
 msgid "Export…"
-msgstr ""
+msgstr "صدر…"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:44
 #, kde-format
@@ -749,15 +747,13 @@ msgstr "ملفات JSON (*.json);;كل الملفات (*)"
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
-msgstr ""
+msgstr "إعادة"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:139
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#, kde-format
 msgctxt "@action"
 msgid "Edit in Raw Request…"
-msgstr "الطلب:"
+msgstr "تحرير في الطلب الخام…"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -768,46 +764,43 @@ msgstr "بينغ"
 #: widgets/actions/kmcpclientinspectorpromptargumentswidget.cpp:21
 #, kde-format
 msgid "This prompt has no arguments."
-msgstr "لا وسائط لهذه التوجيه."
+msgstr "لا وسائط لهذه المطالبة."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:22
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send Raw Request"
-msgstr "الطلب:"
+msgstr "أرسل الطلب الخام"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
 #, kde-format
 msgid "Invalid JSON: %1"
-msgstr ""
+msgstr "JSON غير صالح: %1"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Arguments must be a JSON object."
+#, kde-format
 msgid "Request must be a JSON object."
-msgstr "يجب أن تكون الوسائط كائن JSON."
+msgstr "يجب أن يكون الطلب كائن JSON."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
 #, kde-format
 msgid "Request must contain a \"method\"."
-msgstr ""
+msgstr "يجب أن يحتوي الطلب على \"method\"."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
 #, kde-format
 msgid "Request was not sent. Is the client connected?"
-msgstr ""
+msgstr "لم يُرسل الطلب. هل العميل موصول؟"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
 #, kde-format
 msgid "Request sent (id %1)."
-msgstr ""
+msgstr "أُرسل الطلب (المعرّف %1)."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
 #, kde-format
 msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
-msgstr ""
+msgstr "يتطلب إرسال الطلبات الخام KTextAddons 2.3.53 أو أحدث."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format
