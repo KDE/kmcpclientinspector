@@ -105,6 +105,9 @@ KMcpClientInspectorTabPage::KMcpClientInspectorTabPage(const TextAutoGenerateTex
 #if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 59)
             mProtocolManager->setTasksSupported(mServerSettings->tasksSupport());
 #endif
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 60)
+            mProtocolManager->setProtocolVersion(mServerSettings->protocolVersion());
+#endif
             mProtocolManager->initializeClient();
         } else {
             mProtocolManager->stopClient();

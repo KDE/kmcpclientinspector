@@ -162,6 +162,11 @@ bool KMcpClientInspectorServerSettingsWidget::tasksSupport() const
     return mCapabilityWidget->tasksSupport();
 }
 
+TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion KMcpClientInspectorServerSettingsWidget::protocolVersion() const
+{
+    return mCapabilityWidget->protocolVersion();
+}
+
 QStringList KMcpClientInspectorServerSettingsWidget::roots() const
 {
     return KMcpClientInspectorRootsUtils::effectiveRoots(mServer.settings(), KMcpClientInspectorGlobalConfig::self()->roots());

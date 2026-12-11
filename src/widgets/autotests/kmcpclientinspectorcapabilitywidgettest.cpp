@@ -6,6 +6,7 @@
 #include "kmcpclientinspectorcapabilitywidgettest.h"
 #include "common/kmcpclientinspectorcapabilitywidget.h"
 #include <QCheckBox>
+#include <QComboBox>
 #include <QGroupBox>
 #include <QSignalSpy>
 #include <QTest>
@@ -65,6 +66,13 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldHaveDefaultValues()
     QVERIFY(mTasksSupported->isChecked());
     QVERIFY(!mTasksSupported->text().isEmpty());
     QVERIFY(!mTasksSupported->toolTip().isEmpty());
+
+    auto mProtocolVersion = w.findChild<QComboBox *>(u"mProtocolVersion"_s);
+    QVERIFY(mProtocolVersion);
+    QCOMPARE(mProtocolVersion->count(), 6);
+    QCOMPARE(mProtocolVersion->currentIndex(), 0);
+    QVERIFY(!mProtocolVersion->toolTip().isEmpty());
+    QCOMPARE(w.protocolVersion(), TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion::Unknown);
 }
 
 void KMcpClientInspectorCapabilityWidgetTest::shouldEnableConfigureRootsButton()
@@ -89,11 +97,13 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldDisableCapabilitiesWhenConne
     for (const auto &name : {u"mElicitationSupported"_s, u"mUrlElicitationSupported"_s, u"mRootsSupported"_s, u"mSamplingSupported"_s, u"mTasksSupported"_s}) {
         QVERIFY(!w.findChild<QCheckBox *>(name)->isEnabled());
     }
+    QVERIFY(!w.findChild<QComboBox *>(u"mProtocolVersion"_s)->isEnabled());
     // Roots can be modified when client is connected
     QVERIFY(w.findChild<QToolButton *>(u"mConfigureRootsButton"_s)->isEnabled());
 
     w.setConnected(false);
     QVERIFY(w.findChild<QCheckBox *>(u"mRootsSupported"_s)->isEnabled());
+    QVERIFY(w.findChild<QComboBox *>(u"mProtocolVersion"_s)->isEnabled());
 }
 
 void KMcpClientInspectorCapabilityWidgetTest::shouldSetCapabilities()
@@ -122,6 +132,21 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldSetCapabilities()
     QVERIFY(w.rootsSupport());
     QVERIFY(w.samplingSupport());
     QVERIFY(w.findChild<QToolButton *>(u"mConfigureRootsButton"_s)->isEnabled());
+}
+
+void KMcpClientInspectorCapabilityWidgetTest::shouldSetProtocolVersion()
+{
+    using ProtocolVersion = TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion;
+    KMcpClientInspectorCapabilityWidget w;
+    auto mProtocolVersion = w.findChild<QComboBox *>(u"mProtocolVersion"_s);
+    w.setProtocolVersion(ProtocolVersion::V2024_11_05);
+    QCOMPARE(w.protocolVersion(), ProtocolVersion::V2024_11_05);
+    QCOMPARE(mProtocolVersion->currentText(), u"2024-11-05"_s);
+    w.setProtocolVersion(ProtocolVersion::V2026_07_28);
+    QCOMPARE(w.protocolVersion(), ProtocolVersion::V2026_07_28);
+    w.setProtocolVersion(ProtocolVersion::Unknown);
+    QCOMPARE(w.protocolVersion(), ProtocolVersion::Unknown);
+    QCOMPARE(mProtocolVersion->currentIndex(), 0);
 }
 
 #include "moc_kmcpclientinspectorcapabilitywidgettest.cpp"

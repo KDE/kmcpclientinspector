@@ -7,7 +7,9 @@
 
 #include "libkmcpclientinspectorwidgets_private_export.h"
 #include <QWidget>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolUtils>
 class QCheckBox;
+class QComboBox;
 class QToolButton;
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorCapabilityWidget : public QWidget
 {
@@ -29,6 +31,12 @@ public:
     void setTasksSupport(bool support);
 
     /*!
+     * Protocol version requested when connecting, McpProtocolUtils::ProtocolVersion::Unknown negotiates the newest one.
+     */
+    [[nodiscard]] TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion protocolVersion() const;
+    void setProtocolVersion(TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion version);
+
+    /*!
      * Capabilities can't be changed when client is connected, but roots can still be modified.
      */
     void setConnected(bool connected);
@@ -43,5 +51,6 @@ private:
     QCheckBox *const mRootsSupported;
     QCheckBox *const mSamplingSupported;
     QCheckBox *const mTasksSupported;
+    QComboBox *const mProtocolVersion;
     QToolButton *const mConfigureRootsButton;
 };

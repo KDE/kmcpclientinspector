@@ -8,6 +8,7 @@
 #include "libkmcpclientinspectorwidgets_private_export.h"
 #include <QWidget>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolPlugin>
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolUtils>
 #include <TextAutoGenerateTextMcpProtocolCore/McpServer>
 namespace TextAutoGenerateTextMcpProtocolCore
 {
@@ -29,6 +30,7 @@ public:
     [[nodiscard]] bool rootsSupport() const;
     [[nodiscard]] bool samplingSupport() const;
     [[nodiscard]] bool tasksSupport() const;
+    [[nodiscard]] TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion protocolVersion() const;
     [[nodiscard]] QStringList roots() const;
 
     [[nodiscard]] TextAutoGenerateTextMcpProtocolCore::McpServer server() const;

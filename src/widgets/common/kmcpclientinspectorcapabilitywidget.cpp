@@ -7,8 +7,10 @@
 #include "kmcpclientinspectorcapabilitywidget.h"
 #include <KLocalizedString>
 #include <QCheckBox>
+#include <QComboBox>
 #include <QGroupBox>
 #include <QHBoxLayout>
+#include <QLabel>
 #include <QToolButton>
 #include <QVBoxLayout>
 #include <textautogeneratetextmcpprotocolcore_version.h>
@@ -20,6 +22,7 @@ KMcpClientInspectorCapabilityWidget::KMcpClientInspectorCapabilityWidget(QWidget
     , mRootsSupported(new QCheckBox(i18nc("@option:check", "Roots"), this))
     , mSamplingSupported(new QCheckBox(i18nc("@option:check", "Sampling"), this))
     , mTasksSupported(new QCheckBox(i18nc("@option:check", "Tasks"), this))
+    , mProtocolVersion(new QComboBox(this))
     , mConfigureRootsButton(new QToolButton(this))
 {
     auto mainLayout = new QVBoxLayout(this);
@@ -32,6 +35,34 @@ KMcpClientInspectorCapabilityWidget::KMcpClientInspectorCapabilityWidget(QWidget
 
     auto vbox = new QVBoxLayout;
     groupBox->setLayout(vbox);
+
+    auto protocolVersionLayout = new QHBoxLayout;
+    protocolVersionLayout->setObjectName(u"protocolVersionLayout"_s);
+    protocolVersionLayout->setContentsMargins({});
+    auto protocolVersionLabel = new QLabel(i18nc("@label:listbox", "Protocol version:"), this);
+    protocolVersionLabel->setObjectName(u"protocolVersionLabel"_s);
+    protocolVersionLayout->addWidget(protocolVersionLabel);
+
+    mProtocolVersion->setObjectName(u"mProtocolVersion"_s);
+    mProtocolVersion->setToolTip(i18nc("@info:tooltip", "Protocol version requested when connecting"));
+    protocolVersionLabel->setBuddy(mProtocolVersion);
+    using ProtocolVersion = TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion;
+    mProtocolVersion->addItem(i18nc("@item:inlistbox protocol version", "Automatic"), QVariant::fromValue(ProtocolVersion::Unknown));
+    for (const auto version : {ProtocolVersion::V2026_07_28,
+                               ProtocolVersion::V2025_11_25,
+                               ProtocolVersion::V2025_06_18,
+                               ProtocolVersion::V2025_03_26,
+                               ProtocolVersion::V2024_11_05}) {
+        mProtocolVersion->addItem(TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::convertProtocolVersionToString(version), QVariant::fromValue(version));
+    }
+    protocolVersionLayout->addWidget(mProtocolVersion);
+    protocolVersionLayout->addStretch(1);
+    vbox->addLayout(protocolVersionLayout);
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION < QT_VERSION_CHECK(2, 3, 60)
+    // Protocol version can't be chosen with this version of library
+    protocolVersionLabel->setVisible(false);
+    mProtocolVersion->setVisible(false);
+#endif
 
     mElicitationSupported->setObjectName(u"mElicitationSupported"_s);
     mElicitationSupported->setChecked(true);
@@ -125,11 +156,23 @@ void KMcpClientInspectorCapabilityWidget::setTasksSupport(bool support)
     mTasksSupported->setChecked(support);
 }
 
+TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion KMcpClientInspectorCapabilityWidget::protocolVersion() const
+{
+    return mProtocolVersion->currentData().value<TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion>();
+}
+
+void KMcpClientInspectorCapabilityWidget::setProtocolVersion(TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::ProtocolVersion version)
+{
+    const int index = mProtocolVersion->findData(QVariant::fromValue(version));
+    mProtocolVersion->setCurrentIndex(index >= 0 ? index : 0);
+}
+
 void KMcpClientInspectorCapabilityWidget::setConnected(bool connected)
 {
     for (auto checkBox : {mElicitationSupported, mUrlElicitationSupported, mSamplingSupported, mTasksSupported, mRootsSupported}) {
         checkBox->setEnabled(!connected);
     }
+    mProtocolVersion->setEnabled(!connected);
 }
 
 void KMcpClientInspectorCapabilityWidget::updateRootsButton()

@@ -19,4 +19,5 @@ private Q_SLOTS:
     void shouldEnableConfigureRootsButton();
     void shouldDisableCapabilitiesWhenConnected();
     void shouldSetCapabilities();
+    void shouldSetProtocolVersion();
 };
