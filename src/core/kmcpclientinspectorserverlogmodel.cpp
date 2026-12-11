@@ -66,6 +66,11 @@ QString KMcpClientInspectorServerLogModel::messageText(const QJsonValue &data)
     return data.toVariant().toString();
 }
 
+const QList<KMcpClientInspectorServerLogModel::ServerLogInfo> &KMcpClientInspectorServerLogModel::serverLogInfos() const
+{
+    return mServerLogInfos;
+}
+
 QVariant KMcpClientInspectorServerLogModel::data(const QModelIndex &index, int role) const
 {
     if (index.row() < 0 || index.row() >= mServerLogInfos.count()) {

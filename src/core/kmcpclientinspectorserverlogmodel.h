@@ -15,6 +15,10 @@ class LIBKMCPCLIENTINSPECTORCORE_EXPORT KMcpClientInspectorServerLogModel : publ
 {
     Q_OBJECT
 public:
+    struct ServerLogInfo {
+        QDateTime dateTime;
+        TextAutoGenerateTextMcpProtocolCore::McpProtocolLoggingMessageNotificationParams params;
+    };
     enum ServerLogColumns {
         DateTime,
         Level,
@@ -40,11 +44,9 @@ public:
     [[nodiscard]] QVariant data(const QModelIndex &index, int role) const override;
     [[nodiscard]] QVariant headerData(int section, Qt::Orientation orientation, int role) const override;
 
+    const QList<ServerLogInfo> &serverLogInfos() const;
+
 private:
-    struct ServerLogInfo {
-        QDateTime dateTime;
-        TextAutoGenerateTextMcpProtocolCore::McpProtocolLoggingMessageNotificationParams params;
-    };
     [[nodiscard]] static QString messageText(const QJsonValue &data);
     QList<ServerLogInfo> mServerLogInfos;
 };
