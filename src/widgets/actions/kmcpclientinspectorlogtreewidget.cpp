@@ -42,6 +42,7 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
     hboxLayout->setContentsMargins({});
 
     auto label = new QLabel(i18nc("@label:listbox", "Direction:"), this);
+    label->setObjectName(u"label"_s);
 
     hboxLayout->addWidget(label);
     label->setBuddy(mDirectionComboBox);
@@ -71,6 +72,9 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
     mTreeView->setColumnHidden(KMcpClientInspectorLogModel::LogColumns::DirectionValue, true);
     mTreeView->setContextMenuPolicy(Qt::CustomContextMenu);
     connect(mTreeView, &QTreeView::customContextMenuRequested, this, &KMcpClientInspectorLogTreeWidget::slotCustomContextMenuRequested);
+    connect(mLogModel, &KMcpClientInspectorLogModel::rowsInserted, this, &KMcpClientInspectorLogTreeWidget::slotUpdateLogStateButton);
+    connect(mLogModel, &KMcpClientInspectorLogModel::rowsRemoved, this, &KMcpClientInspectorLogTreeWidget::slotUpdateLogStateButton);
+    connect(mLogModel, &KMcpClientInspectorLogModel::modelReset, this, &KMcpClientInspectorLogTreeWidget::slotUpdateLogStateButton);
     connect(mTreeView->selectionModel(), &QItemSelectionModel::currentChanged, this, &KMcpClientInspectorLogTreeWidget::slotCurrentChanged);
     connect(mProtocolManager,
             &TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::messageLogged,
@@ -92,11 +96,15 @@ KMcpClientInspectorLogTreeWidget::KMcpClientInspectorLogTreeWidget(TextAutoGener
 
 KMcpClientInspectorLogTreeWidget::~KMcpClientInspectorLogTreeWidget() = default;
 
+void KMcpClientInspectorLogTreeWidget::slotUpdateLogStateButton()
+{
+    mLogSearchWidget->updateLogStateButton(mLogModel->rowCount() > 0);
+}
+
 void KMcpClientInspectorLogTreeWidget::slotExportRequested()
 {
     const QString filter = i18n("JSON Files (*.json);;All Files (*)");
-    const QString fileName =
-        KMcpClientInspectorUtils::saveTextAs(QString::fromUtf8(KMcpClientInspectorLogExporter::toJson(mLogModel->logInfos())), filter, this);
+    const QString fileName = KMcpClientInspectorUtils::saveTextAs(KMcpClientInspectorLogExporter::toJson(mLogModel->logInfos()), filter, this);
     if (!fileName.isEmpty()) {
         mOpenSavedFileFolderWidget->setUrls({QUrl::fromLocalFile(fileName)}, TextAddonsWidgets::OpenSavedFileFolderWidget::FileType::File);
     }

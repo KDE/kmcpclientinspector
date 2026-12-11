@@ -28,9 +28,11 @@ KMcpClientInspectorLogSearchWidget::KMcpClientInspectorLogSearchWidget(QWidget *
 
     mClearButton->setObjectName(u"mClearButton"_s);
     mainLayout->addWidget(mClearButton);
+    mClearButton->setEnabled(false);
 
     mExportButton->setObjectName(u"mExportButton"_s);
     mainLayout->addWidget(mExportButton);
+    mExportButton->setEnabled(false);
 
     connect(mSearchLineEdit, &QLineEdit::textChanged, this, &KMcpClientInspectorLogSearchWidget::searchTextChanged);
     connect(mClearButton, &QPushButton::clicked, this, &KMcpClientInspectorLogSearchWidget::clearRequested);
@@ -38,5 +40,11 @@ KMcpClientInspectorLogSearchWidget::KMcpClientInspectorLogSearchWidget(QWidget *
 }
 
 KMcpClientInspectorLogSearchWidget::~KMcpClientInspectorLogSearchWidget() = default;
+
+void KMcpClientInspectorLogSearchWidget::updateLogStateButton(bool enabled)
+{
+    mClearButton->setEnabled(enabled);
+    mExportButton->setEnabled(enabled);
+}
 
 #include "moc_kmcpclientinspectorlogsearchwidget.cpp"

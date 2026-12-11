@@ -115,9 +115,17 @@ KMcpClientInspectorServerNotificationWidget::KMcpClientInspectorServerNotificati
             &KMcpClientInspectorServerNotificationWidget::slotLoggingMessageReceived);
 
     connect(mLogSearchWidget, &KMcpClientInspectorLogSearchWidget::clearRequested, mJsonPlainTextEditWidget, &JsonPlainTextEditWidget::clear);
+    connect(mServerLogModel, &KMcpClientInspectorServerLogModel::rowsInserted, this, &KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton);
+    connect(mServerLogModel, &KMcpClientInspectorServerLogModel::rowsRemoved, this, &KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton);
+    connect(mServerLogModel, &KMcpClientInspectorServerLogModel::modelReset, this, &KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton);
 }
 
 KMcpClientInspectorServerNotificationWidget::~KMcpClientInspectorServerNotificationWidget() = default;
+
+void KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton()
+{
+    mLogSearchWidget->updateLogStateButton(mServerLogModel->rowCount() > 0);
+}
 
 void KMcpClientInspectorServerNotificationWidget::fillLevelComboBox(QComboBox *comboBox)
 {

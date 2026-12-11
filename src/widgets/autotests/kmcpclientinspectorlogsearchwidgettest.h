@@ -19,4 +19,5 @@ private Q_SLOTS:
     void shouldEmitSearchTextChanged();
     void shouldEmitSearchClearRequested();
     void shouldEmitSearchExportRequested();
+    void shouldUpdateLogStateButton();
 };

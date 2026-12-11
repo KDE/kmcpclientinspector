@@ -17,6 +17,8 @@ public:
     explicit KMcpClientInspectorLogSearchWidget(QWidget *parent = nullptr);
     ~KMcpClientInspectorLogSearchWidget() override;
 
+    void updateLogStateButton(bool enabled);
+
 Q_SIGNALS:
     void searchTextChanged(const QString &str);
     void clearRequested();

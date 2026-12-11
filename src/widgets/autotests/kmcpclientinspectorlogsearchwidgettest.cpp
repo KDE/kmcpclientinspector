@@ -36,10 +36,12 @@ void KMcpClientInspectorLogSearchWidgetTest::shouldHaveDefaultValues()
     auto mClearButton = w.findChild<QPushButton *>(u"mClearButton"_s);
     QVERIFY(mClearButton);
     QVERIFY(!mClearButton->text().isEmpty());
+    QVERIFY(!mClearButton->isEnabled());
 
     auto mExportButton = w.findChild<QPushButton *>(u"mExportButton"_s);
     QVERIFY(mExportButton);
     QVERIFY(!mExportButton->text().isEmpty());
+    QVERIFY(!mExportButton->isEnabled());
 }
 
 void KMcpClientInspectorLogSearchWidgetTest::shouldEmitSearchTextChanged()
@@ -60,6 +62,7 @@ void KMcpClientInspectorLogSearchWidgetTest::shouldEmitSearchClearRequested()
 {
     KMcpClientInspectorLogSearchWidget w;
     const QSignalSpy clearRequestedSpy(&w, &KMcpClientInspectorLogSearchWidget::clearRequested);
+    w.updateLogStateButton(true);
     auto mClearButton = w.findChild<QPushButton *>(u"mClearButton"_s);
     QTest::mouseClick(mClearButton, Qt::LeftButton);
     QCOMPARE(clearRequestedSpy.count(), 1);
@@ -69,9 +72,25 @@ void KMcpClientInspectorLogSearchWidgetTest::shouldEmitSearchExportRequested()
 {
     KMcpClientInspectorLogSearchWidget w;
     const QSignalSpy exportRequestedSpy(&w, &KMcpClientInspectorLogSearchWidget::exportResquested);
+    w.updateLogStateButton(true);
     auto mExportButton = w.findChild<QPushButton *>(u"mExportButton"_s);
     QTest::mouseClick(mExportButton, Qt::LeftButton);
     QCOMPARE(exportRequestedSpy.count(), 1);
+}
+
+void KMcpClientInspectorLogSearchWidgetTest::shouldUpdateLogStateButton()
+{
+    KMcpClientInspectorLogSearchWidget w;
+    auto mClearButton = w.findChild<QPushButton *>(u"mClearButton"_s);
+    auto mExportButton = w.findChild<QPushButton *>(u"mExportButton"_s);
+
+    w.updateLogStateButton(true);
+    QVERIFY(mClearButton->isEnabled());
+    QVERIFY(mExportButton->isEnabled());
+
+    w.updateLogStateButton(false);
+    QVERIFY(!mClearButton->isEnabled());
+    QVERIFY(!mExportButton->isEnabled());
 }
 
 #include "moc_kmcpclientinspectorlogsearchwidgettest.cpp"
