@@ -98,24 +98,29 @@
       <description>
         <ul>
           <li>Allow to replay request</li>
+          <li xml:lang="ar">السماح بإعادة تشغيل الطلب</li>
           <li xml:lang="ca">Permet repetir la sol·licitud</li>
           <li xml:lang="cs">Povolení opakování požadavku</li>
           <li xml:lang="ka">მოთხოვნის გამეორების დაშვება</li>
+          <li xml:lang="nl">Toestaan verzoek opnieuw af te spelen</li>
           <li xml:lang="pt-BR">Permitir repetir a solicitação</li>
           <li xml:lang="ru">Добавлен повтор запроса.</li>
           <li xml:lang="sl">Omogoči ponovno predvajanje zahteve</li>
           <li xml:lang="tr">İsteği yeniden oynatma desteği eklendi.</li>
           <li xml:lang="uk">Уможливлено запит щодо повторного відтворення</li>
           <li>Implement Raw Request</li>
+          <li xml:lang="ar">تنفيذ طلب خام</li>
           <li xml:lang="ca">Implementa les sol·licituds en brut</li>
           <li xml:lang="cs">Implementace surových požadavků</li>
           <li xml:lang="ka">განხორციელდა დაუმუშავებელი მოთხოვნა</li>
+          <li xml:lang="nl">Ruw verzoek implementeren</li>
           <li xml:lang="pt-BR">Solicitação bruta implementada</li>
           <li xml:lang="ru">Добавлен необработанный запрос.</li>
           <li xml:lang="sl">Implementiraj surovo zahtevo</li>
           <li xml:lang="tr">Ham istek gönderme desteği gerçeklendi.</li>
           <li xml:lang="uk">Реалізовано необроблені запити</li>
           <li>Export log.</li>
+          <li xml:lang="ar">تصدير السجل.</li>
           <li xml:lang="ca">Exportació del registre.</li>
           <li xml:lang="cs">Export záznamu.</li>
           <li xml:lang="es">Exportar registro.</li>
