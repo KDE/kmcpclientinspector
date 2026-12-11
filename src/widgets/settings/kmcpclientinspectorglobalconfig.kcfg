@@ -26,6 +26,9 @@
     <entry name="SamplingSupport" type="Bool">
       <default>true</default>
     </entry>
+    <entry name="TasksSupport" type="Bool">
+      <default>true</default>
+    </entry>
     <entry name="Roots" type="StringList">
       <default></default>
     </entry>

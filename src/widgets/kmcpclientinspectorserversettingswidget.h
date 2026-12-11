@@ -28,6 +28,7 @@ public:
     [[nodiscard]] bool urlElicitationSupport() const;
     [[nodiscard]] bool rootsSupport() const;
     [[nodiscard]] bool samplingSupport() const;
+    [[nodiscard]] bool tasksSupport() const;
     [[nodiscard]] QStringList roots() const;
 
     [[nodiscard]] TextAutoGenerateTextMcpProtocolCore::McpServer server() const;

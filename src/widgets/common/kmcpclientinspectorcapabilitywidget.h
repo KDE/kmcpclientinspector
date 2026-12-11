@@ -20,11 +20,13 @@ public:
     [[nodiscard]] bool urlElicitationSupport() const;
     [[nodiscard]] bool rootsSupport() const;
     [[nodiscard]] bool samplingSupport() const;
+    [[nodiscard]] bool tasksSupport() const;
 
     void setElicitationSupport(bool support);
     void setUrlElicitationSupport(bool support);
     void setRootsSupport(bool support);
     void setSamplingSupport(bool support);
+    void setTasksSupport(bool support);
 
     /*!
      * Capabilities can't be changed when client is connected, but roots can still be modified.
@@ -40,5 +42,6 @@ private:
     QCheckBox *const mUrlElicitationSupported;
     QCheckBox *const mRootsSupported;
     QCheckBox *const mSamplingSupported;
+    QCheckBox *const mTasksSupported;
     QToolButton *const mConfigureRootsButton;
 };

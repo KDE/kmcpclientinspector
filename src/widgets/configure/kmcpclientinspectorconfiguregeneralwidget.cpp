@@ -67,6 +67,7 @@ void KMcpClientInspectorConfigureGeneralWidget::save()
     KMcpClientInspectorGlobalConfig::self()->setUrlElicitationSupport(mCapabilityWidget->urlElicitationSupport());
     KMcpClientInspectorGlobalConfig::self()->setRootsSupport(mCapabilityWidget->rootsSupport());
     KMcpClientInspectorGlobalConfig::self()->setSamplingSupport(mCapabilityWidget->samplingSupport());
+    KMcpClientInspectorGlobalConfig::self()->setTasksSupport(mCapabilityWidget->tasksSupport());
     KMcpClientInspectorGlobalConfig::self()->setRoots(mRoots);
     KMcpClientInspectorGlobalConfig::self()->setRequestTimeoutInSeconds(mRequestTimeout->value());
     KMcpClientInspectorGlobalConfig::self()->save();
@@ -84,6 +85,7 @@ void KMcpClientInspectorConfigureGeneralWidget::load()
     mCapabilityWidget->setUrlElicitationSupport(KMcpClientInspectorGlobalConfig::self()->urlElicitationSupport());
     mCapabilityWidget->setRootsSupport(KMcpClientInspectorGlobalConfig::self()->rootsSupport());
     mCapabilityWidget->setSamplingSupport(KMcpClientInspectorGlobalConfig::self()->samplingSupport());
+    mCapabilityWidget->setTasksSupport(KMcpClientInspectorGlobalConfig::self()->tasksSupport());
     mRequestTimeout->setValue(KMcpClientInspectorGlobalConfig::self()->requestTimeoutInSeconds());
 }
 

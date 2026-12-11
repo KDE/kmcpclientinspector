@@ -11,6 +11,7 @@
 #include <QHBoxLayout>
 #include <QToolButton>
 #include <QVBoxLayout>
+#include <textautogeneratetextmcpprotocolcore_version.h>
 using namespace Qt::Literals::StringLiterals;
 KMcpClientInspectorCapabilityWidget::KMcpClientInspectorCapabilityWidget(QWidget *parent)
     : QWidget{parent}
@@ -18,6 +19,7 @@ KMcpClientInspectorCapabilityWidget::KMcpClientInspectorCapabilityWidget(QWidget
     , mUrlElicitationSupported(new QCheckBox(i18nc("@option:check", "URL elicitation"), this))
     , mRootsSupported(new QCheckBox(i18nc("@option:check", "Roots"), this))
     , mSamplingSupported(new QCheckBox(i18nc("@option:check", "Sampling"), this))
+    , mTasksSupported(new QCheckBox(i18nc("@option:check", "Tasks"), this))
     , mConfigureRootsButton(new QToolButton(this))
 {
     auto mainLayout = new QVBoxLayout(this);
@@ -42,6 +44,15 @@ KMcpClientInspectorCapabilityWidget::KMcpClientInspectorCapabilityWidget(QWidget
     mSamplingSupported->setObjectName(u"mSamplingSupported"_s);
     mSamplingSupported->setChecked(true);
     vbox->addWidget(mSamplingSupported);
+
+    mTasksSupported->setObjectName(u"mTasksSupported"_s);
+    mTasksSupported->setChecked(true);
+    mTasksSupported->setToolTip(i18nc("@info:tooltip", "Server can continue long requests as tasks (protocol 2026-07-28)"));
+    vbox->addWidget(mTasksSupported);
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION < QT_VERSION_CHECK(2, 3, 59)
+    // Tasks extension is not supported by this version of library
+    mTasksSupported->setVisible(false);
+#endif
 
     mRootsSupported->setObjectName(u"mRootsSupported"_s);
     mRootsSupported->setChecked(true);
@@ -84,6 +95,11 @@ bool KMcpClientInspectorCapabilityWidget::samplingSupport() const
     return mSamplingSupported->isChecked();
 }
 
+bool KMcpClientInspectorCapabilityWidget::tasksSupport() const
+{
+    return mTasksSupported->isChecked();
+}
+
 void KMcpClientInspectorCapabilityWidget::setElicitationSupport(bool support)
 {
     mElicitationSupported->setChecked(support);
@@ -104,9 +120,14 @@ void KMcpClientInspectorCapabilityWidget::setSamplingSupport(bool support)
     mSamplingSupported->setChecked(support);
 }
 
+void KMcpClientInspectorCapabilityWidget::setTasksSupport(bool support)
+{
+    mTasksSupported->setChecked(support);
+}
+
 void KMcpClientInspectorCapabilityWidget::setConnected(bool connected)
 {
-    for (auto checkBox : {mElicitationSupported, mUrlElicitationSupported, mSamplingSupported, mRootsSupported}) {
+    for (auto checkBox : {mElicitationSupported, mUrlElicitationSupported, mSamplingSupported, mTasksSupported, mRootsSupported}) {
         checkBox->setEnabled(!connected);
     }
 }

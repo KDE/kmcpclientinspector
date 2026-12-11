@@ -25,6 +25,7 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldHaveDefaultValues()
     QVERIFY(w.urlElicitationSupport());
     QVERIFY(w.rootsSupport());
     QVERIFY(w.samplingSupport());
+    QVERIFY(w.tasksSupport());
 
     auto mainLayout = w.findChild<QVBoxLayout *>(u"mainLayout"_s);
     QVERIFY(mainLayout);
@@ -58,6 +59,12 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldHaveDefaultValues()
     QVERIFY(mSamplingSupported);
     QVERIFY(mSamplingSupported->isChecked());
     QVERIFY(!mSamplingSupported->text().isEmpty());
+
+    auto mTasksSupported = w.findChild<QCheckBox *>(u"mTasksSupported"_s);
+    QVERIFY(mTasksSupported);
+    QVERIFY(mTasksSupported->isChecked());
+    QVERIFY(!mTasksSupported->text().isEmpty());
+    QVERIFY(!mTasksSupported->toolTip().isEmpty());
 }
 
 void KMcpClientInspectorCapabilityWidgetTest::shouldEnableConfigureRootsButton()
@@ -79,7 +86,7 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldDisableCapabilitiesWhenConne
 {
     KMcpClientInspectorCapabilityWidget w;
     w.setConnected(true);
-    for (const auto &name : {u"mElicitationSupported"_s, u"mUrlElicitationSupported"_s, u"mRootsSupported"_s, u"mSamplingSupported"_s}) {
+    for (const auto &name : {u"mElicitationSupported"_s, u"mUrlElicitationSupported"_s, u"mRootsSupported"_s, u"mSamplingSupported"_s, u"mTasksSupported"_s}) {
         QVERIFY(!w.findChild<QCheckBox *>(name)->isEnabled());
     }
     // Roots can be modified when client is connected
@@ -96,6 +103,8 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldSetCapabilities()
     w.setUrlElicitationSupport(false);
     w.setRootsSupport(false);
     w.setSamplingSupport(false);
+    w.setTasksSupport(false);
+    QVERIFY(!w.tasksSupport());
     QVERIFY(!w.elicitationSupport());
     QVERIFY(!w.urlElicitationSupport());
     QVERIFY(!w.rootsSupport());
@@ -106,6 +115,8 @@ void KMcpClientInspectorCapabilityWidgetTest::shouldSetCapabilities()
     w.setUrlElicitationSupport(true);
     w.setRootsSupport(true);
     w.setSamplingSupport(true);
+    w.setTasksSupport(true);
+    QVERIFY(w.tasksSupport());
     QVERIFY(w.elicitationSupport());
     QVERIFY(w.urlElicitationSupport());
     QVERIFY(w.rootsSupport());

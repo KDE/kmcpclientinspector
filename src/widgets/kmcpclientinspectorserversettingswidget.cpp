@@ -68,6 +68,7 @@ KMcpClientInspectorServerSettingsWidget::KMcpClientInspectorServerSettingsWidget
     mCapabilityWidget->setUrlElicitationSupport(KMcpClientInspectorGlobalConfig::self()->urlElicitationSupport());
     mCapabilityWidget->setRootsSupport(KMcpClientInspectorGlobalConfig::self()->rootsSupport());
     mCapabilityWidget->setSamplingSupport(KMcpClientInspectorGlobalConfig::self()->samplingSupport());
+    mCapabilityWidget->setTasksSupport(KMcpClientInspectorGlobalConfig::self()->tasksSupport());
     slotUpdateButtons(mServer.isValid());
 }
 
@@ -154,6 +155,11 @@ bool KMcpClientInspectorServerSettingsWidget::rootsSupport() const
 bool KMcpClientInspectorServerSettingsWidget::samplingSupport() const
 {
     return mCapabilityWidget->samplingSupport();
+}
+
+bool KMcpClientInspectorServerSettingsWidget::tasksSupport() const
+{
+    return mCapabilityWidget->tasksSupport();
 }
 
 QStringList KMcpClientInspectorServerSettingsWidget::roots() const

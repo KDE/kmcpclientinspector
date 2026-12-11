@@ -35,6 +35,10 @@
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolListToolsResult>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolProgressNotificationParams>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolURLElicitationRequiredError>
+#include <textautogeneratetextmcpprotocolcore_version.h>
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 59)
+#include <TextAutoGenerateTextMcpProtocolCore/McpProtocolDetailedTask>
+#endif
 using namespace Qt::Literals::StringLiterals;
 using namespace TextAutoGenerateTextMcpProtocolCore;
 
@@ -249,6 +253,27 @@ KMcpClientInspectorCallToolWidget::KMcpClientInspectorCallToolWidget(McpProtocol
                     }
                 }
             });
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 59)
+    // Server continues tool call as a task: client polls it, final result is shown with setResult()
+    connect(mProtocolManager,
+            &TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::taskStatusChanged,
+            this,
+            [this](qint64 requestId, const TextAutoGenerateTextMcpProtocolCore::McpProtocolDetailedTask &task) {
+                if (mPendingRequestId != requestId || task.isTerminal()) {
+                    return;
+                }
+                const QString status = task.status() == TextAutoGenerateTextMcpProtocolCore::McpProtocolUtils::TaskStatus::InputRequired
+                    ? i18n("Task %1 is waiting for input…", task.taskId())
+                    : i18n("Task %1 is running…", task.taskId());
+                showMessage(status, false);
+                mProgressBar->setVisible(true);
+                mProgressBar->setRange(0, 0); // Task has no progress
+                if (const auto statusMessage = task.statusMessage(); statusMessage.has_value() && !statusMessage->isEmpty()) {
+                    mProgressBarLabel->setVisible(true);
+                    mProgressBarLabel->setText(*statusMessage);
+                }
+            });
+#endif
 
     clearTools();
 }

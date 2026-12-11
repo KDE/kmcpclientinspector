@@ -31,6 +31,7 @@
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolInitializeRequest>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolRoot>
 #include <TextAutoGenerateTextMcpProtocolCore/McpServer>
+#include <textautogeneratetextmcpprotocolcore_version.h>
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
@@ -101,6 +102,9 @@ KMcpClientInspectorTabPage::KMcpClientInspectorTabPage(const TextAutoGenerateTex
             mProtocolManager->setRootsSupported(mServerSettings->rootsSupport());
             mProtocolManager->setRoots(convertToRoots(mServerSettings->roots()));
             mProtocolManager->setSamplingSupported(mServerSettings->samplingSupport());
+#if TEXTAUTOGENERATETEXTMCPPROTOCOLCORE_VERSION >= QT_VERSION_CHECK(2, 3, 59)
+            mProtocolManager->setTasksSupported(mServerSettings->tasksSupport());
+#endif
             mProtocolManager->initializeClient();
         } else {
             mProtocolManager->stopClient();
