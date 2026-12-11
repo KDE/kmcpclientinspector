@@ -44,7 +44,7 @@ public:
     [[nodiscard]] QVariant data(const QModelIndex &index, int role) const override;
     [[nodiscard]] QVariant headerData(int section, Qt::Orientation orientation, int role) const override;
 
-    const QList<ServerLogInfo> &serverLogInfos() const;
+    [[nodiscard]] const QList<ServerLogInfo> &serverLogInfos() const;
 
 private:
     [[nodiscard]] static QString messageText(const QJsonValue &data);
