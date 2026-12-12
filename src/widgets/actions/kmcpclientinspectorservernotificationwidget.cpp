@@ -114,6 +114,7 @@ KMcpClientInspectorServerNotificationWidget::KMcpClientInspectorServerNotificati
             this,
             &KMcpClientInspectorServerNotificationWidget::slotLoggingMessageReceived);
 
+    connect(mLogSearchWidget, &KMcpClientInspectorLogSearchWidget::exportResquested, this, &KMcpClientInspectorServerNotificationWidget::slotExportRequested);
     connect(mLogSearchWidget, &KMcpClientInspectorLogSearchWidget::clearRequested, mJsonPlainTextEditWidget, &JsonPlainTextEditWidget::clear);
     connect(mServerLogModel, &KMcpClientInspectorServerLogModel::rowsInserted, this, &KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton);
     connect(mServerLogModel, &KMcpClientInspectorServerLogModel::rowsRemoved, this, &KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton);
@@ -121,6 +122,11 @@ KMcpClientInspectorServerNotificationWidget::KMcpClientInspectorServerNotificati
 }
 
 KMcpClientInspectorServerNotificationWidget::~KMcpClientInspectorServerNotificationWidget() = default;
+
+void KMcpClientInspectorServerNotificationWidget::slotExportRequested()
+{
+    // TODO
+}
 
 void KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton()
 {

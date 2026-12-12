@@ -39,6 +39,7 @@ private:
     LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void slotServerLevelActivated();
     LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT static void fillLevelComboBox(QComboBox *comboBox);
     LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void slotUpdateLogStateButton();
+    LIBKMCPCLIENTINSPECTORWIDGETS_NO_EXPORT void slotExportRequested();
     QComboBox *const mServerLevelComboBox;
     QComboBox *const mLevelComboBox;
     KMcpClientInspectorLogSearchWidget *const mLogSearchWidget;
