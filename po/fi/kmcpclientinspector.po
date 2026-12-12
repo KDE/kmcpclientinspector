@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:05+0000\n"
+"POT-Creation-Date: 2026-12-12 01:06+0000\n"
 "PO-Revision-Date: 2026-11-27 17:24+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -69,7 +69,7 @@ msgid "Method Name"
 msgstr "Metodin nimi"
 
 #: core/kmcpclientinspectorlogmodel.cpp:106
-#: core/kmcpclientinspectorserverlogmodel.cpp:121
+#: core/kmcpclientinspectorserverlogmodel.cpp:126
 #, kde-format
 msgid "Time"
 msgstr "Aika"
@@ -84,17 +84,17 @@ msgstr "Kesto"
 msgid "Direction"
 msgstr "Suunta"
 
-#: core/kmcpclientinspectorserverlogmodel.cpp:123
+#: core/kmcpclientinspectorserverlogmodel.cpp:128
 #, kde-format
 msgid "Level"
 msgstr "Taso"
 
-#: core/kmcpclientinspectorserverlogmodel.cpp:125
+#: core/kmcpclientinspectorserverlogmodel.cpp:130
 #, kde-format
 msgid "Logger"
 msgstr "Loki"
 
-#: core/kmcpclientinspectorserverlogmodel.cpp:127
+#: core/kmcpclientinspectorserverlogmodel.cpp:132
 #, kde-format
 msgid "Message"
 msgstr "Viesti"
@@ -172,31 +172,31 @@ msgstr "Pyyntö"
 msgid "Error in %1"
 msgstr "Virhe: %1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:76
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:80
 #, kde-format
 msgid "%1: not set (default: %2)"
 msgstr "%1: ei asetettu (oletus: %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:89
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:93
 #: widgets/actions/kmcpclientinspectorlisttoolswidget.cpp:15
 #, kde-format
 msgctxt "@action:button"
 msgid "List Tools"
 msgstr "Luettele työkalut"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:95
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:99
 #, kde-format
 msgctxt "@action:button"
 msgid "Call Tool"
 msgstr "Kutsu työkalua"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:102
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:106
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel Tool"
 msgstr "Peru työkalu"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:126
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:130
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:87
 #: widgets/actions/kmcpclientinspectorlogsearchwidget.cpp:24
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:82
@@ -205,13 +205,13 @@ msgctxt "@info:placeholder"
 msgid "Search"
 msgstr "Etsi"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:187
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:191
 #, kde-format
 msgctxt "@title:tab"
 msgid "Content"
 msgstr "Sisältö"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:188
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:192
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:108
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:141
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:155
@@ -220,46 +220,56 @@ msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:215
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:219
 #, kde-format
 msgid "Tools Updated"
 msgstr "Työkalut päivitetty"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:216
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:220
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "Työkalut on päivitetty ”%1”."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:330
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
+#, kde-format
+msgid "Task %1 is waiting for input…"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
+#, kde-format
+msgid "Task %1 is running…"
+msgstr ""
+
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
 #, kde-format
 msgid "No tool selected"
 msgstr "Ei valittuja työkaluja"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:385
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:410
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "Työkalun kutsu peruttu."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:404
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
 msgstr ""
 "Työkalua ei voi kutsua. Onko palvelimeen yhdistetty ja tukeeko se työkaluja?"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:408
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:433
 #, kde-format
 msgid "Calling tool…"
 msgstr "Kutsutaan työkalua…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:421
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:446
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
 "tool: %1"
 msgstr "Palvelin vaatii vuorovaikutusta selaimessa ennen työkalun kutsua: %1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:424
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:449
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
 #: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
@@ -267,88 +277,88 @@ msgstr "Palvelin vaatii vuorovaikutusta selaimessa ennen työkalun kutsua: %1"
 msgid "Error %1: %2"
 msgstr "Virhe %1: %2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:430
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:455
 #, kde-format
 msgid "Tool returned an error."
 msgstr "Työkalu palautti virheen."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:432
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:457
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "Työkalun suorittaminen onnistui."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:460
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:485
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "Vain luku"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:466
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:491
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "Tuhoava"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:468
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:493
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "Lisäävä"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:472
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:497
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "Kaikkivoipa"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:477
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:502
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "Avaa maailma"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:479
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:504
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "Suljettu maailma"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:512
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr "Palvelin ei lähettänyt merkintöjä: käytetään oletusarvoja."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:511
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
 #, kde-format
 msgid "Structured Content"
 msgstr "Rakenteinen sisältö"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:515
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:540
 #, kde-format
 msgid "No content."
 msgstr "Ei sisältöä."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:532
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "Kuva (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:535
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:560
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "Ääni (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:537
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:562
 #, kde-format
 msgid "Resource link:"
 msgstr "Resurssilinkki:"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:583
 #, kde-format
 msgid "unknown type"
 msgstr "tuntematon tyyppi"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:558
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:583
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "Binaariresurssi (%1, %2)"
@@ -732,19 +742,19 @@ msgctxt "@label:listbox"
 msgid "Direction:"
 msgstr "Suunta:"
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:97
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:135
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:143
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:139
+#: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:147
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Request:"
@@ -951,49 +961,49 @@ msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Piilota tämän tasan alle jäävät lokiviestit."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:124
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:132
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Virheenpaikannus"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:125
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:133
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Tiedotus"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:126
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Ilmoitus"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:127
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Varoitus"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:128
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:136
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Virhe"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:129
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:137
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Vakava"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:130
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:138
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Hälytys"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:131
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:139
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1095,36 +1105,70 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:17
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:20
 #, kde-format
 msgctxt "@option:check"
 msgid "Elicitation"
 msgstr "Kirvoitus"
 
-#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:18
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:21
 #, kde-format
 msgctxt "@option:check"
 msgid "URL elicitation"
 msgstr "Verkko-osoitteen kirvoitus"
 
-#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:19
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:22
 #, kde-format
 msgctxt "@option:check"
 msgid "Roots"
 msgstr "Juuret"
 
-#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:20
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:23
 #, kde-format
 msgctxt "@option:check"
 msgid "Sampling"
 msgstr "Näytteistys"
 
-#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:27
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
+#, fuzzy, kde-format
+#| msgctxt "@info server capability"
+#| msgid "Tasks"
+msgctxt "@option:check"
+msgid "Tasks"
+msgstr "Tehtävät"
+
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:32
 #, kde-format
 msgid "Capabilities"
 msgstr "Ominaisuudet"
 
-#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:56
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Protocol version:"
+msgctxt "@label:listbox"
+msgid "Protocol version:"
+msgstr "Yhteyskäytäntöversio:"
+
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:47
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Protocol version requested when connecting"
+msgstr ""
+
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
+#, kde-format
+msgctxt "@item:inlistbox protocol version"
+msgid "Automatic"
+msgstr ""
+
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
+msgstr ""
+
+#: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure Roots"
@@ -1374,7 +1418,7 @@ msgctxt "@action:button"
 msgid "Edit…"
 msgstr "Muokkaa…"
 
-#: widgets/kmcpclientinspectortabpage.cpp:180
+#: widgets/kmcpclientinspectortabpage.cpp:187
 #, kde-format
 msgid ""
 "The server reports that the interaction in the web browser is complete "
