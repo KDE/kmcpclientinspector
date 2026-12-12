@@ -21,6 +21,10 @@ namespace TextAutoGenerateTextMcpProtocolCore
 {
 class McpProtocolLoggingMessageNotificationParams;
 }
+namespace TextAddonsWidgets
+{
+class OpenSavedFileFolderWidget;
+}
 class LIBKMCPCLIENTINSPECTORWIDGETS_TESTS_EXPORT KMcpClientInspectorServerNotificationWidget : public KMcpClientInspectorActionTabPageBase
 {
     Q_OBJECT
@@ -48,4 +52,5 @@ private:
     JsonPlainTextEditWidget *const mJsonPlainTextEditWidget;
     KMcpClientInspectorServerLogModel *const mServerLogModel;
     KMcpClientInspectorServerLogSortFilterProxyModel *const mServerLogSortFilterProxyModel;
+    TextAddonsWidgets::OpenSavedFileFolderWidget *const mOpenSavedFileFolderWidget;
 };

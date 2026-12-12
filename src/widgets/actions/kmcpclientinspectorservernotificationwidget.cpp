@@ -8,6 +8,7 @@
 #include "kmcpclientinspectorserverlogmodel.h"
 #include "kmcpclientinspectorserverlogsortfilterproxymodel.h"
 #include "misc/jsonplaintexteditwidget.h"
+#include "misc/kmcpclientinspectorutils.h"
 #include <KLocalizedString>
 #include <QComboBox>
 #include <QDateTime>
@@ -20,6 +21,7 @@
 #include <QSplitter>
 #include <QTreeView>
 #include <QVBoxLayout>
+#include <TextAddonsWidgets/OpenSavedFileFolderWidget>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolClientProtocolManager>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolLoggingMessageNotificationParams>
 
@@ -38,6 +40,7 @@ KMcpClientInspectorServerNotificationWidget::KMcpClientInspectorServerNotificati
     , mJsonPlainTextEditWidget(new JsonPlainTextEditWidget(this))
     , mServerLogModel(new KMcpClientInspectorServerLogModel(this))
     , mServerLogSortFilterProxyModel(new KMcpClientInspectorServerLogSortFilterProxyModel(this))
+    , mOpenSavedFileFolderWidget(new TextAddonsWidgets::OpenSavedFileFolderWidget(this))
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName(u"mainLayout"_s);
@@ -72,6 +75,9 @@ KMcpClientInspectorServerNotificationWidget::KMcpClientInspectorServerNotificati
 
     mLogSearchWidget->setObjectName(u"mLogSearchWidget"_s);
     filterLayout->addWidget(mLogSearchWidget, 1);
+
+    mOpenSavedFileFolderWidget->setObjectName(u"mOpenSavedFileFolderWidget"_s);
+    mainLayout->addWidget(mOpenSavedFileFolderWidget);
 
     mSplitter->setObjectName(u"mSplitter"_s);
     mSplitter->setOrientation(Qt::Vertical);
@@ -125,7 +131,13 @@ KMcpClientInspectorServerNotificationWidget::~KMcpClientInspectorServerNotificat
 
 void KMcpClientInspectorServerNotificationWidget::slotExportRequested()
 {
-    // TODO
+    const QString filter = i18n("JSON Files (*.json);;All Files (*)");
+#if 0 // TODO
+    const QString fileName = KMcpClientInspectorUtils::saveTextAs(KMcpClientInspectorLogExporter::toJson(mServerLogModel->serverLogInfos()), filter, this);
+    if (!fileName.isEmpty()) {
+        mOpenSavedFileFolderWidget->setUrls({QUrl::fromLocalFile(fileName)}, TextAddonsWidgets::OpenSavedFileFolderWidget::FileType::File);
+    }
+#endif
 }
 
 void KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton()
