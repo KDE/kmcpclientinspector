@@ -10,11 +10,11 @@
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 #include <TextAutoGenerateTextMcpProtocolWidgets/AddMcpServerRootsWidget>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigKMcpClientInspectorRootsDialogGroupName[] = "KMcpClientInspectorRootsDialog";
+constexpr auto myConfigKMcpClientInspectorRootsDialogGroupName = "KMcpClientInspectorRootsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 KMcpClientInspectorRootsDialog::KMcpClientInspectorRootsDialog(QWidget *parent)
     : QDialog(parent)
     , mRootsWidget(new TextAutoGenerateTextMcpProtocolWidgets::AddMcpServerRootsWidget(this))
@@ -32,7 +32,7 @@ KMcpClientInspectorRootsDialog::KMcpClientInspectorRootsDialog(QWidget *parent)
 
     connect(buttonBox, &QDialogButtonBox::accepted, this, &KMcpClientInspectorRootsDialog::accept);
     connect(buttonBox, &QDialogButtonBox::rejected, this, &KMcpClientInspectorRootsDialog::reject);
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigKMcpClientInspectorRootsDialogGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigKMcpClientInspectorRootsDialogGroupName, QSize(600, 400));
 }
 
 KMcpClientInspectorRootsDialog::~KMcpClientInspectorRootsDialog() = default;

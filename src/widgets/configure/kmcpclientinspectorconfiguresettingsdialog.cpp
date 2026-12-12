@@ -10,11 +10,11 @@
 #include <QPushButton>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigGroupName[] = "KMcpClientInspectorConfigureSettingsDialog";
+constexpr auto myConfigGroupName = "KMcpClientInspectorConfigureSettingsDialog"_L1;
 }
-using namespace Qt::Literals::StringLiterals;
 KMcpClientInspectorConfigureSettingsDialog::KMcpClientInspectorConfigureSettingsDialog(TextAutoGenerateTextMcpProtocolCore::McpServerManager *manager,
                                                                                        QWidget *parent)
     : KPageDialog(parent)
@@ -46,7 +46,7 @@ KMcpClientInspectorConfigureSettingsDialog::KMcpClientInspectorConfigureSettings
             &KMcpClientInspectorConfigureSettingsDialog::slotRestoreDefaults);
     // Servers are already loaded: reloading them would recreate all tabs (and stop connections)
     connect(this, &QDialog::rejected, this, &KMcpClientInspectorConfigureSettingsDialog::slotReverted);
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigGroupName, QSize(800, 600));
 }
 
 KMcpClientInspectorConfigureSettingsDialog::~KMcpClientInspectorConfigureSettingsDialog() = default;

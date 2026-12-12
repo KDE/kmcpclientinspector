@@ -20,12 +20,12 @@
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolCreateMessageResult>
 #include <TextAutoGenerateTextMcpProtocolCore/McpProtocolTextContent>
 
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigKMcpClientInspectorRootsDialogGroupName[] = "KMcpClientInspectorSamplingDialog";
+constexpr auto myConfigKMcpClientInspectorSamplingDialogGroupName = "KMcpClientInspectorSamplingDialog"_L1;
 }
 
-using namespace Qt::Literals::StringLiterals;
 using namespace TextAutoGenerateTextMcpProtocolCore;
 KMcpClientInspectorSamplingDialog::KMcpClientInspectorSamplingDialog(const McpProtocolCreateMessageRequestParams &params, QWidget *parent)
     : QDialog(parent)
@@ -78,7 +78,7 @@ KMcpClientInspectorSamplingDialog::KMcpClientInspectorSamplingDialog(const McpPr
     });
     connect(buttonBox, &QDialogButtonBox::accepted, this, &KMcpClientInspectorSamplingDialog::accept);
     connect(buttonBox, &QDialogButtonBox::rejected, this, &KMcpClientInspectorSamplingDialog::reject);
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigKMcpClientInspectorRootsDialogGroupName), QSize(600, 500));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigKMcpClientInspectorSamplingDialogGroupName, QSize(600, 500));
 }
 
 KMcpClientInspectorSamplingDialog::~KMcpClientInspectorSamplingDialog() = default;
