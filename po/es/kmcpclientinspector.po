@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 04:04+0000\n"
-"PO-Revision-Date: 2026-11-25 00:42+0100\n"
+"PO-Revision-Date: 2026-12-13 00:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -1034,7 +1034,7 @@ msgstr "Configurar raíces"
 #: widgets/configure/kmcpclientinspectorconfiguregeneralwidget.cpp:34
 #, kde-format
 msgid "Request Timeout:"
-msgstr "Se ha agotado el tiempo de espera de la solicitud:"
+msgstr "Se ha agotado el tiempo de espera de la petición:"
 
 #: widgets/configure/kmcpclientinspectorconfiguregeneralwidget.cpp:38
 #, kde-format
@@ -1108,7 +1108,7 @@ msgstr "El servidor solicita generación de mensaje"
 #, kde-format
 msgctxt "@label"
 msgid "Request:"
-msgstr "Solicitud:"
+msgstr "Petición:"
 
 #: widgets/dialogs/kmcpclientinspectorsamplingdialog.cpp:54
 #, kde-format
@@ -1277,7 +1277,7 @@ msgid ""
 "(elicitation \"%1\"). You can retry the request."
 msgstr ""
 "El servidor informa de que se ha completado la interacción en el navegador "
-"web (obtención de información «%1»). Puede volver a intentar la solicitud."
+"web (obtención de información «%1»). Puede volver a intentar la petición."
 
 #. i18n: ectx: Menu (settings)
 #: widgets/kmcpclientinspectorui.rc:11
