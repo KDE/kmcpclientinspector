@@ -101,24 +101,30 @@
           <li xml:lang="ar">السماح بإعادة تشغيل الطلب</li>
           <li xml:lang="ca">Permet repetir la sol·licitud</li>
           <li xml:lang="cs">Povolení opakování požadavku</li>
+          <li xml:lang="es">Permitir reproducir la petición</li>
           <li xml:lang="ka">მოთხოვნის გამეორების დაშვება</li>
           <li xml:lang="nl">Toestaan verzoek opnieuw af te spelen</li>
           <li xml:lang="pt-BR">Permitir repetir a solicitação</li>
           <li xml:lang="ru">Добавлен повтор запроса.</li>
+          <li xml:lang="sk">Umožňuje znova prehrať požiadavku</li>
           <li xml:lang="sl">Omogoči ponovno predvajanje zahteve</li>
           <li xml:lang="tr">İsteği yeniden oynatma desteği eklendi.</li>
           <li xml:lang="uk">Уможливлено запит щодо повторного відтворення</li>
+          <li xml:lang="zh-CN">允许回放请求</li>
           <li>Implement Raw Request</li>
           <li xml:lang="ar">تنفيذ طلب خام</li>
           <li xml:lang="ca">Implementa les sol·licituds en brut</li>
           <li xml:lang="cs">Implementace surových požadavků</li>
+          <li xml:lang="es">Implementar petición en bruto</li>
           <li xml:lang="ka">განხორციელდა დაუმუშავებელი მოთხოვნა</li>
           <li xml:lang="nl">Ruw verzoek implementeren</li>
           <li xml:lang="pt-BR">Solicitação bruta implementada</li>
           <li xml:lang="ru">Добавлен необработанный запрос.</li>
+          <li xml:lang="sk">Implementovaná surová požiadavka</li>
           <li xml:lang="sl">Implementiraj surovo zahtevo</li>
           <li xml:lang="tr">Ham istek gönderme desteği gerçeklendi.</li>
           <li xml:lang="uk">Реалізовано необроблені запити</li>
+          <li xml:lang="zh-CN">实现原始请求</li>
           <li>Export log.</li>
           <li xml:lang="ar">تصدير السجل.</li>
           <li xml:lang="ca">Exportació del registre.</li>
@@ -128,9 +134,11 @@
           <li xml:lang="nl">Log exporteren.</li>
           <li xml:lang="pt-BR">Exportar log.</li>
           <li xml:lang="ru">Добавлен экспорт журнала.</li>
+          <li xml:lang="sk">Export záznamu.</li>
           <li xml:lang="sl">Izvozi dnevnik.</li>
           <li xml:lang="tr">Günlükleri dışa aktarın.</li>
           <li xml:lang="uk">Експортування журналу.</li>
+          <li xml:lang="zh-CN">导出日志。</li>
           <li>Show token size for each tool.</li>
           <li xml:lang="ar">عرض حجم الرمز المميز لكل أداة.</li>
           <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
@@ -140,9 +148,11 @@
           <li xml:lang="nl">Grootte van token voor elk hulpmiddel tonen</li>
           <li xml:lang="pt-BR">Mostrar o tamanho em tokens para cada ferramenta.</li>
           <li xml:lang="ru">Показ размера в токенах для каждого инструмента.</li>
+          <li xml:lang="sk">Zobrazenie veľkosti v tokenoch pre každý nástroj.</li>
           <li xml:lang="sl">Prikaže velikost žetonov za vsako orodje.</li>
           <li xml:lang="tr">Her bir araç için jeton boyutu gösteriliyor.</li>
           <li xml:lang="uk">Показ розміру жетона для кожного інструмента.</li>
+          <li xml:lang="zh-CN">显示每个工具的词元大小。</li>
           <li>Add MCP server menu.</li>
           <li xml:lang="ar">قائمة إضافة خادم MCP.</li>
           <li xml:lang="ca">Afegeix el menú de servidor MCP.</li>
@@ -155,6 +165,7 @@
           <li xml:lang="nl">MCP-servermenu toevoegen.</li>
           <li xml:lang="pt-BR">Adicionado menu de servidor MCP.</li>
           <li xml:lang="ru">Добавлено меню серверов MCP.</li>
+          <li xml:lang="sk">Pridaná ponuka servera MCP.</li>
           <li xml:lang="sl">Dodaj meni strežnika MCP.</li>
           <li xml:lang="tr">MCP sunucusu menüsü eklendi.</li>
           <li xml:lang="uk">Додано меню сервера MCP.</li>
@@ -220,6 +231,7 @@
       <caption xml:lang="nl">Standaard interface</caption>
       <caption xml:lang="pt-BR">Interface padrão</caption>
       <caption xml:lang="ru">Интерфейс по умолчанию</caption>
+      <caption xml:lang="sk">Predvolené rozhranie</caption>
       <caption xml:lang="sl">Privzeti vmesnik</caption>
       <caption xml:lang="tr">Varsayılan arayüz</caption>
       <caption xml:lang="uk">Типовий інтерфейс</caption>
