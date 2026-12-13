@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:06+0000\n"
-"PO-Revision-Date: 2026-12-09 07:23+0100\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
+"PO-Revision-Date: 2026-12-12 11:24+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -228,12 +228,12 @@ msgstr "Orodja v »%1« so bila posodobljena."
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "Opravilo %1 čaka na vnos…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "Opravilo %1 teče…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
 #, kde-format
@@ -745,6 +745,7 @@ msgid "Direction:"
 msgstr "Smer:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -929,19 +930,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Predloge virov"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:51
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Raven strežnika:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:57
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "Privzeto za strežnik"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -950,61 +951,61 @@ msgstr ""
 "Najnižja raven dnevniških sporočil, ki jih pošilja strežnik (logging/"
 "setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Prikaži od:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:70
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Skrij prejeta dnevniška sporočila, ki so pod to ravnjo."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:132
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Odpravljanje napak"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:133
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Informacije"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Obvestilo"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Opozorilo"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:136
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Napaka"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:137
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Kritično"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:138
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Previdnostno opozorilo"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:139
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1143,12 +1144,10 @@ msgid "Sampling"
 msgstr "Vzorčenje"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@option:check"
 msgid "Tasks"
-msgstr "Naloge"
+msgstr "Opravila"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:32
 #, kde-format
@@ -1156,30 +1155,30 @@ msgid "Capabilities"
 msgstr "Zmožnosti"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Protocol version:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Protocol version:"
-msgstr "Različica protokola:"
+msgstr "Protokol različica:"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "Zahtevana različica protokola pri povezovanju"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "Samodejno"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
 msgstr ""
+"Strežnik lahko dolgotrajne zahteve nadaljuje kot opravila (protokol "
+"2026-07-28)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format

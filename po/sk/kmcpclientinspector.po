@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:06+0000\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
 "PO-Revision-Date: 2026-11-20 12:50+0000\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -161,11 +161,9 @@ msgid "Server Notification"
 msgstr "Upozornenie servera"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#, kde-format
 msgid "Raw Request"
-msgstr "Požiadavka:"
+msgstr "Surová požiadavka"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:109
 #, kde-format
@@ -233,12 +231,12 @@ msgstr "Nástroje boli aktualizované v „%1“."
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "Úloha %1 čaká na vstup…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "Úloha %1 beží…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
 #, kde-format
@@ -735,7 +733,7 @@ msgstr "Vymazať"
 #, kde-format
 msgctxt "@action:button"
 msgid "Export…"
-msgstr ""
+msgstr "Exportovať..."
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:44
 #, kde-format
@@ -744,24 +742,23 @@ msgid "Direction:"
 msgstr "Smer:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
-msgstr ""
+msgstr "Súbory JSON (*.json);;Všetky súbory (*)"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:143
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
-msgstr ""
+msgstr "Prehrať znova"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:147
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#, kde-format
 msgctxt "@action"
 msgid "Edit in Raw Request…"
-msgstr "Požiadavka:"
+msgstr "Upraviť v surovej požiadavke…"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -775,43 +772,41 @@ msgid "This prompt has no arguments."
 msgstr "Táto výzva nemá žiadne argumenty."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:22
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Request:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send Raw Request"
-msgstr "Požiadavka:"
+msgstr "Odoslať surovú požiadavku"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
 #, kde-format
 msgid "Invalid JSON: %1"
-msgstr ""
+msgstr "Neplatný JSON: %1"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
-#, fuzzy, kde-format
-#| msgid "Arguments must be a JSON object."
+#, kde-format
 msgid "Request must be a JSON object."
-msgstr "Argumenty musia byť objekt JSON."
+msgstr "Požiadavka musí byť objekt JSON."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
 #, kde-format
 msgid "Request must contain a \"method\"."
-msgstr ""
+msgstr "Požiadavka musí obsahovať „method“."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
 #, kde-format
 msgid "Request was not sent. Is the client connected?"
-msgstr ""
+msgstr "Požiadavka nebola odoslaná. Je klient pripojený?"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
 #, kde-format
 msgid "Request sent (id %1)."
-msgstr ""
+msgstr "Požiadavka odoslaná (id %1)."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
 #, kde-format
 msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
 msgstr ""
+"Odosielanie surových požiadaviek vyžaduje KTextAddons 2.3.53 alebo novší."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format
@@ -931,19 +926,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Šablóny zdrojov"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:51
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Úroveň servera:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:57
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "Predvolená servera"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -951,61 +946,61 @@ msgid ""
 msgstr ""
 "Najnižšia úroveň správ záznamu, ktoré server posiela (logging/setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Zobraziť od:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:70
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Skryť prijaté správy záznamu pod touto úrovňou."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:132
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Ladenie"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:133
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Informácia"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Oznámenie"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Varovanie"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:136
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Chyba"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:137
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Kritická"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:138
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Výstraha"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:139
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1077,26 +1072,26 @@ msgid ""
 "Tool definitions are sent to the model with every request. Token count is "
 "estimated as one token per four bytes of compact JSON."
 msgstr ""
+"Definície nástrojov sa posielajú modelu s každou požiadavkou. Počet tokenov "
+"sa odhaduje ako jeden token na štyri bajty kompaktného JSON."
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tools"
+#, kde-format
 msgctxt "@title:column"
 msgid "Tool"
-msgstr "Nástroje"
+msgstr "Nástroj"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Size (bytes)"
-msgstr ""
+msgstr "Veľkosť (bajty)"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:52
 #, kde-format
 msgctxt "@title:column"
 msgid "Estimated Tokens"
-msgstr ""
+msgstr "Odhadované tokeny"
 
 #: widgets/actions/kmcpclientinspectortoolssizewidget.cpp:109
 #, kde-format
@@ -1107,8 +1102,14 @@ msgid_plural ""
 "%1 tools, about %2 tokens (%3 bytes) added to the model context for each "
 "request."
 msgstr[0] ""
+"%1 nástroj, asi %2 tokenov (%3 bajtov) pridaných do kontextu modelu pri "
+"každej požiadavke."
 msgstr[1] ""
+"%1 nástroje, asi %2 tokenov (%3 bajtov) pridaných do kontextu modelu pri "
+"každej požiadavke."
 msgstr[2] ""
+"%1 nástrojov, asi %2 tokenov (%3 bajtov) pridaných do kontextu modelu pri "
+"každej požiadavke."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:20
 #, kde-format
@@ -1135,9 +1136,7 @@ msgid "Sampling"
 msgstr "Vzorkovanie"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@option:check"
 msgid "Tasks"
 msgstr "Úlohy"
@@ -1148,9 +1147,7 @@ msgid "Capabilities"
 msgstr "Schopnosti"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Protocol version:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Protocol version:"
 msgstr "Verzia protokolu:"
@@ -1159,19 +1156,21 @@ msgstr "Verzia protokolu:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "Verzia protokolu požadovaná pri pripájaní"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "Automatické"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
 msgstr ""
+"Server môže pokračovať v dlhých požiadavkách ako úlohách (protokol "
+"2026-07-28)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format
@@ -1331,12 +1330,10 @@ msgid "Open"
 msgstr "Otvoriť"
 
 #: widgets/kmcpclientinspectorconfigurewidget.cpp:18
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Configure Roots"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure…"
-msgstr "Nastaviť korene"
+msgstr "Nastaviť…"
 
 #: widgets/kmcpclientinspectorconnectbuttonswidget.cpp:14
 #, kde-format
@@ -1472,16 +1469,16 @@ msgid ""
 "Could not write the file %1:\n"
 "\"%2\" is the detailed error description."
 msgstr ""
+"Nepodarilo sa zapísať súbor %1:\n"
+"\"%2\" je detailný popis chyby."
 
 #: widgets/misc/kmcpclientinspectorutils.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File Error"
-msgstr ""
+msgstr "Chyba ukladania súboru"
 
 #: widgets/misc/mcpservermenu.cpp:22
-#, fuzzy, kde-format
-#| msgctxt "@title Preferences page name"
-#| msgid "MCP Servers"
+#, kde-format
 msgid "Server"
-msgstr "MCP servery"
+msgstr "Server"

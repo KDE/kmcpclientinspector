@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:06+0000\n"
-"PO-Revision-Date: 2026-12-09 21:27+0300\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
+"PO-Revision-Date: 2026-12-12 17:44+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -230,12 +230,12 @@ msgstr "Araçlar, “%1” içinde güncellendi."
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "Görev %1, girdi bekliyor…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "Görev %1, çalışıyor…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
 #, kde-format
@@ -739,6 +739,7 @@ msgid "Direction:"
 msgstr "Yön:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -923,19 +924,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Özkaynak Şablonları"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:51
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Sunucu düzeyi:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:57
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "Sunucu Varsayılanı"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -944,61 +945,61 @@ msgstr ""
 "Sunucu tarafından gönderilen günlük iletilerinin en az düzeyi (logging/"
 "setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Şunlardan göster:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:70
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Bu düzeyin altındaki alınan günlük iletilerini gizleyin."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:132
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Hata Ayıkla"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:133
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Bilgi"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Bildiri"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Uyarı"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:136
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Hata"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:137
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Kritik"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:138
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "İkaz"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:139
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1129,9 +1130,7 @@ msgid "Sampling"
 msgstr "Örnekleme"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@option:check"
 msgid "Tasks"
 msgstr "Görevler"
@@ -1142,9 +1141,7 @@ msgid "Capabilities"
 msgstr "Yetenekler"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Protocol version:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Protocol version:"
 msgstr "Protokol sürümü:"
@@ -1153,19 +1150,19 @@ msgstr "Protokol sürümü:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "Bağlanırken istenen protokol sürümü"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "Otomatik"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
-msgstr ""
+msgstr "Sunucu, uzun istekleri görev olarak sürdürebilir (protokol 2026‒07‒28)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format

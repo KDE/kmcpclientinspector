@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:06+0000\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
 "PO-Revision-Date: 2026-12-09 17:13+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -740,6 +740,7 @@ msgid "Direction:"
 msgstr "Směr:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -924,19 +925,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Šablony zdroje"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:51
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Úroveň serveru:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:57
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "Server (výchozí)"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -944,61 +945,61 @@ msgid ""
 msgstr ""
 "Minimální úroveň zpráv záznamu odesílaných serverem (logging/setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Zobrazit od:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:70
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Skrýt přijaté zprávy záznamu pod touto úrovní."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:132
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Ladění"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:133
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Informace"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Upozornění"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Varování"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:136
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Chyba"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:137
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Kritické"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:138
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Upozornění"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:139
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"

@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:06+0000\n"
-"PO-Revision-Date: 2026-12-09 07:46+0200\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
+"PO-Revision-Date: 2026-12-12 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -230,12 +230,12 @@ msgstr "Список инструментов на сервере «%1» обн�
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "Задача %1 ожидает ввода…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "Задача %1 выполняется…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
 #, kde-format
@@ -748,6 +748,7 @@ msgid "Direction:"
 msgstr "Направление:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -936,19 +937,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Шаблоны ресурсов"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:51
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Уровень сервера:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:57
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "По умолчанию для сервера"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -957,61 +958,61 @@ msgstr ""
 "Минимальный уровень сообщений журнала, которые отправляет сервер (logging/"
 "setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Показывать начиная с:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:70
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Скрывать полученные сообщения журнала ниже этого уровня."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:132
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Отладка"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:133
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Информация"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Замечание"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:136
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Ошибка"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:137
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Критическая ошибка"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:138
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Тревога"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:139
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1150,9 +1151,7 @@ msgid "Sampling"
 msgstr "Генерация"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@option:check"
 msgid "Tasks"
 msgstr "Задачи"
@@ -1163,9 +1162,7 @@ msgid "Capabilities"
 msgstr "Возможности"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Protocol version:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Protocol version:"
 msgstr "Версия протокола:"
@@ -1174,19 +1171,20 @@ msgstr "Версия протокола:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "Версия протокола, запрашиваемая при подключении"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "Автоматически"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
 msgstr ""
+"Сервер может продолжать длительные запросы в виде задач (протокол 2026-07-28)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format

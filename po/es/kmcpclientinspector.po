@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:06+0000\n"
-"PO-Revision-Date: 2026-12-10 01:19+0100\n"
+"POT-Creation-Date: 2026-12-13 01:18+0000\n"
+"PO-Revision-Date: 2026-12-13 00:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -163,7 +163,7 @@ msgstr "Notificación del servidor"
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:84
 #, kde-format
 msgid "Raw Request"
-msgstr "Solicitud en bruto"
+msgstr "Petición en bruto"
 
 #: widgets/actions/kmcpclientinspectoractiontabwidget.cpp:109
 #, kde-format
@@ -231,12 +231,12 @@ msgstr "Se han actualizado las herramientas en «%1»."
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "La tarea %1 está esperando entrada…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "La tarea %1 está en ejecución…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
 #, kde-format
@@ -745,6 +745,7 @@ msgid "Direction:"
 msgstr "Dirección:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -754,14 +755,13 @@ msgstr "Archivos JSON (*.json);; Todos los archivos (*)"
 #, kde-format
 msgctxt "@action"
 msgid "Replay"
-msgstr ""
+msgstr "Reproducir"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:147
-#, fuzzy, kde-format
-#| msgid "Raw Request"
+#, kde-format
 msgctxt "@action"
 msgid "Edit in Raw Request…"
-msgstr "Solicitud en bruto"
+msgstr "Editar en petición en bruto…"
 
 #: widgets/actions/kmcpclientinspectorpingwidget.cpp:12
 #, kde-format
@@ -778,7 +778,7 @@ msgstr "Esta indicación no tiene argumentos."
 #, kde-format
 msgctxt "@action:button"
 msgid "Send Raw Request"
-msgstr "Enviar solicitud en bruto"
+msgstr "Enviar petición en bruto"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:70
 #, kde-format
@@ -788,27 +788,28 @@ msgstr "JSON no válido: %1"
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:74
 #, kde-format
 msgid "Request must be a JSON object."
-msgstr "La solicitud debe ser un objeto JSON."
+msgstr "La petición debe ser un objeto JSON."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:78
 #, kde-format
 msgid "Request must contain a \"method\"."
-msgstr ""
+msgstr "La petición debe contener un «método»."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:83
 #, kde-format
 msgid "Request was not sent. Is the client connected?"
-msgstr ""
+msgstr "La petición no se ha enviado. ¿Está conectado el cliente?"
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:85
 #, kde-format
 msgid "Request sent (id %1)."
-msgstr ""
+msgstr "Petición enviada (id %1)."
 
 #: widgets/actions/kmcpclientinspectorrawrequestwidget.cpp:88
 #, kde-format
 msgid "Sending raw requests requires KTextAddons 2.3.53 or later."
 msgstr ""
+"El envío de peticiones en bruto requiere KTextAddons 2.3.53 o posterior."
 
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:52
 #, kde-format
@@ -931,19 +932,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Plantillas de recursos"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:51
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Nivel del servidor:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:57
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "Predeterminado del servidor"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -952,61 +953,61 @@ msgstr ""
 "Nivel mínimo de mensajes de registro enviados por el servidor (logging/"
 "setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Mostrar de:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:70
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Ocultar los mensajes de registro recibidos por debajo de este nivel."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:132
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Depuración"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:133
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Información"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Aviso"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Advertencia"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:136
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Error"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:137
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Crítico"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:138
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Alerta"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:139
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
@@ -1078,7 +1079,7 @@ msgid ""
 "Tool definitions are sent to the model with every request. Token count is "
 "estimated as one token per four bytes of compact JSON."
 msgstr ""
-"Las definiciones de las herramientas se envían al modelo con cada solicitud. "
+"Las definiciones de las herramientas se envían al modelo con cada petición. "
 "El recuento de tókenes se estima en un token por cada cuatro bytes de JSON "
 "compacto."
 
@@ -1110,10 +1111,10 @@ msgid_plural ""
 "request."
 msgstr[0] ""
 "%1 herramienta, alrededor de %2 tókenes (%3 bytes) añadidos al contexto del "
-"modelo para cada solicitud."
+"modelo para cada petición."
 msgstr[1] ""
 "%1 herramientas, alrededor de %2 tókenes (%3 bytes) añadidos al contexto del "
-"modelo para cada solicitud."
+"modelo para cada petición."
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:20
 #, kde-format
@@ -1140,9 +1141,7 @@ msgid "Sampling"
 msgstr "Muestreo"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@option:check"
 msgid "Tasks"
 msgstr "Tareas"
@@ -1153,9 +1152,7 @@ msgid "Capabilities"
 msgstr "Capacidades"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Protocol version:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Protocol version:"
 msgstr "Versión del protocolo:"
@@ -1164,19 +1161,21 @@ msgstr "Versión del protocolo:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "La versión del protocolo solicitada al conectar"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "Automática"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
 msgstr ""
+"El servidor puede continuar las peticiones grandes como tareas (protocolo "
+"2026-07-28)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format
@@ -1187,7 +1186,7 @@ msgstr "Configurar raíces"
 #: widgets/configure/kmcpclientinspectorconfiguregeneralwidget.cpp:34
 #, kde-format
 msgid "Request Timeout:"
-msgstr "Se ha agotado el tiempo de espera de la solicitud:"
+msgstr "Se ha agotado el tiempo de espera de la petición:"
 
 #: widgets/configure/kmcpclientinspectorconfiguregeneralwidget.cpp:38
 #, kde-format
@@ -1261,7 +1260,7 @@ msgstr "El servidor solicita generación de mensaje"
 #, kde-format
 msgctxt "@label"
 msgid "Request:"
-msgstr "Solicitud:"
+msgstr "Petición:"
 
 #: widgets/dialogs/kmcpclientinspectorsamplingdialog.cpp:54
 #, kde-format
@@ -1436,7 +1435,7 @@ msgid ""
 "(elicitation \"%1\"). You can retry the request."
 msgstr ""
 "El servidor informa de que se ha completado la interacción en el navegador "
-"web (obtención de información «%1»). Puede volver a intentar la solicitud."
+"web (obtención de información «%1»). Puede volver a intentar la petición."
 
 #. i18n: ectx: Menu (settings)
 #: widgets/kmcpclientinspectorui.rc:12
