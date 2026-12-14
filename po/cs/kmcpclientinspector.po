@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:18+0000\n"
-"PO-Revision-Date: 2026-12-09 17:13+0100\n"
+"PO-Revision-Date: 2026-12-13 22:51+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -230,12 +230,12 @@ msgstr "Nástroje byly aktualizovány v '%1'."
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "Úloha %1 čeká na vstup…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "Úloha %1 běží…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
 #, kde-format
@@ -1135,9 +1135,7 @@ msgid "Sampling"
 msgstr "Vzorkování"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@option:check"
 msgid "Tasks"
 msgstr "Úlohy"
@@ -1148,9 +1146,7 @@ msgid "Capabilities"
 msgstr "Schopnosti"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Protocol version:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Protocol version:"
 msgstr "Verze protokolu:"
@@ -1159,19 +1155,21 @@ msgstr "Verze protokolu:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "Verze protokolu požadovaná při připojení"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "Automaticky"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
 msgstr ""
+"Server může pokračovat ve zpracování dlouhých požadavků jako úloh (protokol "
+"28. 7. 2026)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format
