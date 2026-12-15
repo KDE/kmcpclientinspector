@@ -5,6 +5,7 @@
  */
 #pragma once
 
+#include "kmcpclientinspectorserverlogmodel.h"
 #include "libkmcpclientinspectorcore_export.h"
 #include <QByteArray>
 #include <QList>
@@ -14,4 +15,6 @@ namespace KMcpClientInspectorLogExporter
 {
 [[nodiscard]] LIBKMCPCLIENTINSPECTORCORE_EXPORT QByteArray
 toJson(const QList<TextAutoGenerateTextMcpProtocolCore::McpProtocolClientProtocolManager::MessageInfo> &infos);
+
+[[nodiscard]] LIBKMCPCLIENTINSPECTORCORE_EXPORT QByteArray toJson(const QList<KMcpClientInspectorServerLogModel::ServerLogInfo> &infos);
 }

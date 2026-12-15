@@ -36,7 +36,7 @@ KMcpClientInspectorLogExporterTest::KMcpClientInspectorLogExporterTest(QObject *
 
 void KMcpClientInspectorLogExporterTest::shouldExportEmptyList()
 {
-    const QJsonObject root = parse(KMcpClientInspectorLogExporter::toJson({}));
+    const QJsonObject root = parse(KMcpClientInspectorLogExporter::toJson(QList<McpManager::MessageInfo>{}));
     QVERIFY(!root.isEmpty());
     QCOMPARE(root["version"_L1].toInt(), 1);
     QVERIFY(root["messages"_L1].isArray());

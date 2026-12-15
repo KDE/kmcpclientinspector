@@ -45,3 +45,20 @@ QByteArray KMcpClientInspectorLogExporter::toJson(const QList<McpManager::Messag
     root["messages"_L1] = messages;
     return QJsonDocument(root).toJson(QJsonDocument::Indented);
 }
+
+QByteArray KMcpClientInspectorLogExporter::toJson(const QList<KMcpClientInspectorServerLogModel::ServerLogInfo> &infos)
+{
+    QJsonArray messages;
+    for (const auto &info : infos) {
+        QJsonObject obj;
+        obj["dateTime"_L1] = info.dateTime.toString(Qt::ISODateWithMs);
+        obj["message"_L1] = TextAutoGenerateTextMcpProtocolCore::McpProtocolLoggingMessageNotificationParams::toJson(info.params);
+        messages.append(obj);
+    }
+
+    QJsonObject root;
+    root["version"_L1] = 1;
+    root["exportedAt"_L1] = QDateTime::currentDateTimeUtc().toString(Qt::ISODateWithMs);
+    root["messages"_L1] = messages;
+    return QJsonDocument(root).toJson(QJsonDocument::Indented);
+}

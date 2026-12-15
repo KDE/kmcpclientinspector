@@ -5,6 +5,7 @@
  */
 #include "kmcpclientinspectorservernotificationwidget.h"
 #include "actions/kmcpclientinspectorlogsearchwidget.h"
+#include "kmcpclientinspectorlogexporter.h"
 #include "kmcpclientinspectorserverlogmodel.h"
 #include "kmcpclientinspectorserverlogsortfilterproxymodel.h"
 #include "misc/jsonplaintexteditwidget.h"
@@ -132,12 +133,10 @@ KMcpClientInspectorServerNotificationWidget::~KMcpClientInspectorServerNotificat
 void KMcpClientInspectorServerNotificationWidget::slotExportRequested()
 {
     const QString filter = i18n("JSON Files (*.json);;All Files (*)");
-#if 0 // TODO
     const QString fileName = KMcpClientInspectorUtils::saveTextAs(KMcpClientInspectorLogExporter::toJson(mServerLogModel->serverLogInfos()), filter, this);
     if (!fileName.isEmpty()) {
         mOpenSavedFileFolderWidget->setUrls({QUrl::fromLocalFile(fileName)}, TextAddonsWidgets::OpenSavedFileFolderWidget::FileType::File);
     }
-#endif
 }
 
 void KMcpClientInspectorServerNotificationWidget::slotUpdateLogStateButton()
