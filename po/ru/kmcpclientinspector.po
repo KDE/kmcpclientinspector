@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:18+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-12 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -748,7 +748,7 @@ msgid "Direction:"
 msgstr "Направление:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -937,19 +937,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Шаблоны ресурсов"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:55
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Уровень сервера:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:61
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "По умолчанию для сервера"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -958,61 +958,61 @@ msgstr ""
 "Минимальный уровень сообщений журнала, которые отправляет сервер (logging/"
 "setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:67
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Показывать начиная с:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:74
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Скрывать полученные сообщения журнала ниже этого уровня."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:149
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Отладка"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Информация"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Замечание"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Ошибка"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Критическая ошибка"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Тревога"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"

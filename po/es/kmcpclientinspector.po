@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:18+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-13 00:55+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -745,7 +745,7 @@ msgid "Direction:"
 msgstr "Dirección:"
 
 #: widgets/actions/kmcpclientinspectorlogtreewidget.cpp:106
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:134
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:135
 #: widgets/misc/jsonplaintexteditwidget.cpp:47
 #, kde-format
 msgid "JSON Files (*.json);;All Files (*)"
@@ -932,19 +932,19 @@ msgctxt "@action:button"
 msgid "Resource Templates"
 msgstr "Plantillas de recursos"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:54
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:55
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Server level:"
 msgstr "Nivel del servidor:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:60
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:61
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Server Default"
 msgstr "Predeterminado del servidor"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:63
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:64
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -953,61 +953,61 @@ msgstr ""
 "Nivel mínimo de mensajes de registro enviados por el servidor (logging/"
 "setLevel)."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:66
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:67
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show from:"
 msgstr "Mostrar de:"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:73
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:74
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide received log messages below this level."
 msgstr "Ocultar los mensajes de registro recibidos por debajo de este nivel."
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:149
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Debug"
 msgstr "Depuración"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:150
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Info"
 msgstr "Información"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:151
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Notice"
 msgstr "Aviso"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:152
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Warning"
 msgstr "Advertencia"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:153
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Error"
 msgstr "Error"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:154
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Critical"
 msgstr "Crítico"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:155
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Alert"
 msgstr "Alerta"
 
-#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:157
+#: widgets/actions/kmcpclientinspectorservernotificationwidget.cpp:156
 #, kde-format
 msgctxt "@item:inlistbox logging level"
 msgid "Emergency"
