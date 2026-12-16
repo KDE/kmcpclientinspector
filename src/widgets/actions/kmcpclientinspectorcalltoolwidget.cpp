@@ -147,6 +147,7 @@ KMcpClientInspectorCallToolWidget::KMcpClientInspectorCallToolWidget(McpProtocol
     argumentsLayout->setContentsMargins({});
 
     mToolNameLabel->setObjectName(u"mToolNameLabel"_s);
+    mToolNameLabel->setTextFormat(Qt::PlainText);
     mToolNameLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
     QFont font = mToolNameLabel->font();
     font.setBold(true);
@@ -197,6 +198,7 @@ KMcpClientInspectorCallToolWidget::KMcpClientInspectorCallToolWidget(McpProtocol
     vboxLayout->addWidget(mResultTabWidget);
     mProgressBar->setObjectName(u"mProgressBar"_s);
     mProgressBarLabel->setObjectName(u"mProgressBarLabel"_s);
+    mProgressBarLabel->setTextFormat(Qt::PlainText);
     vboxLayout->addWidget(mProgressBar);
     vboxLayout->addWidget(mProgressBarLabel);
     mProgressBar->setVisible(false);

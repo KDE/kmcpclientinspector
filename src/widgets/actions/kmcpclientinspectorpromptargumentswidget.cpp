@@ -82,6 +82,7 @@ void KMcpClientInspectorPromptArgumentsWidget::setPromptArguments(const QList<Mc
         const QString title = argument.title().value_or(QString());
         const QString labelText = (title.isEmpty() || title == field.name) ? field.name : u"%1 (%2)"_s.arg(title, field.name);
         auto label = new QLabel(field.required ? u"%1*:"_s.arg(labelText) : u"%1:"_s.arg(labelText), mFormWidget);
+        label->setTextFormat(Qt::PlainText);
         label->setToolTip(description);
         mFormLayout->addRow(label, field.lineEdit);
         mFields.append(field);

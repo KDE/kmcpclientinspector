@@ -242,6 +242,7 @@ void KMcpClientInspectorToolArgumentsWidget::setInputSchema(const TextAutoGenera
             field.widget->setToolTip(description);
 
             auto label = new QLabel(field.required ? u"%1*:"_s.arg(name) : u"%1:"_s.arg(name), mFormWidget);
+            label->setTextFormat(Qt::PlainText);
             label->setToolTip(description);
             mFormLayout->addRow(label, field.widget);
             mFields.append(field);

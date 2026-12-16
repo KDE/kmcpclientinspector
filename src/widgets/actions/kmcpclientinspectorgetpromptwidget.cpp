@@ -104,6 +104,7 @@ KMcpClientInspectorGetPromptWidget::KMcpClientInspectorGetPromptWidget(McpProtoc
     argumentsLayout->setContentsMargins({});
 
     mPromptNameLabel->setObjectName(u"mPromptNameLabel"_s);
+    mPromptNameLabel->setTextFormat(Qt::PlainText);
     mPromptNameLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
     QFont font = mPromptNameLabel->font();
     font.setBold(true);
