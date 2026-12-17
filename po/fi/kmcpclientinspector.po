@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:03+0000\n"
 "PO-Revision-Date: 2026-11-27 17:24+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -205,160 +205,160 @@ msgctxt "@info:placeholder"
 msgid "Search"
 msgstr "Etsi"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:191
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:192
 #, kde-format
 msgctxt "@title:tab"
 msgid "Content"
 msgstr "Sisältö"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:192
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:193
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:108
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:141
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:142
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:155
 #, kde-format
 msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:219
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:221
 #, kde-format
 msgid "Tools Updated"
 msgstr "Työkalut päivitetty"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:220
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:222
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "Työkalut on päivitetty ”%1”."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:268
 #, kde-format
 msgid "Task %1 is waiting for input…"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:269
 #, kde-format
 msgid "Task %1 is running…"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:357
 #, kde-format
 msgid "No tool selected"
 msgstr "Ei valittuja työkaluja"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:410
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:412
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "Työkalun kutsu peruttu."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
 msgstr ""
 "Työkalua ei voi kutsua. Onko palvelimeen yhdistetty ja tukeeko se työkaluja?"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:433
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:435
 #, kde-format
 msgid "Calling tool…"
 msgstr "Kutsutaan työkalua…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:446
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:448
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
 "tool: %1"
 msgstr "Palvelin vaatii vuorovaikutusta selaimessa ennen työkalun kutsua: %1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:449
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:451
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:312
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
 #, kde-format
 msgid "Error %1: %2"
 msgstr "Virhe %1: %2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:455
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:457
 #, kde-format
 msgid "Tool returned an error."
 msgstr "Työkalu palautti virheen."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:457
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "Työkalun suorittaminen onnistui."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:485
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "Vain luku"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:491
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:493
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "Tuhoava"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:493
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:495
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "Lisäävä"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:497
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:499
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "Kaikkivoipa"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:502
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:504
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "Avaa maailma"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:504
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:506
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "Suljettu maailma"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:512
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr "Palvelin ei lähettänyt merkintöjä: käytetään oletusarvoja."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:538
 #, kde-format
 msgid "Structured Content"
 msgstr "Rakenteinen sisältö"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:540
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:542
 #, kde-format
 msgid "No content."
 msgstr "Ei sisältöä."
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:559
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "Kuva (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:560
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:562
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "Ääni (%1, %2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:562
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:564
 #, kde-format
 msgid "Resource link:"
 msgstr "Resurssilinkki:"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:583
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:585
 #, kde-format
 msgid "unknown type"
 msgstr "tuntematon tyyppi"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:583
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:585
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "Binaariresurssi (%1, %2)"
@@ -529,35 +529,35 @@ msgctxt "@action:button"
 msgid "Get Prompt"
 msgstr "Hae kehote"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:140
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:141
 #, kde-format
 msgctxt "@title:tab"
 msgid "Messages"
 msgstr "Viestit"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:155
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:156
 #, kde-format
 msgid "Prompts Updated"
 msgstr "Kehotteet päivitetty"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:156
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:157
 #, kde-format
 msgid "Prompts were updated in '%1'."
 msgstr "Kehotteet on päivitetty ”%1”."
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:243
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:244
 #, kde-format
 msgid "No prompt selected"
 msgstr "Kehotetta ei ole valittu"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:292
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:293
 #, kde-format
 msgid "Argument \"%2\" is required."
 msgid_plural "Arguments %2 are required."
 msgstr[0] "Vaaditaan parametri ”%2”."
 msgstr[1] "Vaaditaan parametrit %2."
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:297
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:298
 #, kde-format
 msgid ""
 "Prompt cannot be retrieved. Is the server connected and does it support "
@@ -566,19 +566,19 @@ msgstr ""
 "Kehotetta ei voi noutaa. Onko palvelimeen yhdistetty ja tukeeko se "
 "kehotteita?"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:301
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:302
 #, kde-format
 msgid "Getting prompt…"
 msgstr "Noudetaan kehotetta…"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:317
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:318
 #, kde-format
 msgid "Prompt retrieved: %1 message."
 msgid_plural "Prompt retrieved: %1 messages."
 msgstr[0] "Kehote noudettu: %1 viesti."
 msgstr[1] "Kehote noudettu: %1 viestiä."
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:336
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:337
 #, kde-format
 msgid "No messages."
 msgstr "Ei viestejä."
@@ -1039,32 +1039,32 @@ msgctxt "@info:placeholder"
 msgid "JSON value"
 msgstr "JSON-arvo"
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:330
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:331
 #, kde-format
 msgid "Argument \"%1\" is required."
 msgstr "Vaaditaan parametri ”%1”."
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:340
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:341
 #, kde-format
 msgid "Argument \"%1\" must be an integer."
 msgstr "Parametrin ”%1” on oltava kokonaisluku."
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:349
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:350
 #, kde-format
 msgid "Argument \"%1\" must be a number."
 msgstr "Parametrin ”%1” on oltava luku."
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:358
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:359
 #, kde-format
 msgid "Argument \"%1\" is not a valid JSON value."
 msgstr "Parametri ”%1” ei ole kelvollinen JSON-arvo."
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:379
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:380
 #, kde-format
 msgid "Invalid JSON arguments: %1 (offset %2)."
 msgstr "Virheellisiä JSON-parametreja: %1 (sijainti %2)."
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:385
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:386
 #, kde-format
 msgid "Arguments must be a JSON object."
 msgstr "Parametrien on oltava JSON-olioita."

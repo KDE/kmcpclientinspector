@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:03+0000\n"
 "PO-Revision-Date: 2026-11-22 08:57\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -203,159 +203,159 @@ msgctxt "@info:placeholder"
 msgid "Search"
 msgstr "查找"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:191
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:192
 #, kde-format
 msgctxt "@title:tab"
 msgid "Content"
 msgstr "内容"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:192
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:193
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:108
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:141
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:142
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:155
 #, kde-format
 msgctxt "@title:tab"
 msgid "JSON"
 msgstr "JSON"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:219
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:221
 #, kde-format
 msgid "Tools Updated"
 msgstr "工具已更新"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:220
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:222
 #, kde-format
 msgid "Tools were updated in '%1'."
 msgstr "工具已在“%1”更新。"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:266
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:268
 #, kde-format
 msgid "Task %1 is waiting for input…"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:267
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:269
 #, kde-format
 msgid "Task %1 is running…"
 msgstr ""
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:355
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:357
 #, kde-format
 msgid "No tool selected"
 msgstr "没有选择工具"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:410
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:412
 #, kde-format
 msgid "Tool call cancelled."
 msgstr "工具调用已取消。"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:429
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:431
 #, kde-format
 msgid ""
 "Tool cannot be called. Is the server connected and does it support tools?"
 msgstr "无法调用工具。服务器是否已连接，是否支持工具？"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:433
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:435
 #, kde-format
 msgid "Calling tool…"
 msgstr "正在调用工具…"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:446
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:448
 #, kde-format
 msgid ""
 "The server requires an interaction in the web browser before calling this "
 "tool: %1"
 msgstr "服务器需要先在网页浏览器中进行交互才能调用此工具：%1"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:449
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:451
 #: widgets/actions/kmcpclientinspectorcompletewidget.cpp:413
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:311
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:312
 #: widgets/actions/kmcpclientinspectorreadresourcewidget.cpp:41
 #, kde-format
 msgid "Error %1: %2"
 msgstr "错误 %1：%2"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:455
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:457
 #, kde-format
 msgid "Tool returned an error."
 msgstr "工具返回了一个错误。"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:457
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:459
 #, kde-format
 msgid "Tool executed successfully."
 msgstr "工具执行成功。"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:485
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:487
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Read-only"
 msgstr "只读"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:491
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:493
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Destructive"
 msgstr "破坏性"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:493
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:495
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Additive"
 msgstr "加法"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:497
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:499
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Idempotent"
 msgstr "幂等"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:502
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:504
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Open world"
 msgstr "打开世界"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:504
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:506
 #, kde-format
 msgctxt "@label tool annotation"
 msgid "Closed world"
 msgstr "关闭世界"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:512
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:514
 #, kde-format
 msgid "The server did not send annotations: default values are used."
 msgstr "服务器未发送注释：将使用默认值。"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:536
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:538
 #, kde-format
 msgid "Structured Content"
 msgstr "结构化内容"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:540
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:542
 #, kde-format
 msgid "No content."
 msgstr "没有内容。"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:557
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:559
 #, kde-format
 msgid "Image (%1, %2)"
 msgstr "图像 (%1，%2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:560
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:562
 #, kde-format
 msgid "Audio (%1, %2)"
 msgstr "音频 (%1，%2)"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:562
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:564
 #, kde-format
 msgid "Resource link:"
 msgstr "资源链接："
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:583
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:585
 #, kde-format
 msgid "unknown type"
 msgstr "未知类型"
 
-#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:583
+#: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:585
 #, kde-format
 msgid "Binary resource (%1, %2)"
 msgstr "二进制资源 (%1，%2)"
@@ -523,52 +523,52 @@ msgctxt "@action:button"
 msgid "Get Prompt"
 msgstr "获取提示词"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:140
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:141
 #, kde-format
 msgctxt "@title:tab"
 msgid "Messages"
 msgstr "消息"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:155
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:156
 #, kde-format
 msgid "Prompts Updated"
 msgstr "提示词已更新"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:156
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:157
 #, kde-format
 msgid "Prompts were updated in '%1'."
 msgstr "提示词已在“%1”更新。"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:243
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:244
 #, kde-format
 msgid "No prompt selected"
 msgstr "没有选择提示词"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:292
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:293
 #, kde-format
 msgid "Argument \"%2\" is required."
 msgid_plural "Arguments %2 are required."
 msgstr[0] "参数 %2 是必需项。"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:297
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:298
 #, kde-format
 msgid ""
 "Prompt cannot be retrieved. Is the server connected and does it support "
 "prompts?"
 msgstr "无法获取提示词。服务器是否已连接，是否支持提示词？"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:301
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:302
 #, kde-format
 msgid "Getting prompt…"
 msgstr "正在获取提示词…"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:317
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:318
 #, kde-format
 msgid "Prompt retrieved: %1 message."
 msgid_plural "Prompt retrieved: %1 messages."
 msgstr[0] "提示已获取：%1 条消息。"
 
-#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:336
+#: widgets/actions/kmcpclientinspectorgetpromptwidget.cpp:337
 #, kde-format
 msgid "No messages."
 msgstr "没有信息。"
@@ -1022,32 +1022,32 @@ msgctxt "@info:placeholder"
 msgid "JSON value"
 msgstr "JSON 值"
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:330
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:331
 #, kde-format
 msgid "Argument \"%1\" is required."
 msgstr "参数“%1”是必需项。"
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:340
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:341
 #, kde-format
 msgid "Argument \"%1\" must be an integer."
 msgstr "参数“%1”必须是整数。"
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:349
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:350
 #, kde-format
 msgid "Argument \"%1\" must be a number."
 msgstr "参数“%1”必须是数字。"
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:358
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:359
 #, kde-format
 msgid "Argument \"%1\" is not a valid JSON value."
 msgstr "参数“%1”不是一个有效的 JSON 值。"
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:379
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:380
 #, kde-format
 msgid "Invalid JSON arguments: %1 (offset %2)."
 msgstr "无效的 JSON 参数：%1 (偏移 %2)。"
 
-#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:385
+#: widgets/actions/kmcpclientinspectortoolargumentswidget.cpp:386
 #, kde-format
 msgid "Arguments must be a JSON object."
 msgstr "参数必须是 JSON 对象。"
