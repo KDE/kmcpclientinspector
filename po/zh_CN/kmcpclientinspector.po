@@ -231,12 +231,12 @@ msgstr "工具已在“%1”更新。"
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:268
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "任务 %1 正在等待输入…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:269
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "任务 %1 正在运行…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:357
 #, kde-format
@@ -1135,19 +1135,19 @@ msgstr "协议版本："
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "连接时请求的协议版本"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "自动"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
-msgstr ""
+msgstr "服务器可以作为任务继续长时间请求 (协议 2026-07-28)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format

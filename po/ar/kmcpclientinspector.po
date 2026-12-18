@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:03+0000\n"
-"PO-Revision-Date: 2026-12-10 10:11+0400\n"
+"PO-Revision-Date: 2026-12-17 10:55+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -231,12 +231,12 @@ msgstr "حُدّثت الأدوات في '%1'."
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:268
 #, kde-format
 msgid "Task %1 is waiting for input…"
-msgstr ""
+msgstr "المهمة %1 تنتظر الإدخال…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:269
 #, kde-format
 msgid "Task %1 is running…"
-msgstr ""
+msgstr "المهمة %1 قيد التشغيل…"
 
 #: widgets/actions/kmcpclientinspectorcalltoolwidget.cpp:357
 #, kde-format
@@ -1140,9 +1140,7 @@ msgid "Sampling"
 msgstr "أخذ عينة"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@info server capability"
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@option:check"
 msgid "Tasks"
 msgstr "المهام"
@@ -1153,9 +1151,7 @@ msgid "Capabilities"
 msgstr "الإمكانيات"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Protocol version:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Protocol version:"
 msgstr "إصدار الميفاق:"
@@ -1164,19 +1160,19 @@ msgstr "إصدار الميفاق:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Protocol version requested when connecting"
-msgstr ""
+msgstr "إصدار الميفاق المطلوب عند الاتصال"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:50
 #, kde-format
 msgctxt "@item:inlistbox protocol version"
 msgid "Automatic"
-msgstr ""
+msgstr "آلي"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Server can continue long requests as tasks (protocol 2026-07-28)"
-msgstr ""
+msgstr "يمكن للخادم متابعة الطلبات الطويلة كمهام (الميفاق 2026-07-28)"
 
 #: widgets/common/kmcpclientinspectorcapabilitywidget.cpp:98
 #, kde-format
