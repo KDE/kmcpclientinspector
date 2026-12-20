@@ -234,7 +234,7 @@ void KMcpClientInspectorReadResourceWidget::setResourcesList(const QJsonObject &
 
     // Keep selected resource when list is updated
     int row = -1;
-    for (int i = 0; i < mResources.count(); ++i) {
+    for (int i = 0, total = mResources.count(); i < total; ++i) {
         if (!currentUri.isEmpty() && mResources.at(i).uri() == currentUri) {
             row = i;
             break;
@@ -249,7 +249,7 @@ void KMcpClientInspectorReadResourceWidget::setResourcesList(const QJsonObject &
 
 void KMcpClientInspectorReadResourceWidget::updateResourceItems()
 {
-    for (int i = 0; i < mResources.count(); ++i) {
+    for (int i = 0, total = mResources.count(); i < total; ++i) {
         const McpProtocolResource &resource = mResources.at(i);
         QListWidgetItem *item = mResourcesListWidget->item(i);
         const bool subscribed = mSubscribedResources.contains(resource.uri());
