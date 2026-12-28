@@ -6,6 +6,9 @@ set(icons
     24-apps-kmcpclientinspector.png
     32-apps-kmcpclientinspector.png
     48-apps-kmcpclientinspector.png
+    64-apps-kmcpclientinspector.png
+    128-apps-kmcpclientinspector.png
+    256-apps-kmcpclientinspector.png
     sc-apps-kmcpclientinspector.svg
 )
 
