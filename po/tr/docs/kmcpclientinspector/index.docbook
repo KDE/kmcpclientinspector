@@ -1,0 +1,906 @@
+<?xml version="1.0" ?>
+<!--
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+  SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!-- Define an entity for your application if it is not part of KDE
+       CVS -->
+  <!ENTITY i18n-kapplication "<application
+>K MCP İstemcisi Denetçisi</application
+>">
+  <!ENTITY kappname "&i18n-kapplication;">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<book id="kmcpclientinspector" lang="&language;">
+
+<bookinfo>
+<title
+>&kappname; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> <email
+>montel@kde.org</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2026</year>
+<holder
+>Laurent Montel</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2026‒11‒07</date>
+<releaseinfo
+>0.2.7</releaseinfo>
+
+<abstract>
+<para
+>&kappname;, Model Context Protocol’ü (<acronym
+>MCP</acronym
+>) gerçekleyen sunucuları denetlemek ve hatalarını ayıklamak için bir araçtır. Bir <acronym
+>MCP</acronym
+> istemcisi olarak bir sunucuya bağlanır, ona istek göndermenizi sağlar ve alınıp verilen iletileri gösterir. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>MCP</keyword>
+<keyword
+>Model Context Protocol</keyword>
+<keyword
+>denetçi</keyword>
+<keyword
+>hata ayıklama</keyword>
+<keyword
+>K MCP İstemcisi Denetçisi</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+<para
+>Model Context Protocol (<acronym
+>MCP</acronym
+>), uygulamaların araçları, istemleri ve özkaynakları <acronym
+>AI</acronym
+> yardımcıları gibi istemcilere açmasını sağlayan açık bir protokoldür. İletiler JSON-RPC kullanılarak alınıp verilir. </para>
+
+<para
+>&kappname;, bir <acronym
+>MCP</acronym
+> istemcisi olarak çalışır. <acronym
+>MCP</acronym
+> sunucularının geliştiricilerine şunları yapma olanağı verir: </para>
+
+<itemizedlist>
+<listitem
+><para
+>bir <acronym
+>MCP</acronym
+> sunucuları listesini yönetme;</para
+></listitem>
+<listitem
+><para
+>bir sunucuya bağlanma ve ilklendirme el sıkışmasının sonucunu görme;</para
+></listitem>
+<listitem
+><para
+>sunucunun sağladığı araçları listeleme ve çağırma;</para
+></listitem>
+<listitem
+><para
+>sunucunun sağladığı istemleri listeleme ve alma;</para
+></listitem>
+<listitem
+><para
+>sunucunun sağladığı özkaynakları ve özkaynak şablonlarını listeleme;</para
+></listitem>
+<listitem
+><para
+>bir özkaynağı okuma ve güncellemelerine abone olma;</para
+></listitem>
+<listitem
+><para
+>sunucunun gönderdiği istekleri (veri istemi, örnekleme, kökler) yanıtlama;</para
+></listitem>
+<listitem
+><para
+>bir ping isteğiyle sunucunun yanıt verip vermediğini denetleme;</para
+></listitem>
+<listitem
+><para
+>gönderilen ve alınan her JSON-RPC iletisine bakma;</para
+></listitem>
+<listitem
+><para
+>sunucunun yaydığı günlük bildirimlerini izleme.</para
+></listitem>
+</itemizedlist>
+
+</chapter>
+
+<chapter id="using-kapp">
+<title
+>&kappname; Kullanımı</title>
+
+<sect1 id="main-window">
+<title
+>Ana Pencere</title>
+
+<para
+>Ana pencere iki bölüme ayrılmıştır: </para>
+
+<itemizedlist>
+<listitem
+><para
+>Solda, yapılandırılmış <acronym
+>MCP</acronym
+> sunucularının listesi. Buradan sunucu ekleyebilir, değiştirebilir, kaldırabilir, etkinleştirebilir veya devre dışı bırakabilirsiniz. </para
+></listitem>
+<listitem
+><para
+>Sağda, etkin her sunucu için bir sekme. Devre dışı sunuculara sekme açılmaz. </para
+></listitem>
+</itemizedlist>
+
+<para
+>Yeni bir sürüm yeni özellikler getirdiğinde, &kappname; ilk kez başlatıldığında pencerenin üstünde bir ileti gösterilir. Değişikliklerin tam listesi <menuchoice
+><guimenu
+>Yardım</guimenu
+><guimenuitem
+>Neler Yeni</guimenuitem
+></menuchoice
+> ögesinde bulunabilir. </para>
+</sect1>
+
+<sect1 id="server-tab">
+<title
+>Sunucu Sekmesi</title>
+
+<para
+>Her sunucu sekmesi iki bölüme ayrılmıştır: solda sunucu ayarları, sağda ise eylemler. </para>
+
+<sect2 id="server-settings">
+<title
+>Sunucu Ayarları</title>
+
+<para
+>Üst bölüm, sunucu hakkında bilgi gösterir: </para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Simge</guilabel
+></term>
+<listitem
+><para
+>Sunucunun simgesi.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Ad:</guilabel
+></term>
+<listitem
+><para
+>Sunucunun adı.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Tür</guilabel
+></term>
+<listitem
+><para
+>&kappname; uygulamasının sunucuyla nasıl iletişim kurduğu: yerel bir süreç başlatarak veya bir ağ <acronym
+>URL</acronym
+>’si aracılığıyla.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Komut</guilabel
+>, <guilabel
+>Argümanlar</guilabel
+>, <guilabel
+>Ortam</guilabel
+></term>
+<listitem
+><para
+>Yerel bir sunucuda &kappname; tarafından başlatılan program, argümanları ve ona aktarılan ortam değişkenleri.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>URL</guilabel
+></term>
+<listitem
+><para
+>Uzak bir sunucuda, sunucuya ulaşmak için kullanılan adres.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Kökler</guilabel
+></term>
+<listitem
+><para
+>Sunucuya açılan kökler (dizinler veya dosyalar). Sunucu için belirli kökler tanımlanmadığında yapılandırma iletişim kutusunun <link linkend="configure-general"
+>Genel</link
+> sayfasında tanımlanan genel kökler kullanılır.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+><guilabel
+>Yetenekler</guilabel
+> grubu, ilklendirme sırasında sunucuya hangi istemci yeteneklerinin duyurulacağını seçmenizi sağlar: <guilabel
+>Veri istemi</guilabel
+>, <guilabel
+>URL istemi</guilabel
+>, <guilabel
+>Örnekleme</guilabel
+> ve <guilabel
+>Kökler</guilabel
+>. İlk durumları, yapılandırma iletişim kutusunun <link linkend="configure-general"
+>Genel</link
+> sayfasından gelir. Yalnızca sunucunun bağlantısı kesikken değiştirilebilirler. </para>
+
+<para
+><guilabel
+>Kökler</guilabel
+> yanındaki düğme, bu sunucuya açılan kökleri seçmek için <guilabel
+>Kökleri Yapılandır</guilabel
+> iletişim kutusunu açar. Liste genel listeyle aynıysa sunucu genel kökleri izlemeyi sürdürür. Sunucu bağlıyken kökler değiştirilirse sunucuya bildirilir. </para>
+
+<para
+><guibutton
+>Düzenle…</guibutton
+> düğmesi, sunucu ayarlarını değiştirmek için bir iletişim kutusu açar. Sunucu bağlıyken devre dışıdır. </para>
+
+<para
+>İstemciyi başlatmak ve sunucuya ilklendirme isteğini göndermek için <guibutton
+>Bağlan</guibutton
+> düğmesini, istemciyi durdurmak için <guibutton
+>Bağlantıyı Kes</guibutton
+> düğmesini kullanın. </para>
+</sect2>
+
+<sect2 id="actions">
+<title
+>Eylemler</title>
+
+<para
+>Sunucu sekmesinin sağ bölümünde, her istek veya bilgi türü için bir sekme bulunur. Araçlar, istemler ve özkaynaklarla ilgili sekmeler, yalnızca sunucu ilklendirme sırasında ilgili yeteneği duyurursa gösterilir. </para>
+
+<variablelist>
+
+<varlistentry id="action-initialize">
+<term
+><guilabel
+>İlklendir</guilabel
+></term>
+<listitem
+><para
+>Sunucunun ilklendirme isteğine verdiği JSON yanıtını gösterir: protokol sürümü, sunucu bilgileri ve sunucu yetenekleri. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-ping">
+<term
+><guilabel
+>Pingle</guilabel
+></term>
+<listitem
+><para
+><guibutton
+>Pingle</guibutton
+> düğmesi, sunucunun hâlâ yanıt verip vermediğini denetlemek için bir ping isteği gönderir. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-list-tools">
+<term
+><guilabel
+>Araçları Listele</guilabel
+></term>
+<listitem
+><para
+><guibutton
+>Araçları Listele</guibutton
+> düğmesi, sunucudan sağladığı araçların listesini ister ve yanıtı gösterir. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-call-tool">
+<term
+><guilabel
+>Aracı Çağır</guilabel
+></term>
+<listitem>
+<para
+>Araç listesini doldurmak için <guibutton
+>Araçları Listele</guibutton
+> düğmesine tıklayın; <guilabel
+>Ara</guilabel
+> alanı listeyi süzer. Bir araç seçin: Argümanları, her argüman türüne (metin, tam sayı, sayı, Boole değeri veya JSON değeri) uyarlanmış bir alanla gösterilir. Tüm argümanları doğrudan bir JSON nesnesi olarak yazmak için <guilabel
+>Argümanları JSON olarak düzenle</guilabel
+> seçeneğini işaretleyin. </para>
+<para
+>Aracın başlığı ve ek açıklamaları rozet olarak gösterilir: <guilabel
+>Salt okunur</guilabel
+>, <guilabel
+>Yok edici</guilabel
+> veya <guilabel
+>Ekleyici</guilabel
+>, <guilabel
+>Eşgüçlü</guilabel
+>, <guilabel
+>Açık dünya</guilabel
+> veya <guilabel
+>Kapalı dünya</guilabel
+>. Gri ve yatık yazılmış rozetler, sunucunun bildirmediği varsayılan değerlerdir. Kendini yok edici olarak bildiren araçlar listede bir uyarı simgesiyle imlenir. </para>
+<para
+>Aracı çağırmak için <guibutton
+>Aracı Çağır</guibutton
+> düğmesine tıklayın. İstek gönderilmeden önce gerekli argümanlar ve argüman türleri denetlenir. Sunucu ilerleme bildirimleri gönderdiğinde çağrı sırasında bir ilerleme çubuğu ve ilerleme iletisi gösterilir. Sonuç iki sekmede gösterilir: </para>
+<itemizedlist>
+<listitem
+><para
+><guilabel
+>İçerik</guilabel
+>: döndürülen içeriğin (metin, görseller, ses, özkaynak bağlantıları, gömülü özkaynaklar ve yapılandırılmış içerik) okunabilir bir görünümü ve aracın başarılı olup olmadığı veya bir hata döndürüp döndürmediği;</para
+></listitem>
+<listitem
+><para
+><guilabel
+>JSON</guilabel
+>: ham JSON yanıtı.</para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry id="action-list-prompts">
+<term
+><guilabel
+>İstemleri Listele</guilabel
+></term>
+<listitem
+><para
+><guibutton
+>İstemleri Listele</guibutton
+> düğmesi, sunucudan sağladığı istemlerin listesini ister ve yanıtı gösterir. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-get-prompt">
+<term
+><guilabel
+>İstem Al</guilabel
+></term>
+<listitem>
+<para
+>İstem listesini doldurmak için <guibutton
+>İstemleri Listele</guibutton
+> düğmesine tıklayın; <guilabel
+>Ara</guilabel
+> alanı listeyi süzer. Bir istem seçin, argümanlarını doldurun ve <guibutton
+>İstem Al</guibutton
+> düğmesine tıklayın. Sonuç iki sekmede gösterilir: </para>
+<itemizedlist>
+<listitem
+><para
+><guilabel
+>İletiler</guilabel
+>: istemin iletileri ve rolleri (<guilabel
+>Kullanıcı</guilabel
+> veya <guilabel
+>Yardımcı</guilabel
+>);</para
+></listitem>
+<listitem
+><para
+><guilabel
+>JSON</guilabel
+>: ham JSON yanıtı.</para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry id="action-list-resources">
+<term
+><guilabel
+>Özkaynakları Listele</guilabel
+></term>
+<listitem
+><para
+><guibutton
+>Özkaynakları Listele</guibutton
+> düğmesi, sunucudan sağladığı özkaynakların listesini ister ve yanıtı gösterir. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-read-resource">
+<term
+><guilabel
+>Özkaynağı Oku</guilabel
+></term>
+<listitem>
+<para
+>Özkaynak listesini doldurmak için <guibutton
+>Özkaynakları Listele</guibutton
+> düğmesine tıklayın; <guilabel
+>Ara</guilabel
+> alanı listeyi süzer. Bir özkaynak seçin veya adresini <guilabel
+>URI</guilabel
+> alanına girin, ardından <guibutton
+>Özkaynağı Oku</guibutton
+> düğmesine tıklayın. Sonuç iki sekmede gösterilir: </para>
+<itemizedlist>
+<listitem
+><para
+><guilabel
+>İçerik</guilabel
+>: özkaynağın içeriğinin okunabilir bir görünümü;</para
+></listitem>
+<listitem
+><para
+><guilabel
+>JSON</guilabel
+>: ham JSON yanıtı.</para
+></listitem>
+</itemizedlist>
+<para
+>Sunucu destekliyorsa <guibutton
+>Abone Ol</guibutton
+> düğmesi, sunucudan özkaynak değiştiğinde bir bildirim göndermesini ister; özkaynak ardından kendiliğinden yeniden okunur. <guibutton
+>Abonelikten Çık</guibutton
+> düğmesi bu bildirimleri durdurur. </para>
+</listitem>
+</varlistentry>
+
+<varlistentry id="action-resource-templates">
+<term
+><guilabel
+>Özkaynak Şablonları</guilabel
+></term>
+<listitem
+><para
+><guibutton
+>Özkaynak Şablonları</guibutton
+> düğmesi, sunucudan özkaynak şablonlarının listesini ister ve yanıtı gösterir. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-log">
+<term
+><guilabel
+>Günlük</guilabel
+></term>
+<listitem
+><para
+>Sunucuyla alınıp verilen her JSON-RPC iletisini <guilabel
+>Tanımlayıcı</guilabel
+>, <guilabel
+>Yöntem Adı</guilabel
+>, <guilabel
+>Zaman</guilabel
+>, <guilabel
+>Süre</guilabel
+> ve <guilabel
+>Yön</guilabel
+> (<guilabel
+>Gönderilen</guilabel
+> veya <guilabel
+>Alınan</guilabel
+>) bilgileriyle listeler. Listeyi süzmek için <guilabel
+>Ara</guilabel
+> alanını kullanın. Bir ileti seçildiğinde JSON içeriği gösterilir. </para
+></listitem>
+</varlistentry>
+
+<varlistentry id="action-server-notification">
+<term
+><guilabel
+>Sunucu Bildirimi</guilabel
+></term>
+<listitem
+><para
+>Sunucunun gönderdiği günlük iletilerini <guilabel
+>Zaman</guilabel
+>, <guilabel
+>Düzey</guilabel
+>, <guilabel
+>Günlükçü</guilabel
+> ve <guilabel
+>İleti</guilabel
+> bilgileriyle gösterir. <guilabel
+>En düşük düzey:</guilabel
+> listesi, seçili düzeyin (<guilabel
+>Hata Ayıkla</guilabel
+>, <guilabel
+>Bilgi</guilabel
+>, <guilabel
+>Bildiri</guilabel
+>, <guilabel
+>Uyarı</guilabel
+>, <guilabel
+>Hata</guilabel
+>, <guilabel
+>Kritik</guilabel
+>, <guilabel
+>İkaz</guilabel
+>, <guilabel
+>Acil durum</guilabel
+>) altındaki iletileri gizler. <guibutton
+>Temizle</guibutton
+> düğmesi listeyi boşaltır. </para
+></listitem>
+</varlistentry>
+
+</variablelist>
+</sect2>
+</sect1>
+
+<sect1 id="server-requests">
+<title
+>Sunucudan Gelen İstekler</title>
+
+<para
+>İlgili yetenek etkinleştirildiğinde bir <acronym
+>MCP</acronym
+> sunucusu da istemciye istek gönderebilir. &kappname;, bunların her biri için bir iletişim kutusu gösterir: </para>
+
+<variablelist>
+<varlistentry id="request-elicitation">
+<term
+><guilabel
+>Sunucu İstekleri Bilgisi</guilabel
+></term>
+<listitem
+><para
+>Sunucu, kullanıcıdan bazı bilgiler ister (veri istemi). İstenen her değer için bir alan gösterilir. Değerleri göndermek için <guibutton
+>Kabul Et</guibutton
+>, geri çevirmek için <guibutton
+>Reddet</guibutton
+>, isteği iptal etmek için <guibutton
+>İptal</guibutton
+> düğmesine tıklayın. </para
+></listitem>
+</varlistentry>
+<varlistentry id="request-url-elicitation">
+<term
+><guilabel
+>Web Sayfası Açmak için Sunucu İstekleri</guilabel
+></term>
+<listitem
+><para
+>Sunucu, kullanıcıdan bir web tarayıcısında bir etkileşimi tamamlamasını ister (<acronym
+>URL</acronym
+> istemi). Alan adı ve tam <acronym
+>URL</acronym
+> gösterilir; sayfa yalnızca <guibutton
+>Aç</guibutton
+> düğmesine tıklarsanız açılır. Sunucu etkileşimin tamamlandığını bildirdiğinde sunucu sekmesinde bir ileti gösterilir ve isteği yeniden deneyebilirsiniz. </para
+></listitem>
+</varlistentry>
+<varlistentry id="request-sampling">
+<term
+><guilabel
+>Sunucu İstekleri İletisi Üretimi</guilabel
+></term>
+<listitem
+><para
+>Sunucu, istemciden bir dil modeliyle ileti üretmesini ister (örnekleme). İstek gösterilir; yanıtı ve isteğe bağlı olarak bildirilecek <guilabel
+>Model</guilabel
+> ile <guilabel
+>Durdurma gerekçesi</guilabel
+> bilgilerini kendiniz yazarsınız. Yanıtlamak için <guibutton
+>Gönder</guibutton
+>, geri çevirmek için <guibutton
+>Reddet</guibutton
+> düğmesine tıklayın. </para
+></listitem>
+</varlistentry>
+<varlistentry id="request-roots">
+<term
+>Kökler</term>
+<listitem
+><para
+>Sunucu köklerin listesini istediğinde &kappname;, sunucunun kökleriyle kendiliğinden yanıt verir. </para
+></listitem>
+</varlistentry>
+</variablelist>
+</sect1>
+
+</chapter>
+
+<chapter id="configuration">
+<title
+>&kappname; Yapılandırması</title>
+
+<para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kappname; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+>, yapılandırma iletişim kutusunu açar. </para>
+
+<sect1 id="configure-general">
+<title
+>Genel</title>
+<para
+><guilabel
+>Genel</guilabel
+> sayfası, sunuculara duyurulan varsayılan <guilabel
+>Yetenekler</guilabel
+> kümesini tanımlar: <guilabel
+>Veri istemi</guilabel
+>, <guilabel
+>URL istemi</guilabel
+>, <guilabel
+>Örnekleme</guilabel
+> ve <guilabel
+>Kökler</guilabel
+>. Hepsi varsayılan olarak etkindir. </para>
+<para
+><guilabel
+>Kökler</guilabel
+> yanındaki düğme, genel kökleri tanımlamak için <guilabel
+>Kökleri Yapılandır</guilabel
+> iletişim kutusunu açar. Bunlar, kendi köklerini tanımlamayan her sunucu tarafından kullanılır. </para>
+</sect1>
+
+<sect1 id="configure-mcp-servers">
+<title
+>MCP Sunucuları</title>
+<para
+><guilabel
+>MCP Sunucuları</guilabel
+> sayfası, yapılandırılmış sunucuları listeler. Sunucu ekleyebilir, değiştirebilir, kaldırabilir, etkinleştirebilir veya devre dışı bırakabilirsiniz. Değişiklikler hemen kaydedilir ve ana penceredeki sunucu sekmeleri güncellenir. </para>
+</sect1>
+
+</chapter>
+
+<chapter id="commands">
+<title
+>Komut Başvurusu</title>
+
+<sect1 id="kapp-mainwindow">
+<title
+>Menüler</title>
+
+<sect2 id="file-menu">
+<title
+>Dosya Menüsü</title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Dosya</guimenu
+><guimenuitem
+>Çık</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>&kappname; oyunundan <action
+>çıkar</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+</sect2>
+
+<sect2 id="settings-menu">
+<title
+>Ayarlar Menüsü</title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+><keycap
+>F11</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Tam Ekran Kipi</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Tam ekran kipini <action
+>açar/kapatır</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>Pencere Renk Şeması</guisubmenu
+> </menuchoice
+></term>
+<listitem
+><para
+>Pencerenin renk şemasını <action
+>seçer</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Bildirimleri Yapılandır…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>&kappname; bildirimlerini <action
+>yapılandırır</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kappname; Uygulamasını Yapılandır…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+><link linkend="configuration"
+>Yapılandırma iletişim kutusunu</link
+> <action
+>açar</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+<para
+>&kappname;, ortak &kde; <guimenu
+>Ayarlar</guimenu
+> menüsü ögelerini de içerir; daha çok bilgi için &kde; Temelleri belgesinin <ulink url="help:/fundamentals/menus.html#menus-settings"
+>Ayarlar Menüsü</ulink
+> ile ilgili bölümünü okuyun. </para>
+</sect2>
+
+<sect2 id="help-menu">
+<title
+>Yardım Menüsü</title>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guimenuitem
+>Neler Yeni</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Her sürümün yeni özelliklerini <action
+>gösterir</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+<para
+>&Windows; ve &macOS; üzerinde <guimenu
+>Yardım</guimenu
+> menüsü, yeni bir sürüm olup olmadığını denetleyen bir öge de içerir. </para>
+<para
+>&kappname;, ortak &kde; <guimenu
+>Yardım</guimenu
+> menüsü ögelerini içerir; daha çok bilgi için &kde; Temelleri belgesinin <ulink url="help:/fundamentals/menus.html#menus-help"
+>Yardım Menüsü</ulink
+> ile ilgili bölümünü okuyun. </para>
+</sect2>
+
+</sect1>
+</chapter>
+
+<chapter id="credits">
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&kappname; </para>
+<para
+>Program telif hakkı 2026 Laurent Montel <email
+>montel@kde.org</email
+> </para>
+
+<para
+>Belgelendirme telif hakkı &copy; 2026 Laurent Montel <email
+>montel@kde.org</email
+> </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
