@@ -102,6 +102,7 @@
           <li xml:lang="ca">Permet repetir la sol·licitud</li>
           <li xml:lang="cs">Povolení opakování požadavku</li>
           <li xml:lang="es">Permitir reproducir la petición</li>
+          <li xml:lang="he">לאפשר להריץ בקשה שוב</li>
           <li xml:lang="ka">მოთხოვნის გამეორების დაშვება</li>
           <li xml:lang="nl">Toestaan verzoek opnieuw af te spelen</li>
           <li xml:lang="pt-BR">Permitir repetir a solicitação</li>
@@ -116,6 +117,7 @@
           <li xml:lang="ca">Implementa les sol·licituds en brut</li>
           <li xml:lang="cs">Implementace surových požadavků</li>
           <li xml:lang="es">Implementar petición en bruto</li>
+          <li xml:lang="he">מימוש בקשה גולמית</li>
           <li xml:lang="ka">განხორციელდა დაუმუშავებელი მოთხოვნა</li>
           <li xml:lang="nl">Ruw verzoek implementeren</li>
           <li xml:lang="pt-BR">Solicitação bruta implementada</li>
@@ -130,6 +132,7 @@
           <li xml:lang="ca">Exportació del registre.</li>
           <li xml:lang="cs">Export záznamu.</li>
           <li xml:lang="es">Exportar registro.</li>
+          <li xml:lang="he">ייצוא דוח.</li>
           <li xml:lang="ka">ჟურნალის გატანა.</li>
           <li xml:lang="nl">Log exporteren.</li>
           <li xml:lang="pt-BR">Exportar log.</li>
@@ -144,6 +147,7 @@
           <li xml:lang="ca">Mostra la mida de testimonis per a cada eina.</li>
           <li xml:lang="cs">Zobrazení velikosti tokenu pro každý nástroj.</li>
           <li xml:lang="es">Mostrar el tamaño del token para cada herramienta.</li>
+          <li xml:lang="he">הצגת גודל אסימונים לכל כלי.</li>
           <li xml:lang="ka">ტოკენის ზომის ჩვენება თითოეული ხელსაწყოსთვის.</li>
           <li xml:lang="nl">Grootte van token voor elk hulpmiddel tonen</li>
           <li xml:lang="pt-BR">Mostrar o tamanho em tokens para cada ferramenta.</li>
