@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmcpclientinspector\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:03+0000\n"
+"POT-Creation-Date: 2027-01-02 01:03+0000\n"
 "PO-Revision-Date: 2026-11-20 12:50+0000\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -29,8 +29,9 @@ msgid "Your emails"
 msgstr "miguel@portugal.sk,jose1711@gmail.com"
 
 #: apps/main.cpp:28
-#, kde-format
-msgid "Copyright © 2026 Laurent Montel"
+#, fuzzy, kde-format
+#| msgid "Copyright © 2026 Laurent Montel"
+msgid "Copyright © 2026-2027 Laurent Montel"
 msgstr "Copyright © 2026 Laurent Montel"
 
 #: apps/main.cpp:32
